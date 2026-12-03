@@ -1,5 +1,6 @@
 ---
 import { fmtDate, postUrl } from '../lib/util';
+import UnitBadge from './UnitBadge.astro';
 const { post } = Astro.props;
 ---
 <article class="post-card">
@@ -7,9 +8,9 @@ const { post } = Astro.props;
     {post.data.image ? <img src={post.data.image} alt="" loading="lazy" /> : <div class="post-ph"><img src="/logo.png" alt="" /></div>}
   </a>
   <div class="post-body">
-    <div class="post-meta"><time datetime={post.data.date.toISOString()}>{fmtDate(post.data.date)}</time>{post.data.categories[0] && <span> · {post.data.categories[0]}</span>}</div>
+    <div class="post-meta"><time datetime={post.data.date.toISOString()}>{fmtDate(post.data.date)}</time>{post.data.units.length ? <UnitBadge ids={post.data.units.slice(0, 1)} link={false} /> : post.data.categories[0] && <span>{post.data.categories[0]}</span>}</div>
     <h3><a href={postUrl(post.id)}>{post.data.title}</a></h3>
     {post.data.excerpt && <p>{post.data.excerpt.length > 170 ? post.data.excerpt.slice(0, 170).replace(/\s+\S*$/, '') + '…' : post.data.excerpt}</p>}
-    <a href={postUrl(post.id)} class="more">Прочети още →</a>
+    <a href={postUrl(post.id)} class="more">Прочети</a>
   </div>
 </article>

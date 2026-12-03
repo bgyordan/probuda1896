@@ -11,7 +11,7 @@ export type Field =
   | { key: string; label: string; type: 'photos'; galleryKey: string; hint?: string }
   | { key: string; label: string; type: 'bool'; hint?: string }
   | { key: string; label: string; type: 'select'; options: { value: any; label: string }[]; hint?: string }
-  | { key: string; label: string; type: 'chips'; options: string[]; hint?: string }
+  | { key: string; label: string; type: 'chips'; options: (string | { value: string; label: string; color?: string })[]; hint?: string; min?: number }
   | { key: string; label: string; type: 'strings'; hint?: string; addLabel?: string }
   | { key: string; label: string; type: 'list'; fields: Field[]; itemLabel: string; hint?: string; summary?: (o: any) => string }
   | { key: string; label: string; type: 'group'; fields: Field[]; hint?: string };
@@ -59,13 +59,15 @@ export function renderField(obj: any, f: Field, ctx: Ctx): HTMLElement {
       return fieldWrap(f, sel);
     }
     case 'chips': {
+      const opts = f.options.map((o) => (typeof o === 'string' ? { value: o, label: o, color: undefined as string | undefined } : { color: undefined, ...o }));
       const cur = new Set<string>(obj[f.key] || []);
-      const box = h('div', { class: 'chips' }, f.options.map((o) => {
-        const b = h('button', { type: 'button', class: 'chip' + (cur.has(o) ? ' on' : ''), onclick: () => {
-          cur.has(o) ? cur.delete(o) : cur.add(o);
+      const box = h('div', { class: 'chips' }, opts.map((o) => {
+        const b = h('button', { type: 'button', class: 'chip' + (cur.has(o.value) ? ' on' : ''), style: o.color ? `--u:${o.color}` : '', onclick: () => {
+          if (cur.has(o.value) && f.min && cur.size <= f.min) return;
+          cur.has(o.value) ? cur.delete(o.value) : cur.add(o.value);
           b.classList.toggle('on');
-          set(f.options.filter((x) => cur.has(x)));
-        } }, o);
+          set(opts.map((x) => x.value).filter((x) => cur.has(x)));
+        } }, o.label);
         return b;
       }));
       return fieldWrap(f, box);

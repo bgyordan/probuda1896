@@ -2,8 +2,8 @@
 // editor's GitHub sign-in. Every save is a commit; GitHub Actions then publishes the site.
 import { load, dump } from 'js-yaml';
 
-export type Me = { kind: 'github' | 'pw'; login: string; name: string; avatar: string; admin: boolean; repo: string; prevLogin?: number | null };
-export type Editor = { email: string; name: string; admin: boolean; created: number; lastLogin?: number | null };
+export type Me = { kind: 'github' | 'pw'; login: string; name: string; avatar: string; admin: boolean; units?: string[]; repo: string; prevLogin?: number | null };
+export type Editor = { email: string; name: string; admin: boolean; units?: string[]; created: number; lastLogin?: number | null };
 export type RepoFile = { name: string; path: string; sha: string; type: 'file' | 'dir'; size: number };
 
 export class LoginError extends Error {}
@@ -40,7 +40,7 @@ export async function login(email: string, password: string): Promise<string> {
 }
 export const changePassword = (old: string, password: string) => call('password', { method: 'POST', body: JSON.stringify({ old, password }) });
 export const listUsers = (): Promise<{ users: Editor[]; saver: { login?: string; at?: number } | null; permanent?: boolean; appSlug?: string | null }> => call('users');
-export const saveUser = (u: { email: string; name: string; password?: string; admin: boolean }) => call('users', { method: 'POST', body: JSON.stringify(u) });
+export const saveUser = (u: { email: string; name: string; password?: string; admin: boolean; units?: string[] }) => call('users', { method: 'POST', body: JSON.stringify(u) });
 export const deleteUser = (email: string) => call(`users?email=${encodeURIComponent(email)}`, { method: 'DELETE' });
 
 // --- base64 helpers that are safe for Cyrillic text ---

@@ -45,6 +45,17 @@ collections:
     time_format: false
     date_format: DD.MM.YYYY
     format: YYYY-MM-DD
+  - name: units
+    label: Звено
+    widget: select
+    multiple: true
+    required: false
+    options: &id001
+    - art-studio
+    - biblioteka
+    - folklor
+    - prilozhni
+    - teatar
   - name: categories
     label: Категории
     widget: select
@@ -110,6 +121,12 @@ collections:
     label: Място
     widget: string
     required: false
+  - name: units
+    label: Звено
+    widget: select
+    multiple: true
+    required: false
+    options: *id001
   - name: image
     label: Снимка
     widget: image
@@ -126,6 +143,132 @@ collections:
   - name: body
     label: Описание
     widget: markdown
+- name: units
+  label: Звена
+  label_singular: звено
+  folder: src/content/units
+  create: true
+  extension: yml
+  format: yaml
+  identifier_field: name
+  sortable_fields:
+  - order
+  - name
+  fields:
+  - name: name
+    label: Пълно име
+    widget: string
+  - name: short
+    label: Кратко име
+    widget: string
+  - name: page
+    label: Адрес на страницата (напр. театрална-група)
+    widget: string
+  - name: order
+    label: Подредба
+    widget: number
+    value_type: int
+    default: 10
+  - name: color
+    label: Цвят (#7a1f3d)
+    widget: string
+  - name: icon
+    label: Икона (theatre, folk, book, needle, star, drop, music, sun)
+    widget: string
+    required: false
+  - name: image
+    label: Главна снимка
+    widget: image
+    required: false
+  - name: tagline
+    label: Едно изречение
+    widget: string
+    required: false
+  - name: since
+    label: Основано през
+    widget: string
+    required: false
+  - name: audience
+    label: За кого
+    widget: string
+    required: false
+  - name: about
+    label: Кои сме
+    widget: markdown
+    buttons:
+    - bold
+    - italic
+    - link
+    - heading-two
+    - heading-three
+    - bulleted-list
+    - numbered-list
+    - quote
+    required: false
+  - name: people
+    label: Кой води
+    widget: list
+    required: false
+    fields:
+    - name: name
+      label: Име
+      widget: string
+    - name: role
+      label: Роля
+      widget: string
+      required: false
+    - name: phone
+      label: Телефон
+      widget: string
+      required: false
+  - name: schedule
+    label: Кога
+    widget: list
+    required: false
+    fields:
+    - name: day
+      label: Ден
+      widget: string
+    - name: time
+      label: Час
+      widget: string
+      required: false
+    - name: place
+      label: Място
+      widget: string
+      required: false
+  - name: facts
+    label: Факти
+    widget: list
+    required: false
+    fields:
+    - name: label
+      label: Надпис
+      widget: string
+    - name: value
+      label: Текст
+      widget: string
+  - name: gallery
+    label: Снимки
+    widget: list
+    required: false
+    fields:
+    - name: src
+      label: Снимка
+      widget: image
+      required: false
+    - name: caption
+      label: Надпис
+      widget: string
+      required: false
+  - name: join
+    label: Как да се включат
+    widget: text
+    required: false
+  - name: description
+    label: Описание за Google
+    widget: text
+    required: false
 - name: team
   label: Екип
   label_singular: член на екипа
@@ -223,7 +366,7 @@ collections:
   - name: home
     label: Начало
     file: src/content/pages/home.yml
-    fields: &id006
+    fields: &id007
     - name: slug
       label: Адрес
       widget: hidden
@@ -284,7 +427,7 @@ collections:
       - name: buttons
         label: Бутони
         widget: list
-        fields: &id005
+        fields: &id006
         - name: text
           label: Текст
           widget: string
@@ -299,7 +442,7 @@ collections:
       - name: links
         label: Карти вдясно (само при снимка)
         widget: list
-        fields: &id003
+        fields: &id004
         - name: meta
           label: Надзаглавие
           widget: string
@@ -328,7 +471,7 @@ collections:
       - name: stats
         label: Числа под снимката
         widget: list
-        fields: &id004
+        fields: &id005
         - name: value
           label: Число / стойност
           widget: string
@@ -358,12 +501,12 @@ collections:
         label: Текст
         widget: object
         fields:
-        - &id001
+        - &id002
           name: label
           label: Малък надпис над секцията
           widget: string
           required: false
-        - &id002
+        - &id003
           name: heading
           label: Заглавие
           widget: string
@@ -418,8 +561,8 @@ collections:
         label: Карти
         widget: object
         fields:
-        - *id001
         - *id002
+        - *id003
         - name: intro
           label: Въвеждащ текст
           widget: markdown
@@ -465,7 +608,7 @@ collections:
         - name: items
           label: Карти
           widget: list
-          fields: *id003
+          fields: *id004
           summary: '{{fields.title}}'
         - name: note
           label: Бележка под картите
@@ -475,19 +618,19 @@ collections:
         label: Числа (статистика)
         widget: object
         fields:
-        - *id001
         - *id002
+        - *id003
         - name: stats
           label: Числа
           widget: list
-          fields: *id004
+          fields: *id005
           summary: '{{fields.value}} {{fields.label}}'
       - name: mission
         label: Тъмно каре с мисия и числа
         widget: object
         fields:
-        - *id001
         - *id002
+        - *id003
         - name: text
           label: Текст
           widget: text
@@ -495,14 +638,14 @@ collections:
         - name: stats
           label: Числа
           widget: list
-          fields: *id004
+          fields: *id005
           required: false
       - name: list
         label: Списък (ценности / етикети)
         widget: object
         fields:
-        - *id001
         - *id002
+        - *id003
         - name: style
           label: Вид
           widget: select
@@ -519,8 +662,8 @@ collections:
         label: Прожектор (театър)
         widget: object
         fields:
-        - *id001
         - *id002
+        - *id003
         - name: body
           label: Текст
           widget: markdown
@@ -548,7 +691,7 @@ collections:
         - name: buttons
           label: Бутони
           widget: list
-          fields: *id005
+          fields: *id006
           required: false
       - name: quote
         label: Цитат
@@ -564,14 +707,14 @@ collections:
         - name: buttons
           label: Бутони
           widget: list
-          fields: *id005
+          fields: *id006
           required: false
       - name: timeline
         label: Хронология / календар
         widget: object
         fields:
-        - *id001
         - *id002
+        - *id003
         - name: style
           label: Вид
           widget: select
@@ -621,8 +764,8 @@ collections:
         label: Галерия със снимки
         widget: object
         fields:
-        - *id001
         - *id002
+        - *id003
         - name: images
           label: Снимки
           widget: list
@@ -652,18 +795,24 @@ collections:
         - name: buttons
           label: Бутони
           widget: list
-          fields: *id005
+          fields: *id006
           required: false
         - name: contacts
           label: Покажи телефон и имейл
           widget: boolean
           required: false
+      - name: units
+        label: Звената (карти)
+        widget: object
+        fields:
+        - *id002
+        - *id003
       - name: team
         label: Екип (от раздел „Екип“)
         widget: object
         fields:
-        - *id001
         - *id002
+        - *id003
         - name: group
           label: Само група (Настоятелство, Администрация, Специалисти)
           widget: string
@@ -676,14 +825,14 @@ collections:
         label: Документи (от раздел „Документи“)
         widget: object
         fields:
-        - *id001
         - *id002
+        - *id003
       - name: posts
         label: Последни публикации
         widget: object
         fields:
-        - *id001
         - *id002
+        - *id003
         - name: count
           label: Брой
           widget: number
@@ -697,8 +846,8 @@ collections:
         label: Предстоящи събития
         widget: object
         fields:
-        - *id001
         - *id002
+        - *id003
         - name: count
           label: Колко (празно = всички)
           widget: number
@@ -711,8 +860,8 @@ collections:
         label: Контакти + форма
         widget: object
         fields:
-        - *id001
         - *id002
+        - *id003
         - name: form
           label: Покажи формата (без нея – адрес и карта)
           widget: boolean
@@ -722,63 +871,47 @@ collections:
   - name: vklyuchi-se
     label: Включи се
     file: src/content/pages/vklyuchi-se.yml
-    fields: *id006
+    fields: *id007
   - name: za-nas
     label: За читалището
     file: src/content/pages/za-nas.yml
-    fields: *id006
+    fields: *id007
   - name: istoriq
     label: История
     file: src/content/pages/istoriq.yml
-    fields: *id006
+    fields: *id007
   - name: rakovodstvo
     label: Екип
     file: src/content/pages/rakovodstvo.yml
-    fields: *id006
+    fields: *id007
   - name: dokumenti
     label: Документи
     file: src/content/pages/dokumenti.yml
-    fields: *id006
+    fields: *id007
   - name: daritelstvo
     label: Дарителство
     file: src/content/pages/daritelstvo.yml
-    fields: *id006
+    fields: *id007
   - name: dejnosti
     label: Дейности
     file: src/content/pages/dejnosti.yml
-    fields: *id006
-  - name: tanzov-sastav
-    label: Фолклор
-    file: src/content/pages/tanzov-sastav.yml
-    fields: *id006
-  - name: teatralna-grupa
-    label: Театър
-    file: src/content/pages/teatralna-grupa.yml
-    fields: *id006
-  - name: biblioteka
-    label: Библиотека
-    file: src/content/pages/biblioteka.yml
-    fields: *id006
-  - name: prilozhni-izkustva
-    label: Приложни изкуства
-    file: src/content/pages/prilozhni-izkustva.yml
-    fields: *id006
+    fields: *id007
   - name: novini
     label: Новини
     file: src/content/pages/novini.yml
-    fields: *id006
+    fields: *id007
   - name: galeria
     label: Галерия
     file: src/content/pages/galeria.yml
-    fields: *id006
+    fields: *id007
   - name: kontakti
     label: Контакти
     file: src/content/pages/kontakti.yml
-    fields: *id006
+    fields: *id007
   - name: poveritelnost
     label: Поверителност
     file: src/content/pages/poveritelnost.yml
-    fields: *id006
+    fields: *id007
 - name: settings
   label: Настройки на сайта
   files:

@@ -1,0 +1,10 @@
+---
+// Цветен етикет на звеното (Театър, Фолклор…) към новина или събитие.
+import { getUnits, unitUrl } from '../lib/util';
+const { ids = [], link = true } = Astro.props as { ids?: string[]; link?: boolean };
+const all = await getUnits();
+const list = ids.map((id) => all.find((u) => u.id === id)).filter(Boolean) as typeof all;
+---
+{list.map((u) => link
+  ? <a class="unit-badge" href={unitUrl(u)} style={`--u:${u.data.color}`}>{u.data.short}</a>
+  : <span class="unit-badge" style={`--u:${u.data.color}`}>{u.data.short}</span>)}

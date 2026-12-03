@@ -2,7 +2,7 @@ import * as api from './api';
 import { h, toast, confirmBox, busy, fmtDate, isoDate, niceError, whenText } from './ui';
 import { renderFields, type Ctx, type Field } from './forms';
 import { richEditor } from './editor';
-import { COLLECTIONS, PAGES, SECTION_TYPES, HERO_FIELDS, SETTINGS_FIELDS, type Coll } from './schema';
+import { COLLECTIONS, PAGES, SECTION_TYPES, HERO_FIELDS, SETTINGS_FIELDS, UNITS, unitOptions, type Coll } from './schema';
 import { previews } from './previews';
 import { icon } from './icons';
 
@@ -21,6 +21,21 @@ window.addEventListener('hashchange', async () => {
   dirty = false;
   route();
 });
+
+// ---------- звена ----------
+// Служител със звена вижда и променя само своите звена и техните новини и събития.
+// Същото се проверява и на сървъра – тук е само за удобство.
+const myUnits = () => (user && user.kind === 'pw' && !user.admin ? user.units || [] : []);
+const isUnitEd = () => myUnits().length > 0;
+const unitName = (id: string) => UNITS.find((u) => u.id === id)?.short || id;
+const UNIT_ED_COLLS = ['posts', 'events', 'units'];
+function fieldsFor(c: Coll): Field[] {
+  return c.fields
+    .filter((f) => !(isUnitEd() && c.key === 'units' && ['page', 'color', 'icon', 'order'].includes(f.key)))
+    .map((f) => (f.key === 'units' && f.type === 'chips' ? ({ ...f, options: unitOptions(isUnitEd() ? myUnits() : undefined), min: isUnitEd() ? 1 : 0 } as Field) : f));
+}
+const visible = (c: Coll, e: { data: Record<string, any>; id: string }) =>
+  !isUnitEd() || (c.key === 'units' ? myUnits().includes(e.id) : (e.data.units || []).some((u: string) => myUnits().includes(u)));
 
 // ---------- layout ----------
 function shell(title: string, ...content: (Node | false | null | undefined)[]) {
@@ -150,7 +165,34 @@ function saveSetupBox(appSlug?: string | null, login?: string) {
 }
 
 // ---------- views ----------
+async function unitDashboard() {
+  const mine = myUnits();
+  shell(`Здравейте${user?.name ? ', ' + user.name.split(' ')[0] : ''}!`,
+    h('p', { class: 'lead' }, `Тук управлявате ${mine.length > 1 ? 'звената' : 'звеното'} ${mine.map((id) => '„' + unitName(id) + '“').join(', ')}.`, user?.prevLogin ? h('span', { class: 'last-login' }, ` Последно влизане: ${whenText(user.prevLogin)}.`) : null),
+    h('div', { class: 'quick' },
+      h('a', { class: 'quick-btn primary', href: '#/c/posts/new' }, icon('pen', 26), h('span', null, h('b', null, 'Напиши новина'), h('small', null, 'Новина, покана или снимки от изява'))),
+      h('a', { class: 'quick-btn', href: '#/c/events/new' }, icon('calendar', 26), h('span', null, h('b', null, 'Добави събитие'), h('small', null, 'Концерт, представление, репетиция за публика'))),
+      ...mine.map((id) => h('a', { class: 'quick-btn', href: `#/c/units/edit/${encodeURIComponent(id + '.yml')}` }, icon('layout', 26), h('span', null, h('b', null, `Страницата на „${unitName(id)}“`), h('small', null, 'Текст, кой води, кога се събирате, снимки')))),
+    ),
+    h('h2', null, 'Вашите записи'),
+    h('div', { class: 'tiles' },
+      h('a', { class: 'tile', href: '#/c/posts' }, icon('news', 22), h('b', null, 'Новини'), h('small', null, 'Новините на вашето звено')),
+      h('a', { class: 'tile', href: '#/c/events' }, icon('calendar', 22), h('b', null, 'Събития'), h('small', null, 'Събитията на вашето звено')),
+    ),
+    h('div', { class: 'card help' },
+      h('h2', null, 'Как се публикува новина?'),
+      h('ol', null,
+        h('li', null, 'Натиснете ', h('b', null, '„Напиши новина“'), ' горе.'),
+        h('li', null, 'Попълнете заглавие, снимки и текст. Звеното ви е избрано автоматично.'),
+        h('li', null, 'Натиснете ', h('b', null, '„Публикувай“'), '. След 1–2 минути новината е на сайта – в „Новини“ и на страницата на звеното.'),
+      ),
+      h('p', { class: 'muted' }, 'Началната страница, контактите и другите звена се променят от администратора.'),
+    ),
+  );
+}
+
 async function dashboard() {
+  if (isUnitEd()) return unitDashboard();
   const tiles = h('div', { class: 'tiles' });
   const setupSlot = h('div');
   const changesList = h('ul', { class: 'changes' }, h('li', { class: 'muted' }, 'Зареждане…'));
@@ -201,13 +243,13 @@ async function listView(c: Coll) {
   const listEl = h('div', { class: 'list' }, h('div', { class: 'loading-row' }, h('span', { class: 'spin' }), ' Зареждане…'));
   const search = h('input', { type: 'search', placeholder: 'Търсене…', class: 'search', oninput: () => draw() });
   shell(c.name, back('#/', 'Начало'),
-    h('div', { class: 'row between' }, search, h('a', { class: 'btn', href: `#/c/${c.key}/new` }, c.addLabel)),
+    h('div', { class: 'row between' }, search, !(isUnitEd() && c.key === 'units') && h('a', { class: 'btn', href: `#/c/${c.key}/new` }, c.addLabel)),
     listEl);
   let items: Entry[] = [];
   const draw = () => {
     const q = search.value.trim().toLowerCase();
     listEl.innerHTML = '';
-    const shown = items.filter((e) => !q || String(e.data[c.titleKey] || '').toLowerCase().includes(q));
+    const shown = items.filter((e) => visible(c, e) && (!q || String(e.data[c.titleKey] || '').toLowerCase().includes(q)));
     if (!shown.length) listEl.append(h('p', { class: 'muted empty' }, q ? 'Нищо не е намерено.' : 'Все още няма записи. Натиснете „' + c.addLabel + '“.'));
     for (const e of shown) {
       const img = c.imageKey && e.data[c.imageKey];
@@ -218,6 +260,7 @@ async function listView(c: Coll) {
             h('b', null, e.data[c.titleKey] || '(без заглавие)'),
             h('small', null, [
               c.dateKey && fmtDate(e.data[c.dateKey]),
+              (e.data.units || []).map(unitName).join(', '),
               e.data.categories?.join(', '),
               e.data.role,
               e.data.draft ? 'скрита' : '',
@@ -227,7 +270,7 @@ async function listView(c: Coll) {
         ),
         h('div', { class: 'li-tools' },
           h('a', { class: 'btn ghost small', href: `#/c/${c.key}/edit/${encodeURIComponent(e.file.name)}` }, 'Редактирай'),
-          c.url && !e.data.draft && h('a', { class: 'btn ghost small', href: c.url(e.id), target: '_blank' }, 'Виж'),
+          c.url && !e.data.draft && h('a', { class: 'btn ghost small', href: c.url(e.id, e.data), target: '_blank' }, 'Виж'),
         ),
       ));
     }
@@ -248,6 +291,8 @@ const step = (n: number, title: string, hint: string, ...content: (Node | false 
 
 async function editView(c: Coll, fileName?: string, restored?: { data: Record<string, any>; body: string }) {
   const isNew = !fileName;
+  const fields = fieldsFor(c);
+  if (isUnitEd() && c.key === 'units' && (isNew || !myUnits().includes(fileName!.replace(/\.yml$/, '')))) { location.hash = '#/'; return; }
   let entry: Entry | undefined;
   if (!isNew) {
     const items = await loadColl(c);
@@ -257,6 +302,7 @@ async function editView(c: Coll, fileName?: string, restored?: { data: Record<st
     const { text, sha } = await api.readFile(entry.file.path);
     const p = c.ext === 'md' ? api.parseMd(text) : { data: api.parseYaml(text), body: '' };
     entry = { ...entry, data: p.data, body: p.body, sha };
+    if (!visible(c, entry)) { toast('Това е запис на друго звено.', 'err'); location.hash = `#/c/${c.key}`; return; }
   }
   // A new entry that was not published last time: offer to continue it.
   if (isNew && !restored) {
@@ -269,17 +315,18 @@ async function editView(c: Coll, fileName?: string, restored?: { data: Record<st
     }
   }
   const data: Record<string, any> = restored ? restored.data : isNew ? c.defaults() : structuredClone(entry!.data);
-  for (const f of c.fields) if (f.type === 'date' && data[f.key]) data[f.key] = isoDate(data[f.key]);
+  if (isNew && isUnitEd() && (c.key === 'posts' || c.key === 'events') && !(data.units || []).length) data.units = [myUnits()[0]];
+  for (const f of fields) if (f.type === 'date' && data[f.key]) data[f.key] = isoDate(data[f.key]);
   const ctx = newCtx();
   const body = c.bodyLabel ? richEditor({ value: restored?.body ?? entry?.body ?? '', placeholder: 'Започнете да пишете… Може да поставите текст, копиран от Word.', onImage: (f) => upload(f, 'image') }) : null;
   body?.el.addEventListener('input', () => { dirty = true; });
 
-  const titleF = c.fields.filter((f) => f.key === c.titleKey);
-  const mediaF = c.fields.filter((f) => f.type === 'image' || f.type === 'file' || f.type === 'photos');
-  const detailF = c.fields.filter((f) => f.key !== c.titleKey && f.type !== 'image' && f.type !== 'file' && f.type !== 'photos' && f.key !== 'order');
+  const titleF = fields.filter((f) => f.key === c.titleKey);
+  const mediaF = fields.filter((f) => f.type === 'image' || f.type === 'file' || f.type === 'photos');
+  const detailF = fields.filter((f) => f.key !== c.titleKey && f.type !== 'image' && f.type !== 'file' && f.type !== 'photos' && f.key !== 'order');
   const extraF: Field[] = [
     ...(c.key === 'posts' ? [{ key: 'excerpt', label: 'Кратко резюме', type: 'textarea', hint: 'Показва се в списъка с новини и в Google. Ако е празно, се взима началото на текста.' } as Field] : []),
-    ...c.fields.filter((f) => f.key === 'order'),
+    ...fields.filter((f) => f.key === 'order'),
     ...(c.key === 'posts' ? [{ key: 'draft', label: 'Скрий от сайта (запази като чернова)', type: 'bool' } as Field] : []),
   ];
 
@@ -288,6 +335,7 @@ async function editView(c: Coll, fileName?: string, restored?: { data: Record<st
     ctx.collectors.forEach((fn) => fn());
     const title = String(data[c.titleKey] || '').trim();
     if (!title) { toast('Моля, напишете заглавие (стъпка 1).', 'err'); (root.querySelector('.step input') as HTMLInputElement)?.focus(); return; }
+    if (isUnitEd() && (c.key === 'posts' || c.key === 'events') && !(data.units || []).length) { toast('Изберете звено в „Подробности“.', 'err'); return; }
     if (isNew && !(await confirmBox('Публикуване', `„${title}“ ще се появи на сайта след 1–2 минути. Да публикуваме ли?`, data.draft ? 'Запази като чернова' : 'Потвърди и публикувай'))) return;
     if (c.key === 'posts' && !data.excerpt && body) {
       const plain = body.value.replace(/[#*_>\[\]()!`-]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -300,7 +348,7 @@ async function editView(c: Coll, fileName?: string, restored?: { data: Record<st
     dirty = false; cache.delete(c.key); afterSave();
     if (isNew) clearDraft(c);
     const id = path.split('/').pop()!.replace(/\.[^.]+$/, '');
-    doneView(c, id, title, isNew, !!data.draft);
+    doneView(c, id, title, isNew, !!data.draft, data);
   }));
 
   const preview = body && h('button', { type: 'button', class: 'btn ghost big', onclick: () => {
@@ -308,7 +356,7 @@ async function editView(c: Coll, fileName?: string, restored?: { data: Record<st
     previewBox(c, data, body.html);
   } }, 'Преглед');
 
-  const del = !isNew && h('button', { type: 'button', class: 'link-btn danger', onclick: async () => {
+  const del = !isNew && !(isUnitEd() && c.key === 'units') && h('button', { type: 'button', class: 'link-btn danger', onclick: async () => {
     if (!(await confirmBox('Изтриване', `Сигурни ли сте, че искате да изтриете „${data[c.titleKey]}“ от сайта?`, 'Изтрий', true))) return;
     try {
       await api.deleteFile(entry!.file.path, entry!.sha, `Изтрито: ${data[c.titleKey]}`);
@@ -372,15 +420,15 @@ function previewBox(c: Coll, data: Record<string, any>, html: string) {
   document.body.appendChild(back);
 }
 
-function doneView(c: Coll, id: string, title: string, isNew: boolean, hidden: boolean) {
+function doneView(c: Coll, id: string, title: string, isNew: boolean, hidden: boolean, data: Record<string, any> = {}) {
   shell(isNew ? 'Готово, публикувано!' : 'Промените са запазени',
     h('div', { class: 'card done' },
       h('div', { class: 'done-mark' }, '✓'),
       h('p', null, h('b', null, `„${title}“`)),
       h('p', { class: 'muted' }, hidden ? 'Записано е като чернова и не се вижда на сайта.' : 'Сайтът се обновява. След 1–2 минути ще се вижда за всички. Горе вдясно пише „Сайтът е актуален“, когато е готово.'),
       h('div', { class: 'row' },
-        c.url && !hidden && h('a', { class: 'btn', href: c.url(id), target: '_blank' }, 'Виж на сайта'),
-        isNew && h('a', { class: 'btn ghost', href: `#/c/${c.key}/new` }, c.key === 'posts' ? 'Напиши още една' : 'Добави още'),
+        c.url && !hidden && h('a', { class: 'btn', href: c.url(id, data), target: '_blank' }, 'Виж на сайта'),
+        isNew && !(isUnitEd() && c.key === 'units') && h('a', { class: 'btn ghost', href: `#/c/${c.key}/new` }, c.key === 'posts' ? 'Напиши още една' : 'Добави още'),
         h('a', { class: 'btn ghost', href: '#/' }, 'Към началото'),
       ),
     ),
@@ -538,6 +586,7 @@ async function route() {
   const parts = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
   try {
     if (!parts[0]) return dashboard();
+    if (isUnitEd() && !(parts[0] === 'c' && UNIT_ED_COLLS.includes(parts[1])) && parts[0] !== 'account') return dashboard();
     if (parts[0] === 'c') {
       const c = COLLECTIONS.find((x) => x.key === parts[1]);
       if (!c) return dashboard();
@@ -601,19 +650,24 @@ async function usersView() {
   const email = h('input', { type: 'text', autocapitalize: 'none', spellcheck: 'false', placeholder: 'galina' });
   const pass = h('input', { type: 'text', value: genPassword() });
   const admin = h('input', { type: 'checkbox' });
+  const picked = new Set<string>();
+  const unitBox = h('div', { class: 'chips' }, UNITS.map((u) => {
+    const b = h('button', { type: 'button', class: 'chip', style: `--u:${u.color}`, onclick: () => { picked.has(u.id) ? picked.delete(u.id) : picked.add(u.id); b.classList.toggle('on'); } }, u.short);
+    return b;
+  }));
   const add = h('button', { class: 'btn', type: 'submit' }, 'Добави служител');
   const done = h('div', { class: 'notice', hidden: true });
   const form = h('form', { class: 'fields', onsubmit: (e: Event) => {
     e.preventDefault();
     busy(add, 'Записване…', async () => {
-      const u = { name: name.value.trim(), email: email.value.trim(), password: pass.value, admin: admin.checked };
+      const u = { name: name.value.trim(), email: email.value.trim(), password: pass.value, admin: admin.checked, units: admin.checked ? [] : [...picked] };
       await api.saveUser(u);
       done.innerHTML = '';
       done.append(h('b', null, 'Готово. Изпратете на служителя:'),
         h('pre', null, `Адрес: ${location.origin}/admin/\nПотребител: ${u.email}\nПарола: ${u.password}`),
         h('small', null, 'Паролата не се пази никъде видимо. Служителят може да я смени след като влезе.'));
       done.hidden = false;
-      name.value = ''; email.value = ''; pass.value = genPassword(); admin.checked = false;
+      name.value = ''; email.value = ''; pass.value = genPassword(); admin.checked = false; picked.clear(); unitBox.querySelectorAll('.chip').forEach((x) => x.classList.remove('on'));
       load();
     });
   } },
@@ -621,11 +675,12 @@ async function usersView() {
     h('div', { class: 'field' }, h('label', { class: 'flabel' }, 'Потребителско име'), h('div', { class: 'hint' }, 'С него служителят влиза. Букви (латиница или кирилица), цифри, точка, тире или долна черта – напр. galina. Може и имейл.'), email),
     h('div', { class: 'field' }, h('label', { class: 'flabel' }, 'Начална парола'), h('div', { class: 'row' }, pass,
       h('button', { type: 'button', class: 'btn ghost small', onclick: () => { pass.value = genPassword(); } }, 'Нова'))),
-    h('label', { class: 'check' }, admin, h('span', null, 'Може да добавя и други служители')),
+    h('div', { class: 'field' }, h('label', { class: 'flabel' }, 'Звено'), h('div', { class: 'hint' }, 'Ако изберете звено, служителят ще редактира само неговата страница, новини и събития. Без звено – може да редактира целия сайт.'), unitBox),
+    h('label', { class: 'check' }, admin, h('span', null, 'Администратор (може всичко и добавя служители)')),
     add,
   );
   shell('Служители', back('#/', 'Начало'),
-    h('p', { class: 'lead' }, 'Хората тук влизат с потребителско име и парола и могат да редактират всичко в сайта.'),
+    h('p', { class: 'lead' }, 'Хората тук влизат с потребителско име и парола. Тези със звено редактират само своето звено, останалите – целия сайт.'),
     h('div', { class: 'editor-grid' },
       h('div', null, listEl, saverEl),
       h('aside', { class: 'side' }, h('div', { class: 'card' }, h('h2', null, 'Нов служител'), form), done),
@@ -637,15 +692,26 @@ async function usersView() {
       listEl.innerHTML = '';
       if (!users.length) listEl.append(h('p', { class: 'muted empty' }, 'Още няма добавени служители.'));
       for (const u of users) {
+        // Смяна на звеното на служителя – без да се пипа паролата.
+        const sel = new Set<string>(u.units || []);
+        const editBox = h('div', { class: 'unit-edit', hidden: true },
+          h('div', { class: 'chips' }, UNITS.map((x) => {
+            const b = h('button', { type: 'button', class: 'chip' + (sel.has(x.id) ? ' on' : ''), style: `--u:${x.color}`, onclick: () => { sel.has(x.id) ? sel.delete(x.id) : sel.add(x.id); b.classList.toggle('on'); } }, x.short);
+            return b;
+          })),
+          h('p', { class: 'muted' }, 'Без избрано звено служителят може да редактира целия сайт.'),
+          (() => { const sv: HTMLButtonElement = h('button', { class: 'btn small', onclick: () => busy(sv, 'Записване…', async () => { await api.saveUser({ email: u.email, name: u.name, admin: u.admin, units: [...sel] }); toast('Запазено'); load(); }) }, 'Запази звеното'); return sv; })(),
+        );
         listEl.append(h('div', { class: 'list-item' },
           h('div', { class: 'li-main' }, h('span', { class: 'thumb' }, icon('users', 20)),
-            h('span', { class: 'li-text' }, h('b', null, u.name), h('small', null, [u.email, u.admin ? 'администратор' : '', u.lastLogin ? 'последно влизане ' + whenText(u.lastLogin) : 'още не е влизал(а)'].filter(Boolean).join(' · ')))),
+            h('span', { class: 'li-text' }, h('b', null, u.name), h('small', null, [u.email, u.admin ? 'администратор' : (u.units || []).length ? 'звено: ' + (u.units || []).map(unitName).join(', ') : 'редактор на целия сайт', u.lastLogin ? 'последно влизане ' + whenText(u.lastLogin) : 'още не е влизал(а)'].filter(Boolean).join(' · ')))),
           h('div', { class: 'li-tools' },
+            !u.admin && h('button', { class: 'btn ghost small', onclick: () => { editBox.hidden = !editBox.hidden; } }, 'Звено'),
             h('button', { class: 'btn ghost small', onclick: async () => {
               const pw = genPassword();
               if (!(await confirmBox('Нова парола', `Да зададем ли нова парола на ${u.name}? Старата спира да работи.`, 'Задай нова парола'))) return;
               try {
-                await api.saveUser({ email: u.email, name: u.name, admin: u.admin, password: pw });
+                await api.saveUser({ email: u.email, name: u.name, admin: u.admin, units: u.units || [], password: pw });
                 done.innerHTML = '';
                 done.append(h('b', null, `Новата парола на ${u.name}:`), h('pre', null, pw));
                 done.hidden = false;
@@ -656,7 +722,7 @@ async function usersView() {
               try { await api.deleteUser(u.email); toast('Достъпът е премахнат'); load(); } catch (e) { toast(niceError(e), 'err'); }
             } }, 'Премахни'),
           ),
-        ));
+        ), editBox);
       }
       saverEl.innerHTML = '';
       saverEl.append(permanent
