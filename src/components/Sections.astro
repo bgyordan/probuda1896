@@ -5,6 +5,7 @@ import PostCard from './PostCard.astro';
 import Contacts from './Contacts.astro';
 import ContactForm from './ContactForm.astro';
 import Gallery from './Gallery.astro';
+import Icon from './Icon.astro';
 const { sections } = Astro.props;
 const posts = (await getCollection('posts', (p) => !p.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
 const team = (await getCollection('team')).sort((a, b) => a.data.order - b.data.order);
@@ -18,7 +19,7 @@ const hasAside = (s: any) => s.aside_title || s.aside_items || s.aside_big || s.
 const today = new Date().toISOString().slice(0, 10);
 const iso = (d?: Date) => (d ? d.toISOString().slice(0, 10) : '');
 const hidden = (s: any) => s.type === 'posts' && !posts.length && !s.empty;
-const noHead = (s: any) => ['cta', 'mission', 'quote'].includes(s.type) || isYear(s) || (s.type === 'posts' && !posts.length && !s.empty);
+const noHead = (s: any) => ['cta', 'mission', 'quote', 'spotlight'].includes(s.type) || isYear(s) || (s.type === 'posts' && !posts.length && !s.empty);
 const lines = (t?: string) => (t || '').split('\n');
 ---
 {sections.filter((s: any) => !hidden(s)).map((s: any, si: number) => (
@@ -70,6 +71,7 @@ const lines = (t?: string) => (t || '').split('\n');
                 <>
                   {s.style === 'numbered' && <span class="num">{pad(i)}</span>}
                   {s.style === 'groups' && <span class="gicon" aria-hidden="true">{(it.title || '?').trim().charAt(0)}</span>}
+                  {s.style === 'arches' && (it.image ? <span class="arch"><img src={it.image} alt="" loading="lazy" /></span> : <span class="arch arch-icon"><Icon name={it.icon} /></span>)}
                   {it.meta && <span class="meta">{it.meta}</span>}
                   {it.title && <h3>{it.title}</h3>}
                   {it.text && <p set:html={mdInline(it.text)} />}
@@ -81,6 +83,20 @@ const lines = (t?: string) => (t || '').split('\n');
           </div>
           {s.note && <div class="note" set:html={mdInline(s.note)} />}
         </>
+      )}
+
+      {s.type === 'spotlight' && (
+        <div class="spotlight">
+          <div class="spot-text">
+            {s.label && <div class="label">{s.label}</div>}
+            {s.heading && <h2 set:html={accent(s.heading)} />}
+            {s.body && <div class="prose" set:html={md(s.body)} />}
+            {s.buttons && <div class="btns">{s.buttons.map((b: any) => <a class="btn" href={b.link}>{b.text}</a>)}</div>}
+          </div>
+          {s.facts && (
+            <dl class="plaques">{s.facts.map((f: any) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}</dl>
+          )}
+        </div>
       )}
 
       {s.type === 'stats' && (

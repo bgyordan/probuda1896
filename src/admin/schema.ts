@@ -33,16 +33,25 @@ export const SECTION_TYPES: Record<string, { name: string; icon: string; desc: s
     label, heading, { key: 'intro', label: 'Въвеждащ текст', type: 'rich', small: true },
     { key: 'style', label: 'Вид на картите', type: 'select', options: [
       { value: 'plain', label: 'Обикновени' }, { value: 'numbered', label: 'С номера 01, 02, 03…' },
-      { value: 'links', label: 'Връзки със стрелка' }, { value: 'groups', label: 'Колективи (кръгче с буква)' }, { value: 'calendar', label: 'Календар на зелена лента' }, { value: 'steps', label: 'Големи карти (Включи се)' }] },
+      { value: 'links', label: 'Връзки със стрелка' }, { value: 'arches', label: 'Арки със снимка или икона' }, { value: 'groups', label: 'Колективи (кръгче с буква)' }, { value: 'calendar', label: 'Календар (билети)' }, { value: 'steps', label: 'Големи карти (Включи се)' }] },
     { key: 'columns', label: 'Карти на ред', type: 'select', options: [{ value: 3, label: '3' }, { value: 2, label: '2' }, { value: 4, label: '4' }, { value: 6, label: '6' }] },
     { key: 'items', label: 'Карти', type: 'list', itemLabel: 'Карта', fields: [
       { key: 'meta', label: 'Малък надпис (по желание)', type: 'text' },
       { key: 'title', label: 'Заглавие', type: 'text' },
       { key: 'text', label: 'Текст', type: 'textarea' },
       { key: 'link', label: 'Води към (по желание)', type: 'text', placeholder: '/kontakti/' },
+      { key: 'image', label: 'Снимка (за вид „Арки“)', type: 'image' },
+      { key: 'icon', label: 'Икона, ако няма снимка (за вид „Арки“)', type: 'select', options: [
+        { value: '', label: '—' }, { value: 'folk', label: 'Шевица' }, { value: 'theatre', label: 'Театрални маски' }, { value: 'book', label: 'Книга' },
+        { value: 'needle', label: 'Игла и конец' }, { value: 'star', label: 'Звезда' }, { value: 'drop', label: 'Капка вода' }, { value: 'music', label: 'Ноти' }, { value: 'sun', label: 'Слънце' }] },
     ] },
     { key: 'note', label: 'Бележка под картите', type: 'text' },
   ] },
+  spotlight: { name: 'Прожектор (театър)', icon: '🎭', desc: 'Тъмна секция със завеса – за нещо, с което се гордеем', fields: [
+    label, heading, { key: 'body', label: 'Текст', type: 'rich' },
+    { key: 'facts', label: 'Табелки вдясно', type: 'list', itemLabel: 'Табелка', summary: (o: any) => [o.label, o.value].filter(Boolean).join(': '), fields: [
+      { key: 'label', label: 'Малък надпис', type: 'text' }, { key: 'value', label: 'Текст', type: 'text' }] },
+    buttons] },
   stats: { name: 'Числа', icon: '🔢', desc: 'Големи числа с кратко описание', fields: [label, heading, stats] },
   mission: { name: 'Тъмно каре', icon: '🟩', desc: 'Тъмнозелено каре с текст и числа', fields: [label, heading, { key: 'text', label: 'Текст', type: 'textarea' }, stats] },
   list: { name: 'Списък', icon: '📋', desc: 'Номериран списък или етикети', fields: [
@@ -98,7 +107,8 @@ export const HERO_FIELDS: Field[] = [
   { key: 'title', label: 'Голямо заглавие', type: 'text', hint: TITLE_HINT, big: true },
   { key: 'subtitle', label: 'Подзаглавие', type: 'text' },
   { key: 'text', label: 'Текст до заглавието', type: 'rich', small: true },
-  { key: 'image', label: 'Голяма снимка на фона (само за началната страница)', type: 'image' },
+  { key: 'image', label: 'Снимка в арката (само за началната страница)', type: 'image' },
+  { key: 'watermark', label: 'Печат върху снимката (напр. 1896)', type: 'text' },
   buttons,
 ];
 

@@ -1,17 +1,18 @@
 ---
-import '@fontsource/sofia-sans/cyrillic-400.css';
-import '@fontsource/sofia-sans/latin-400.css';
-import '@fontsource/sofia-sans/cyrillic-400-italic.css';
-import '@fontsource/sofia-sans/latin-400-italic.css';
-import '@fontsource/sofia-sans/cyrillic-600.css';
-import '@fontsource/sofia-sans/latin-600.css';
-import '@fontsource/sofia-sans/cyrillic-700.css';
-import '@fontsource/sofia-sans/latin-700.css';
-import '@fontsource/sofia-sans-condensed/cyrillic-700.css';
-import '@fontsource/sofia-sans-condensed/latin-700.css';
-import '@fontsource/sofia-sans-condensed/cyrillic-800.css';
-import '@fontsource/sofia-sans-condensed/latin-800.css';
+import '@fontsource/golos-text/cyrillic-400.css';
+import '@fontsource/golos-text/latin-400.css';
+import '@fontsource/golos-text/cyrillic-600.css';
+import '@fontsource/golos-text/latin-600.css';
+import '@fontsource/golos-text/cyrillic-700.css';
+import '@fontsource/golos-text/latin-700.css';
+import '@fontsource/playfair-display/cyrillic-600.css';
+import '@fontsource/playfair-display/latin-600.css';
+import '@fontsource/playfair-display/cyrillic-700.css';
+import '@fontsource/playfair-display/latin-700.css';
+import '@fontsource/playfair-display/cyrillic-600-italic.css';
+import '@fontsource/playfair-display/latin-600-italic.css';
 import '../styles/site.css';
+import '../styles/probuda.css';
 import { settings, tel } from '../lib/util';
 interface Props { title: string; description?: string; image?: string; }
 const { title, description, image } = Astro.props;
@@ -38,7 +39,7 @@ import Chatbot from '../components/Chatbot.astro';
   {image && <meta property="og:image" content={new URL(image, Astro.site)} />}
   <link rel="icon" href="/favicon.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <meta name="theme-color" content="#1e4d1e" />
+  <meta name="theme-color" content="#0f2a3d" />
   <link rel="alternate" type="application/rss+xml" title={settings.site_name} href="/feed/" />
 </head>
 <body>
@@ -50,7 +51,7 @@ import Chatbot from '../components/Chatbot.astro';
       <button type="button" class="textsize" id="textsize" aria-pressed="false" title="По-едър текст"><span aria-hidden="true">А<sup>+</sup></span> По-едър текст</button>
     </div>
   </div>
-  <div class="shevica" aria-hidden="true"></div>
+  <div class="flame-line" aria-hidden="true"></div>
   <header class="header">
     <div class="wrap header-in">
       <a href="/" class="brand">
@@ -81,7 +82,8 @@ import Chatbot from '../components/Chatbot.astro';
   </header>
   <main id="main"><slot /></main>
   <footer class="footer">
-    <div class="shevica" aria-hidden="true"></div>
+    <img class="footer-mark" src={settings.logo} alt="" aria-hidden="true" width="420" height="420" loading="lazy" />
+    <div class="flame-line" aria-hidden="true"></div>
     <div class="wrap footer-grid">
       <div class="footer-about">
         <a href="/" class="footer-brand"><img src={settings.logo} alt="" width="64" height="64" class="footer-logo" /><span><b>{settings.short_name}</b><small>Народно читалище</small></span></a>

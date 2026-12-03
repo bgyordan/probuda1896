@@ -4,34 +4,30 @@ const { hero } = Astro.props;
 const isImage = hero.style === 'image' && hero.image;
 ---
 {isImage ? (
-  <section class="hero-img">
-    <img class="hero-bg" src={hero.image} alt="" fetchpriority="high" />
-    <div class="hero-shade" aria-hidden="true"></div>
-    <div class="hero-line" aria-hidden="true"></div>
-    <div class="wrap hero-img-in">
-      <div class="hero-left">
+  <section class="dawn">
+    <div class="dawn-rays" aria-hidden="true"></div>
+    <div class="dawn-sun" aria-hidden="true"></div>
+    <div class="wrap dawn-in">
+      <div class="dawn-text">
         {hero.label && <div class="label">{hero.label}</div>}
         <h1 set:html={accent(hero.title)} />
         {hero.text && <div class="hero-text" set:html={md(hero.text)} />}
         {hero.buttons && <div class="btns">{hero.buttons.map((b) => <a class={b.outline ? 'btn ghost' : 'btn'} href={b.link}>{b.text}</a>)}</div>}
       </div>
-      {hero.links && (
-        <div class="hero-links">
-          {hero.links.map((l) => (
-            <a href={l.link} class="glass"><strong>{l.title}</strong><span>{l.text}</span><i aria-hidden="true">→</i></a>
-          ))}
-        </div>
-      )}
+      <figure class="dawn-arch">
+        <img src={hero.image} alt="" fetchpriority="high" />
+        {hero.watermark && <span class="seal" aria-hidden="true"><small>от</small><b>{hero.watermark}</b></span>}
+      </figure>
     </div>
     {hero.stats && (
-      <dl class="hero-stats"><div class="wrap">{hero.stats.map((s) => <div><dt>{s.label}</dt><dd>{s.value}</dd></div>)}</div></dl>
+      <dl class="dawn-stats wrap">{hero.stats.map((s) => <div><dd>{s.value}</dd><dt>{s.label}</dt></div>)}</dl>
     )}
   </section>
 ) : (
   <section class="hero">
+    <div class="dawn-rays" aria-hidden="true"></div>
     <div class="wrap hero-grid">
       <div class="hero-head">
-        {hero.watermark && <div class="watermark" aria-hidden="true">{hero.watermark}</div>}
         {hero.label && <div class="label">{hero.label}</div>}
         <h1 set:html={accent(hero.title)} />
         {hero.subtitle && <p class="subtitle">{hero.subtitle}</p>}
@@ -39,7 +35,7 @@ const isImage = hero.style === 'image' && hero.image;
       {(hero.text || hero.buttons) && (
         <div class="hero-body">
           {hero.text && <div class="lead" set:html={md(hero.text)} />}
-          {hero.buttons && <div class="btns">{hero.buttons.map((b) => <a class={b.outline ? 'btn ghost-dark' : 'btn'} href={b.link}>{b.text}</a>)}</div>}
+          {hero.buttons && <div class="btns">{hero.buttons.map((b) => <a class={b.outline ? 'btn ghost' : 'btn'} href={b.link}>{b.text}</a>)}</div>}
         </div>
       )}
     </div>

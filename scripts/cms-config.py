@@ -12,7 +12,7 @@ def img(name, label, **kw): return {'name': name, 'label': label, 'widget': 'ima
 def opt(f): return {**f, 'required': False}
 link = [s('text', 'Текст'), s('link', 'Връзка (напр. /kontakti/)'), b('outline', 'Прозрачен бутон')]
 stat = [s('value', 'Число / стойност'), s('label', 'Описание')]
-item = [opt(s('meta', 'Надзаглавие')), opt(s('title', 'Заглавие')), opt(t('text', 'Текст')), opt(s('link', 'Връзка'))]
+item = [opt(s('meta', 'Надзаглавие')), opt(s('title', 'Заглавие')), opt(t('text', 'Текст')), opt(s('link', 'Връзка')), img('image', 'Снимка (за арки)'), opt(s('icon', 'Икона (folk, theatre, book, needle, star, drop, music, sun)'))]
 TITLE_HINT = 'Думи между *звездички* се показват в цветен курсив.'
 lbl = opt(s('label', 'Малък надпис над секцията'))
 head = opt(s('heading', 'Заглавие', hint=TITLE_HINT))
@@ -26,7 +26,7 @@ types = [
   {'name': 'cards', 'label': 'Карти', 'widget': 'object', 'fields': [lbl, head, opt(mdw('intro', 'Въвеждащ текст')),
     {'name': 'style', 'label': 'Вид', 'widget': 'select', 'required': False, 'options': [
       {'label': 'Обикновени', 'value': 'plain'}, {'label': 'Номерирани (01, 02…)', 'value': 'numbered'},
-      {'label': 'Връзки със стрелка', 'value': 'links'}, {'label': 'Колективи (кръгче с буква)', 'value': 'groups'}, {'label': 'Календар на зелена лента', 'value': 'calendar'}, {'label': 'Големи карти', 'value': 'steps'}]},
+      {'label': 'Връзки със стрелка', 'value': 'links'}, {'label': 'Арки със снимка или икона', 'value': 'arches'}, {'label': 'Колективи (кръгче с буква)', 'value': 'groups'}, {'label': 'Календар (билети)', 'value': 'calendar'}, {'label': 'Големи карти', 'value': 'steps'}]},
     {'name': 'columns', 'label': 'Колони', 'widget': 'select', 'options': [2, 3, 4, 6], 'default': 3, 'required': False},
     {'name': 'items', 'label': 'Карти', 'widget': 'list', 'fields': item, 'summary': '{{fields.title}}'},
     opt(s('note', 'Бележка под картите'))]},
@@ -37,6 +37,9 @@ types = [
   {'name': 'list', 'label': 'Списък (ценности / етикети)', 'widget': 'object', 'fields': [lbl, head,
     {'name': 'style', 'label': 'Вид', 'widget': 'select', 'required': False, 'options': [{'label': 'Номериран списък', 'value': 'values'}, {'label': 'Етикети', 'value': 'chips'}]},
     {'name': 'items', 'label': 'Елементи', 'widget': 'list'}]},
+  {'name': 'spotlight', 'label': 'Прожектор (театър)', 'widget': 'object', 'fields': [lbl, head, opt(mdw('body', 'Текст')),
+    {'name': 'facts', 'label': 'Табелки', 'widget': 'list', 'required': False, 'fields': [s('label', 'Малък надпис'), s('value', 'Текст')]},
+    {'name': 'buttons', 'label': 'Бутони', 'widget': 'list', 'fields': link, 'required': False}]},
   {'name': 'quote', 'label': 'Цитат', 'widget': 'object', 'fields': [t('text', 'Цитат'), opt(s('cite', 'Подпис под цитата')),
     {'name': 'buttons', 'label': 'Бутони', 'widget': 'list', 'fields': link, 'required': False}]},
   {'name': 'timeline', 'label': 'Хронология / календар', 'widget': 'object', 'fields': [lbl, head,
@@ -61,7 +64,7 @@ page_fields = [
   opt(t('description', 'Описание за Google (до 160 знака)')),
   {'name': 'hero', 'label': 'Горна част (заглавие)', 'widget': 'object', 'collapsed': False, 'fields': [
     opt(s('label', 'Малък надпис')), s('title', 'Голямо заглавие', hint=TITLE_HINT), opt(s('subtitle', 'Подзаглавие')),
-    opt(mdw('text', 'Текст')), opt(s('watermark', 'Голям блед надпис на фона')),
+    opt(mdw('text', 'Текст')), opt(s('watermark', 'Печат върху снимката (напр. 1896)')),
     {'name': 'style', 'label': 'Вид', 'widget': 'select', 'required': False, 'options': [{'label': 'Светъл', 'value': 'plain'}, {'label': 'Голяма снимка', 'value': 'image'}]},
     img('image', 'Снимка (за вид „Голяма снимка“)'),
     {'name': 'buttons', 'label': 'Бутони', 'widget': 'list', 'fields': link, 'required': False},

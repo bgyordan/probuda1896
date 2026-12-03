@@ -265,7 +265,7 @@ collections:
         - quote
         required: false
       - name: watermark
-        label: Голям блед надпис на фона
+        label: Печат върху снимката (напр. 1896)
         widget: string
         required: false
       - name: style
@@ -314,6 +314,14 @@ collections:
           required: false
         - name: link
           label: Връзка
+          widget: string
+          required: false
+        - name: image
+          label: Снимка (за арки)
+          widget: image
+          required: false
+        - name: icon
+          label: Икона (folk, theatre, book, needle, star, drop, music, sun)
           widget: string
           required: false
         required: false
@@ -436,9 +444,11 @@ collections:
             value: numbered
           - label: Връзки със стрелка
             value: links
+          - label: Арки със снимка или икона
+            value: arches
           - label: Колективи (кръгче с буква)
             value: groups
-          - label: Календар на зелена лента
+          - label: Календар (билети)
             value: calendar
           - label: Големи карти
             value: steps
@@ -505,6 +515,41 @@ collections:
         - name: items
           label: Елементи
           widget: list
+      - name: spotlight
+        label: Прожектор (театър)
+        widget: object
+        fields:
+        - *id001
+        - *id002
+        - name: body
+          label: Текст
+          widget: markdown
+          buttons:
+          - bold
+          - italic
+          - link
+          - heading-two
+          - heading-three
+          - bulleted-list
+          - numbered-list
+          - quote
+          required: false
+        - name: facts
+          label: Табелки
+          widget: list
+          required: false
+          fields:
+          - name: label
+            label: Малък надпис
+            widget: string
+          - name: value
+            label: Текст
+            widget: string
+        - name: buttons
+          label: Бутони
+          widget: list
+          fields: *id005
+          required: false
       - name: quote
         label: Цитат
         widget: object

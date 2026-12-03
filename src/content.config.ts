@@ -5,12 +5,12 @@ import { z } from 'astro/zod';
 const link = z.object({ text: z.string(), link: z.string(), outline: z.boolean().optional() });
 const item = z.object({
   title: z.string().optional(), text: z.string().optional(), link: z.string().optional(), meta: z.string().optional(),
-  song_title: z.string().optional(), song: z.string().optional(),
+  song_title: z.string().optional(), song: z.string().optional(), image: z.string().optional(), icon: z.string().optional(),
 });
 const stat = z.object({ value: z.coerce.string(), label: z.string() });
 
 const section = z.object({
-  type: z.enum(['text', 'cards', 'stats', 'mission', 'list', 'quote', 'cta', 'team', 'documents', 'posts', 'events', 'contact', 'timeline', 'gallery']),
+  type: z.enum(['text', 'cards', 'stats', 'mission', 'list', 'quote', 'cta', 'team', 'documents', 'posts', 'events', 'contact', 'timeline', 'gallery', 'spotlight']),
   label: z.string().optional(),
   heading: z.string().optional(),
   intro: z.string().optional(),
