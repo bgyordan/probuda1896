@@ -1,20 +1,18 @@
 ---
-// Всички звена като карти – на началната страница и на „Дейности“.
+// Звената като указател: голямо име, едно изречение, година. При посочване – цвят и снимка.
 import Icon from './Icon.astro';
 import { getUnits, unitUrl } from '../lib/util';
 const units = await getUnits();
 ---
-<div class="unit-tiles" style={`--n:${Math.min(units.length, 5)}`}>
+<ul class="unit-index">
   {units.map((u) => (
-    <a class="unit-tile" href={unitUrl(u)} style={`--u:${u.data.color}`}>
-      <span class="ut-media">
-        {u.data.image ? <img src={u.data.image} alt="" loading="lazy" /> : <span class="ut-icon"><Icon name={u.data.icon} /></span>}
-      </span>
-      <span class="ut-body">
-        <h3>{u.data.short}</h3>
-        {u.data.tagline && <p>{u.data.tagline}</p>}
-        {u.data.since && <small>От {u.data.since} г.</small>}
-      </span>
-    </a>
+    <li>
+      <a href={unitUrl(u)} style={`--u:${u.data.color}`}>
+        <span class="ui-thumb" aria-hidden="true">{u.data.image ? <img src={u.data.image} alt="" loading="lazy" /> : <span class="ut-icon"><Icon name={u.data.icon} /></span>}</span>
+        <span class="ui-name">{u.data.short}</span>
+        <span class="ui-tag">{u.data.tagline}</span>
+        <span class="ui-since">{u.data.since ? <><i>от</i> {u.data.since}</> : ''}</span>
+      </a>
+    </li>
   ))}
-</div>
+</ul>
