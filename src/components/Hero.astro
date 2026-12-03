@@ -5,20 +5,18 @@ const isImage = hero.style === 'image' && hero.image;
 ---
 {isImage ? (
   <section class="front">
-    <div class="wrap">
-      <div class="front-top">
+    <div class="wrap front-grid">
+      <div class="front-text">
+        <img class="front-emblem" src="/logo.png" alt="" width="84" height="84" />
         {hero.label && <p class="front-kicker">{hero.label}</p>}
-        {hero.watermark && <p class="front-year"><i>от</i> {hero.watermark}</p>}
+        <h1 class="front-title" set:html={accent(hero.title)} />
+        {hero.text && <div class="front-lead" set:html={md(hero.text)} />}
+        {hero.buttons && <div class="btns">{hero.buttons.map((b) => <a class={b.outline ? 'btn ghost' : 'btn'} href={b.link}>{b.text}</a>)}</div>}
       </div>
-      <h1 class="front-title" set:html={accent(hero.title)} />
       <figure class="front-photo">
         <img src={hero.image} alt="" fetchpriority="high" />
         {hero.subtitle && <figcaption>{hero.subtitle}</figcaption>}
       </figure>
-      <div class="front-bottom">
-        {hero.text && <div class="front-lead" set:html={md(hero.text)} />}
-        {hero.buttons && <div class="btns">{hero.buttons.map((b) => <a class={b.outline ? 'btn ghost' : 'btn'} href={b.link}>{b.text}</a>)}</div>}
-      </div>
     </div>
   </section>
 ) : (
