@@ -1,0 +1,19 @@
+name: wp-export
+on:
+  push:
+    branches: [wp-export]
+    paths: [scripts/wp_export.py, .github/workflows/wp-export.yml]
+permissions:
+  contents: write
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/wp_export.py
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add export
+          git commit -m "Изтеглено съдържание от zora-1912.com (WordPress)" || echo nothing
+          git push
