@@ -1,0 +1,260 @@
+[
+ {
+  "id": 3363,
+  "global_id": "probuda-1896.bg?id=3363",
+  "global_id_lineage": [
+   "probuda-1896.bg?id=3363"
+  ],
+  "author": "1",
+  "status": "publish",
+  "date": "2026-05-08 13:08:31",
+  "date_utc": "2026-05-08 13:08:31",
+  "modified": "2026-05-08 13:10:27",
+  "modified_utc": "2026-05-08 13:10:27",
+  "url": "https://probuda-1896.bg/event/%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d1%80%d1%82-%d0%bd%d0%b0-%d1%84%d0%be%d0%bb%d0%ba%d0%bb%d0%be%d1%80%d0%bd%d0%b0-%d0%b3%d1%80%d1%83%d0%bf%d0%b0/",
+  "rest_url": "https://probuda-1896.bg/wp-json/tribe/events/v1/events/3363",
+  "title": "„Концерт на Фолклорна група",
+  "description": "<p>Тест</p>",
+  "excerpt": "",
+  "slug": "%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d1%80%d1%82-%d0%bd%d0%b0-%d1%84%d0%be%d0%bb%d0%ba%d0%bb%d0%be%d1%80%d0%bd%d0%b0-%d0%b3%d1%80%d1%83%d0%bf%d0%b0",
+  "image": {
+   "url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-scaled.png",
+   "id": 3480,
+   "extension": "png",
+   "width": 2560,
+   "height": 1396,
+   "filesize": 1258781,
+   "sizes": {
+    "medium": {
+     "width": 300,
+     "height": 164,
+     "mime-type": "image/png",
+     "filesize": 43517,
+     "url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-300x164.png"
+    },
+    "large": {
+     "width": 1024,
+     "height": 559,
+     "mime-type": "image/png",
+     "filesize": 299398,
+     "url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-1024x559.png"
+    },
+    "thumbnail": {
+     "width": 150,
+     "height": 150,
+     "mime-type": "image/png",
+     "filesize": 37139,
+     "url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-150x150.png"
+    },
+    "medium_large": {
+     "width": 768,
+     "height": 419,
+     "mime-type": "image/png",
+     "filesize": 192448,
+     "url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-768x419.png"
+    },
+    "1536x1536": {
+     "width": 1536,
+     "height": 838,
+     "mime-type": "image/png",
+     "filesize": 559744,
+     "url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-1536x838.png"
+    },
+    "2048x2048": {
+     "width": 2048,
+     "height": 1117,
+     "mime-type": "image/png",
+     "filesize": 883398,
+     "url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-2048x1117.png"
+    }
+   },
+   "original_image": "logo_transparent.png"
+  },
+  "all_day": false,
+  "start_date": "2026-05-08 16:00:00",
+  "start_date_details": {
+   "year": "2026",
+   "month": "05",
+   "day": "08",
+   "hour": "16",
+   "minutes": "00",
+   "seconds": "00"
+  },
+  "end_date": "2026-05-08 17:00:00",
+  "end_date_details": {
+   "year": "2026",
+   "month": "05",
+   "day": "08",
+   "hour": "17",
+   "minutes": "00",
+   "seconds": "00"
+  },
+  "utc_start_date": "2026-05-08 16:00:00",
+  "utc_start_date_details": {
+   "year": "2026",
+   "month": "05",
+   "day": "08",
+   "hour": "16",
+   "minutes": "00",
+   "seconds": "00"
+  },
+  "utc_end_date": "2026-05-08 17:00:00",
+  "utc_end_date_details": {
+   "year": "2026",
+   "month": "05",
+   "day": "08",
+   "hour": "17",
+   "minutes": "00",
+   "seconds": "00"
+  },
+  "timezone": "UTC+0",
+  "timezone_abbr": "UTC+0",
+  "cost": "",
+  "cost_details": {
+   "currency_symbol": "$",
+   "currency_code": "USD",
+   "currency_position": "prefix",
+   "values": []
+  },
+  "website": "",
+  "show_map": true,
+  "show_map_link": true,
+  "hide_from_listings": false,
+  "sticky": false,
+  "featured": false,
+  "categories": [],
+  "tags": [],
+  "venue": [],
+  "organizer": [],
+  "custom_fields": []
+ },
+ {
+  "id": 3400,
+  "global_id": "probuda-1896.bg?id=3400",
+  "global_id_lineage": [
+   "probuda-1896.bg?id=3400"
+  ],
+  "author": "1",
+  "status": "publish",
+  "date": "2026-05-08 20:01:35",
+  "date_utc": "2026-05-08 20:01:35",
+  "modified": "2026-05-08 20:01:35",
+  "modified_utc": "2026-05-08 20:01:35",
+  "url": "https://probuda-1896.bg/event/%d0%bf%d1%80%d0%be%d0%bb%d0%b5%d1%82%d0%b5%d0%bd-%d1%84%d0%be%d0%bb%d0%ba%d0%bb%d0%be%d1%80%d0%b5%d0%bd-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d1%80%d1%82/",
+  "rest_url": "https://probuda-1896.bg/wp-json/tribe/events/v1/events/3400",
+  "title": "Пролетен фолклорен концерт",
+  "description": "<p><img loading=\"lazy\" decoding=\"async\" class=\"alignnone size-medium wp-image-3387\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/05/Gemini_Generated_Image_gde2ukgde2ukgde2-1-300x164.png\" alt=\"\" width=\"300\" height=\"164\" /></p>\n<p>Скъпи приятели и съграждани,</p>\n<p>Пролетта е време за пробуждане, за ново начало и за онази неповторима енергия, която само българският ритъм може да даде! Имаме огромното удоволствие да ви поканим на нашия традиционен <strong>Пролетен концерт</strong>, който ще превърне сцената на Народно читалище „Пробуда-1896“ в истински празник на цветовете, звуците и традициите.</p>\n<p>Нашите самодейци са подготвили специална програма, в която ще видите:</p>\n<ul class=\"wp-block-list\">\n<li><strong>Пъстри народни носии</strong>, пазени с любов и предавани от поколение на поколение. 👗</li>\n<li><strong>Вихрени танци</strong>, които ще накарат сърцата ви да заиграят в ритъма на ръченицата. 🕺</li>\n<li><strong>Звънки народни песни</strong>, изпълнени от нашите фолклорни групи, които пазят духа на Суворово жив. 🎤</li>\n</ul>\n<p>Този концерт не е просто събитие – той е споделена емоция и доказателство, че нашето читалище е туптящото сърце на културния ни живот. Нека заедно посрещнем най-красивия сезон с усмивка и вдъхновение!</p>\n<p>📍 <strong>Къде:</strong> Големия салон на читалището 📅 <strong>Кога:</strong> [Сложи дата и час] 🎟️ <strong>Вход:</strong> Свободен</p>\n<p>Очакваме ви, за да превърнем този пролетен ден в незабравим спомен! ✨</p>",
+  "excerpt": "",
+  "slug": "%d0%bf%d1%80%d0%be%d0%bb%d0%b5%d1%82%d0%b5%d0%bd-%d1%84%d0%be%d0%bb%d0%ba%d0%bb%d0%be%d1%80%d0%b5%d0%bd-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d1%80%d1%82",
+  "image": {
+   "url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-scaled.png",
+   "id": 3480,
+   "extension": "png",
+   "width": 2560,
+   "height": 1396,
+   "filesize": 1258781,
+   "sizes": {
+    "medium": {
+     "width": 300,
+     "height": 164,
+     "mime-type": "image/png",
+     "filesize": 43517,
+     "url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-300x164.png"
+    },
+    "large": {
+     "width": 1024,
+     "height": 559,
+     "mime-type": "image/png",
+     "filesize": 299398,
+     "url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-1024x559.png"
+    },
+    "thumbnail": {
+     "width": 150,
+     "height": 150,
+     "mime-type": "image/png",
+     "filesize": 37139,
+     "url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-150x150.png"
+    },
+    "medium_large": {
+     "width": 768,
+     "height": 419,
+     "mime-type": "image/png",
+     "filesize": 192448,
+     "url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-768x419.png"
+    },
+    "1536x1536": {
+     "width": 1536,
+     "height": 838,
+     "mime-type": "image/png",
+     "filesize": 559744,
+     "url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-1536x838.png"
+    },
+    "2048x2048": {
+     "width": 2048,
+     "height": 1117,
+     "mime-type": "image/png",
+     "filesize": 883398,
+     "url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-2048x1117.png"
+    }
+   },
+   "original_image": "logo_transparent.png"
+  },
+  "all_day": true,
+  "start_date": "2026-05-10 00:00:00",
+  "start_date_details": {
+   "year": "2026",
+   "month": "05",
+   "day": "10",
+   "hour": "00",
+   "minutes": "00",
+   "seconds": "00"
+  },
+  "end_date": "2026-05-10 23:59:59",
+  "end_date_details": {
+   "year": "2026",
+   "month": "05",
+   "day": "10",
+   "hour": "23",
+   "minutes": "59",
+   "seconds": "59"
+  },
+  "utc_start_date": "2026-05-10 00:00:00",
+  "utc_start_date_details": {
+   "year": "2026",
+   "month": "05",
+   "day": "10",
+   "hour": "00",
+   "minutes": "00",
+   "seconds": "00"
+  },
+  "utc_end_date": "2026-05-10 23:59:59",
+  "utc_end_date_details": {
+   "year": "2026",
+   "month": "05",
+   "day": "10",
+   "hour": "23",
+   "minutes": "59",
+   "seconds": "59"
+  },
+  "timezone": "UTC+0",
+  "timezone_abbr": "UTC+0",
+  "cost": "",
+  "cost_details": {
+   "currency_symbol": "$",
+   "currency_code": "USD",
+   "currency_position": "prefix",
+   "values": []
+  },
+  "website": "",
+  "show_map": true,
+  "show_map_link": true,
+  "hide_from_listings": false,
+  "sticky": false,
+  "featured": false,
+  "categories": [],
+  "tags": [],
+  "venue": [],
+  "organizer": [],
+  "custom_fields": []
+ }
+]

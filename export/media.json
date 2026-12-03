@@ -1,0 +1,2993 @@
+[
+ {
+  "id": 3821,
+  "date": "2026-08-08T15:03:53",
+  "date_gmt": "2026-08-08T15:03:53",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2026/08/veze-dress06.jpg"
+  },
+  "modified": "2026-08-08T15:03:53",
+  "modified_gmt": "2026-08-08T15:03:53",
+  "slug": "veze-dress06",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/kolekciya/%d1%82%d0%b5%d1%81%d1%82-%d0%bf%d1%80%d0%b5%d1%81%d1%82%d0%b8%d0%bb%d0%ba%d0%b0-%d1%82%d1%80%d0%b0%d0%ba%d0%b8%d1%8f/veze-dress06/",
+  "title": {
+   "rendered": "veze-dress06"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-3821",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2026/08/veze-dress06.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/08/veze-dress06-300x300.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/08/veze-dress06-300x300.jpg 300w, https://probuda-1896.bg/wp-content/uploads/2026/08/veze-dress06-150x150.jpg 150w, https://probuda-1896.bg/wp-content/uploads/2026/08/veze-dress06-768x768.jpg 768w, https://probuda-1896.bg/wp-content/uploads/2026/08/veze-dress06.jpg 1000w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+   "width": 1000,
+   "height": 1000,
+   "file": "2026/08/veze-dress06.jpg",
+   "filesize": 183821,
+   "sizes": {
+    "medium": {
+     "file": "veze-dress06-300x300.jpg",
+     "width": 300,
+     "height": 300,
+     "filesize": 31814,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/08/veze-dress06-300x300.jpg"
+    },
+    "thumbnail": {
+     "file": "veze-dress06-150x150.jpg",
+     "width": 150,
+     "height": 150,
+     "filesize": 9526,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/08/veze-dress06-150x150.jpg"
+    },
+    "medium_large": {
+     "file": "veze-dress06-768x768.jpg",
+     "width": 768,
+     "height": 768,
+     "filesize": 166695,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/08/veze-dress06-768x768.jpg"
+    },
+    "full": {
+     "file": "veze-dress06.jpg",
+     "width": 1000,
+     "height": 1000,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/08/veze-dress06.jpg"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": [],
+    "alt": ""
+   }
+  },
+  "post": 3818,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/08/veze-dress06.jpg",
+  "filename": "veze-dress06.jpg",
+  "filesize": 183821,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3821",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3821"
+    }
+   ],
+   "wp:attached-to": [
+    {
+     "embeddable": true,
+     "post_type": "probuda_exhibit",
+     "id": 3818,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/probuda_exhibit/3818"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3820,
+  "date": "2026-08-08T15:03:53",
+  "date_gmt": "2026-08-08T15:03:53",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03b-min.jpg"
+  },
+  "modified": "2026-08-08T15:03:53",
+  "modified_gmt": "2026-08-08T15:03:53",
+  "slug": "shevitza03b-min",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/kolekciya/%d1%82%d0%b5%d1%81%d1%82-%d0%bf%d1%80%d0%b5%d1%81%d1%82%d0%b8%d0%bb%d0%ba%d0%b0-%d1%82%d1%80%d0%b0%d0%ba%d0%b8%d1%8f/shevitza03b-min/",
+  "title": {
+   "rendered": "shevitza03b-min"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-3820",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03b-min.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"200\" height=\"300\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03b-min-200x300.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03b-min-200x300.jpg 200w, https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03b-min.jpg 600w\" sizes=\"auto, (max-width: 200px) 100vw, 200px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+   "width": 600,
+   "height": 900,
+   "file": "2026/08/shevitza03b-min.jpg",
+   "filesize": 81434,
+   "sizes": {
+    "medium": {
+     "file": "shevitza03b-min-200x300.jpg",
+     "width": 200,
+     "height": 300,
+     "filesize": 11874,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03b-min-200x300.jpg"
+    },
+    "thumbnail": {
+     "file": "shevitza03b-min-150x150.jpg",
+     "width": 150,
+     "height": 150,
+     "filesize": 5092,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03b-min-150x150.jpg"
+    },
+    "full": {
+     "file": "shevitza03b-min.jpg",
+     "width": 600,
+     "height": 900,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03b-min.jpg"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": [],
+    "alt": ""
+   }
+  },
+  "post": 3818,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03b-min.jpg",
+  "filename": "shevitza03b-min.jpg",
+  "filesize": 81434,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3820",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3820"
+    }
+   ],
+   "wp:attached-to": [
+    {
+     "embeddable": true,
+     "post_type": "probuda_exhibit",
+     "id": 3818,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/probuda_exhibit/3818"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3819,
+  "date": "2026-08-08T14:44:48",
+  "date_gmt": "2026-08-08T14:44:48",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03c-min.jpg"
+  },
+  "modified": "2026-08-08T14:44:48",
+  "modified_gmt": "2026-08-08T14:44:48",
+  "slug": "shevitza03c-min",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/kolekciya/%d1%82%d0%b5%d1%81%d1%82-%d0%bf%d1%80%d0%b5%d1%81%d1%82%d0%b8%d0%bb%d0%ba%d0%b0-%d1%82%d1%80%d0%b0%d0%ba%d0%b8%d1%8f/shevitza03c-min/",
+  "title": {
+   "rendered": "shevitza03c-min"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-3819",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03c-min.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"200\" height=\"300\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03c-min-200x300.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03c-min-200x300.jpg 200w, https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03c-min.jpg 600w\" sizes=\"auto, (max-width: 200px) 100vw, 200px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+   "width": 600,
+   "height": 900,
+   "file": "2026/08/shevitza03c-min.jpg",
+   "filesize": 132059,
+   "sizes": {
+    "medium": {
+     "file": "shevitza03c-min-200x300.jpg",
+     "width": 200,
+     "height": 300,
+     "filesize": 14954,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03c-min-200x300.jpg"
+    },
+    "thumbnail": {
+     "file": "shevitza03c-min-150x150.jpg",
+     "width": 150,
+     "height": 150,
+     "filesize": 6403,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03c-min-150x150.jpg"
+    },
+    "full": {
+     "file": "shevitza03c-min.jpg",
+     "width": 600,
+     "height": 900,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03c-min.jpg"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": [],
+    "alt": ""
+   }
+  },
+  "post": 3818,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03c-min.jpg",
+  "filename": "shevitza03c-min.jpg",
+  "filesize": 132059,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3819",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3819"
+    }
+   ],
+   "wp:attached-to": [
+    {
+     "embeddable": true,
+     "post_type": "probuda_exhibit",
+     "id": 3818,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/probuda_exhibit/3818"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3805,
+  "date": "2026-06-02T06:07:12",
+  "date_gmt": "2026-06-02T06:07:12",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2026/06/710573242_1413741570781573_5976106787596502255_n.jpg"
+  },
+  "modified": "2026-06-02T06:07:12",
+  "modified_gmt": "2026-06-02T06:07:12",
+  "slug": "710573242_1413741570781573_5976106787596502255_n",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/%d0%b4%d0%bd%d0%b5%d1%81-%d0%b5-1-%d1%8e%d0%bd%d0%b8-%d0%b4%d0%b5%d0%bd%d1%8f%d1%82-%d0%bd%d0%b0-%d0%b4%d0%b5%d1%82%d0%b5%d1%82%d0%be/710573242_1413741570781573_5976106787596502255_n/",
+  "title": {
+   "rendered": "710573242_1413741570781573_5976106787596502255_n"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-3805",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2026/06/710573242_1413741570781573_5976106787596502255_n.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"225\" height=\"300\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/06/710573242_1413741570781573_5976106787596502255_n-225x300.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/06/710573242_1413741570781573_5976106787596502255_n-225x300.jpg 225w, https://probuda-1896.bg/wp-content/uploads/2026/06/710573242_1413741570781573_5976106787596502255_n-768x1024.jpg 768w, https://probuda-1896.bg/wp-content/uploads/2026/06/710573242_1413741570781573_5976106787596502255_n-1152x1536.jpg 1152w, https://probuda-1896.bg/wp-content/uploads/2026/06/710573242_1413741570781573_5976106787596502255_n.jpg 1536w\" sizes=\"auto, (max-width: 225px) 100vw, 225px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+   "width": 1536,
+   "height": 2048,
+   "file": "2026/06/710573242_1413741570781573_5976106787596502255_n.jpg",
+   "filesize": 813101,
+   "sizes": {
+    "medium": {
+     "file": "710573242_1413741570781573_5976106787596502255_n-225x300.jpg",
+     "width": 225,
+     "height": 300,
+     "filesize": 14355,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710573242_1413741570781573_5976106787596502255_n-225x300.jpg"
+    },
+    "large": {
+     "file": "710573242_1413741570781573_5976106787596502255_n-768x1024.jpg",
+     "width": 768,
+     "height": 1024,
+     "filesize": 118565,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710573242_1413741570781573_5976106787596502255_n-768x1024.jpg"
+    },
+    "thumbnail": {
+     "file": "710573242_1413741570781573_5976106787596502255_n-150x150.jpg",
+     "width": 150,
+     "height": 150,
+     "filesize": 6098,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710573242_1413741570781573_5976106787596502255_n-150x150.jpg"
+    },
+    "medium_large": {
+     "file": "710573242_1413741570781573_5976106787596502255_n-768x1024.jpg",
+     "width": 768,
+     "height": 1024,
+     "filesize": 118565,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710573242_1413741570781573_5976106787596502255_n-768x1024.jpg"
+    },
+    "1536x1536": {
+     "file": "710573242_1413741570781573_5976106787596502255_n-1152x1536.jpg",
+     "width": 1152,
+     "height": 1536,
+     "filesize": 259743,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710573242_1413741570781573_5976106787596502255_n-1152x1536.jpg"
+    },
+    "full": {
+     "file": "710573242_1413741570781573_5976106787596502255_n.jpg",
+     "width": 1536,
+     "height": 2048,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710573242_1413741570781573_5976106787596502255_n.jpg"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": [],
+    "alt": ""
+   }
+  },
+  "post": 3797,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710573242_1413741570781573_5976106787596502255_n.jpg",
+  "filename": "710573242_1413741570781573_5976106787596502255_n.jpg",
+  "filesize": 813101,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3805",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3805"
+    }
+   ],
+   "wp:attached-to": [
+    {
+     "embeddable": true,
+     "post_type": "post",
+     "id": 3797,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/posts/3797"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3804,
+  "date": "2026-06-02T06:07:12",
+  "date_gmt": "2026-06-02T06:07:12",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2026/06/710447455_1413741504114913_2820804191544528956_n.jpg"
+  },
+  "modified": "2026-06-02T06:07:12",
+  "modified_gmt": "2026-06-02T06:07:12",
+  "slug": "710447455_1413741504114913_2820804191544528956_n",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/%d0%b4%d0%bd%d0%b5%d1%81-%d0%b5-1-%d1%8e%d0%bd%d0%b8-%d0%b4%d0%b5%d0%bd%d1%8f%d1%82-%d0%bd%d0%b0-%d0%b4%d0%b5%d1%82%d0%b5%d1%82%d0%be/710447455_1413741504114913_2820804191544528956_n/",
+  "title": {
+   "rendered": "710447455_1413741504114913_2820804191544528956_n"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-3804",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2026/06/710447455_1413741504114913_2820804191544528956_n.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"225\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/06/710447455_1413741504114913_2820804191544528956_n-300x225.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/06/710447455_1413741504114913_2820804191544528956_n-300x225.jpg 300w, https://probuda-1896.bg/wp-content/uploads/2026/06/710447455_1413741504114913_2820804191544528956_n-1024x768.jpg 1024w, https://probuda-1896.bg/wp-content/uploads/2026/06/710447455_1413741504114913_2820804191544528956_n-768x576.jpg 768w, https://probuda-1896.bg/wp-content/uploads/2026/06/710447455_1413741504114913_2820804191544528956_n-1536x1152.jpg 1536w, https://probuda-1896.bg/wp-content/uploads/2026/06/710447455_1413741504114913_2820804191544528956_n.jpg 2048w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+   "width": 2048,
+   "height": 1536,
+   "file": "2026/06/710447455_1413741504114913_2820804191544528956_n.jpg",
+   "filesize": 844949,
+   "sizes": {
+    "medium": {
+     "file": "710447455_1413741504114913_2820804191544528956_n-300x225.jpg",
+     "width": 300,
+     "height": 225,
+     "filesize": 20404,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710447455_1413741504114913_2820804191544528956_n-300x225.jpg"
+    },
+    "large": {
+     "file": "710447455_1413741504114913_2820804191544528956_n-1024x768.jpg",
+     "width": 1024,
+     "height": 768,
+     "filesize": 142998,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710447455_1413741504114913_2820804191544528956_n-1024x768.jpg"
+    },
+    "thumbnail": {
+     "file": "710447455_1413741504114913_2820804191544528956_n-150x150.jpg",
+     "width": 150,
+     "height": 150,
+     "filesize": 8570,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710447455_1413741504114913_2820804191544528956_n-150x150.jpg"
+    },
+    "medium_large": {
+     "file": "710447455_1413741504114913_2820804191544528956_n-768x576.jpg",
+     "width": 768,
+     "height": 576,
+     "filesize": 89747,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710447455_1413741504114913_2820804191544528956_n-768x576.jpg"
+    },
+    "1536x1536": {
+     "file": "710447455_1413741504114913_2820804191544528956_n-1536x1152.jpg",
+     "width": 1536,
+     "height": 1152,
+     "filesize": 292651,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710447455_1413741504114913_2820804191544528956_n-1536x1152.jpg"
+    },
+    "full": {
+     "file": "710447455_1413741504114913_2820804191544528956_n.jpg",
+     "width": 2048,
+     "height": 1536,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710447455_1413741504114913_2820804191544528956_n.jpg"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": [],
+    "alt": ""
+   }
+  },
+  "post": 3797,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710447455_1413741504114913_2820804191544528956_n.jpg",
+  "filename": "710447455_1413741504114913_2820804191544528956_n.jpg",
+  "filesize": 844949,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3804",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3804"
+    }
+   ],
+   "wp:attached-to": [
+    {
+     "embeddable": true,
+     "post_type": "post",
+     "id": 3797,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/posts/3797"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3803,
+  "date": "2026-06-02T06:07:11",
+  "date_gmt": "2026-06-02T06:07:11",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2026/06/710597504_1413741447448252_811583272420059602_n.jpg"
+  },
+  "modified": "2026-06-02T06:07:11",
+  "modified_gmt": "2026-06-02T06:07:11",
+  "slug": "710597504_1413741447448252_811583272420059602_n",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/%d0%b4%d0%bd%d0%b5%d1%81-%d0%b5-1-%d1%8e%d0%bd%d0%b8-%d0%b4%d0%b5%d0%bd%d1%8f%d1%82-%d0%bd%d0%b0-%d0%b4%d0%b5%d1%82%d0%b5%d1%82%d0%be/710597504_1413741447448252_811583272420059602_n/",
+  "title": {
+   "rendered": "710597504_1413741447448252_811583272420059602_n"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-3803",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2026/06/710597504_1413741447448252_811583272420059602_n.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"225\" height=\"300\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/06/710597504_1413741447448252_811583272420059602_n-225x300.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/06/710597504_1413741447448252_811583272420059602_n-225x300.jpg 225w, https://probuda-1896.bg/wp-content/uploads/2026/06/710597504_1413741447448252_811583272420059602_n-768x1024.jpg 768w, https://probuda-1896.bg/wp-content/uploads/2026/06/710597504_1413741447448252_811583272420059602_n-1152x1536.jpg 1152w, https://probuda-1896.bg/wp-content/uploads/2026/06/710597504_1413741447448252_811583272420059602_n.jpg 1536w\" sizes=\"auto, (max-width: 225px) 100vw, 225px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+   "width": 1536,
+   "height": 2048,
+   "file": "2026/06/710597504_1413741447448252_811583272420059602_n.jpg",
+   "filesize": 720008,
+   "sizes": {
+    "medium": {
+     "file": "710597504_1413741447448252_811583272420059602_n-225x300.jpg",
+     "width": 225,
+     "height": 300,
+     "filesize": 16752,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710597504_1413741447448252_811583272420059602_n-225x300.jpg"
+    },
+    "large": {
+     "file": "710597504_1413741447448252_811583272420059602_n-768x1024.jpg",
+     "width": 768,
+     "height": 1024,
+     "filesize": 115543,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710597504_1413741447448252_811583272420059602_n-768x1024.jpg"
+    },
+    "thumbnail": {
+     "file": "710597504_1413741447448252_811583272420059602_n-150x150.jpg",
+     "width": 150,
+     "height": 150,
+     "filesize": 7641,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710597504_1413741447448252_811583272420059602_n-150x150.jpg"
+    },
+    "medium_large": {
+     "file": "710597504_1413741447448252_811583272420059602_n-768x1024.jpg",
+     "width": 768,
+     "height": 1024,
+     "filesize": 115543,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710597504_1413741447448252_811583272420059602_n-768x1024.jpg"
+    },
+    "1536x1536": {
+     "file": "710597504_1413741447448252_811583272420059602_n-1152x1536.jpg",
+     "width": 1152,
+     "height": 1536,
+     "filesize": 234983,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710597504_1413741447448252_811583272420059602_n-1152x1536.jpg"
+    },
+    "full": {
+     "file": "710597504_1413741447448252_811583272420059602_n.jpg",
+     "width": 1536,
+     "height": 2048,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710597504_1413741447448252_811583272420059602_n.jpg"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": [],
+    "alt": ""
+   }
+  },
+  "post": 3797,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710597504_1413741447448252_811583272420059602_n.jpg",
+  "filename": "710597504_1413741447448252_811583272420059602_n.jpg",
+  "filesize": 720008,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3803",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3803"
+    }
+   ],
+   "wp:attached-to": [
+    {
+     "embeddable": true,
+     "post_type": "post",
+     "id": 3797,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/posts/3797"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3802,
+  "date": "2026-06-02T06:07:09",
+  "date_gmt": "2026-06-02T06:07:09",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2026/06/712684113_1413741204114943_8076623153310362877_n.jpg"
+  },
+  "modified": "2026-06-02T06:07:09",
+  "modified_gmt": "2026-06-02T06:07:09",
+  "slug": "712684113_1413741204114943_8076623153310362877_n",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/%d0%b4%d0%bd%d0%b5%d1%81-%d0%b5-1-%d1%8e%d0%bd%d0%b8-%d0%b4%d0%b5%d0%bd%d1%8f%d1%82-%d0%bd%d0%b0-%d0%b4%d0%b5%d1%82%d0%b5%d1%82%d0%be/712684113_1413741204114943_8076623153310362877_n/",
+  "title": {
+   "rendered": "712684113_1413741204114943_8076623153310362877_n"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-3802",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2026/06/712684113_1413741204114943_8076623153310362877_n.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"225\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/06/712684113_1413741204114943_8076623153310362877_n-300x225.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/06/712684113_1413741204114943_8076623153310362877_n-300x225.jpg 300w, https://probuda-1896.bg/wp-content/uploads/2026/06/712684113_1413741204114943_8076623153310362877_n.jpg 590w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+   "width": 590,
+   "height": 443,
+   "file": "2026/06/712684113_1413741204114943_8076623153310362877_n.jpg",
+   "filesize": 71832,
+   "sizes": {
+    "medium": {
+     "file": "712684113_1413741204114943_8076623153310362877_n-300x225.jpg",
+     "width": 300,
+     "height": 225,
+     "filesize": 24034,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/712684113_1413741204114943_8076623153310362877_n-300x225.jpg"
+    },
+    "thumbnail": {
+     "file": "712684113_1413741204114943_8076623153310362877_n-150x150.jpg",
+     "width": 150,
+     "height": 150,
+     "filesize": 9403,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/712684113_1413741204114943_8076623153310362877_n-150x150.jpg"
+    },
+    "full": {
+     "file": "712684113_1413741204114943_8076623153310362877_n.jpg",
+     "width": 590,
+     "height": 443,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/712684113_1413741204114943_8076623153310362877_n.jpg"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": [],
+    "alt": ""
+   }
+  },
+  "post": 3797,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/712684113_1413741204114943_8076623153310362877_n.jpg",
+  "filename": "712684113_1413741204114943_8076623153310362877_n.jpg",
+  "filesize": 71832,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3802",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3802"
+    }
+   ],
+   "wp:attached-to": [
+    {
+     "embeddable": true,
+     "post_type": "post",
+     "id": 3797,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/posts/3797"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3801,
+  "date": "2026-06-02T06:07:09",
+  "date_gmt": "2026-06-02T06:07:09",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2026/06/710625710_1413741060781624_2834594854849373838_n.jpg"
+  },
+  "modified": "2026-06-02T06:07:09",
+  "modified_gmt": "2026-06-02T06:07:09",
+  "slug": "710625710_1413741060781624_2834594854849373838_n",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/%d0%b4%d0%bd%d0%b5%d1%81-%d0%b5-1-%d1%8e%d0%bd%d0%b8-%d0%b4%d0%b5%d0%bd%d1%8f%d1%82-%d0%bd%d0%b0-%d0%b4%d0%b5%d1%82%d0%b5%d1%82%d0%be/710625710_1413741060781624_2834594854849373838_n/",
+  "title": {
+   "rendered": "710625710_1413741060781624_2834594854849373838_n"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-3801",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2026/06/710625710_1413741060781624_2834594854849373838_n.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"225\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/06/710625710_1413741060781624_2834594854849373838_n-300x225.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/06/710625710_1413741060781624_2834594854849373838_n-300x225.jpg 300w, https://probuda-1896.bg/wp-content/uploads/2026/06/710625710_1413741060781624_2834594854849373838_n.jpg 590w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+   "width": 590,
+   "height": 443,
+   "file": "2026/06/710625710_1413741060781624_2834594854849373838_n.jpg",
+   "filesize": 48566,
+   "sizes": {
+    "medium": {
+     "file": "710625710_1413741060781624_2834594854849373838_n-300x225.jpg",
+     "width": 300,
+     "height": 225,
+     "filesize": 17596,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710625710_1413741060781624_2834594854849373838_n-300x225.jpg"
+    },
+    "thumbnail": {
+     "file": "710625710_1413741060781624_2834594854849373838_n-150x150.jpg",
+     "width": 150,
+     "height": 150,
+     "filesize": 7640,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710625710_1413741060781624_2834594854849373838_n-150x150.jpg"
+    },
+    "full": {
+     "file": "710625710_1413741060781624_2834594854849373838_n.jpg",
+     "width": 590,
+     "height": 443,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710625710_1413741060781624_2834594854849373838_n.jpg"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": [],
+    "alt": ""
+   }
+  },
+  "post": 3797,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710625710_1413741060781624_2834594854849373838_n.jpg",
+  "filename": "710625710_1413741060781624_2834594854849373838_n.jpg",
+  "filesize": 48566,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3801",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3801"
+    }
+   ],
+   "wp:attached-to": [
+    {
+     "embeddable": true,
+     "post_type": "post",
+     "id": 3797,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/posts/3797"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3800,
+  "date": "2026-06-02T06:07:08",
+  "date_gmt": "2026-06-02T06:07:08",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2026/06/710613410_1413741280781602_1599765841663443166_n.jpg"
+  },
+  "modified": "2026-06-02T06:07:08",
+  "modified_gmt": "2026-06-02T06:07:08",
+  "slug": "710613410_1413741280781602_1599765841663443166_n",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/%d0%b4%d0%bd%d0%b5%d1%81-%d0%b5-1-%d1%8e%d0%bd%d0%b8-%d0%b4%d0%b5%d0%bd%d1%8f%d1%82-%d0%bd%d0%b0-%d0%b4%d0%b5%d1%82%d0%b5%d1%82%d0%be/710613410_1413741280781602_1599765841663443166_n/",
+  "title": {
+   "rendered": "710613410_1413741280781602_1599765841663443166_n"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-3800",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2026/06/710613410_1413741280781602_1599765841663443166_n.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"225\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/06/710613410_1413741280781602_1599765841663443166_n-300x225.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/06/710613410_1413741280781602_1599765841663443166_n-300x225.jpg 300w, https://probuda-1896.bg/wp-content/uploads/2026/06/710613410_1413741280781602_1599765841663443166_n.jpg 590w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+   "width": 590,
+   "height": 443,
+   "file": "2026/06/710613410_1413741280781602_1599765841663443166_n.jpg",
+   "filesize": 45637,
+   "sizes": {
+    "medium": {
+     "file": "710613410_1413741280781602_1599765841663443166_n-300x225.jpg",
+     "width": 300,
+     "height": 225,
+     "filesize": 16327,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710613410_1413741280781602_1599765841663443166_n-300x225.jpg"
+    },
+    "thumbnail": {
+     "file": "710613410_1413741280781602_1599765841663443166_n-150x150.jpg",
+     "width": 150,
+     "height": 150,
+     "filesize": 7024,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710613410_1413741280781602_1599765841663443166_n-150x150.jpg"
+    },
+    "full": {
+     "file": "710613410_1413741280781602_1599765841663443166_n.jpg",
+     "width": 590,
+     "height": 443,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710613410_1413741280781602_1599765841663443166_n.jpg"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": [],
+    "alt": ""
+   }
+  },
+  "post": 3797,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710613410_1413741280781602_1599765841663443166_n.jpg",
+  "filename": "710613410_1413741280781602_1599765841663443166_n.jpg",
+  "filesize": 45637,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3800",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3800"
+    }
+   ],
+   "wp:attached-to": [
+    {
+     "embeddable": true,
+     "post_type": "post",
+     "id": 3797,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/posts/3797"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3799,
+  "date": "2026-06-02T06:07:07",
+  "date_gmt": "2026-06-02T06:07:07",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2026/06/710227252_1413741150781615_4441822250813261522_n.jpg"
+  },
+  "modified": "2026-06-02T06:07:07",
+  "modified_gmt": "2026-06-02T06:07:07",
+  "slug": "710227252_1413741150781615_4441822250813261522_n",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/%d0%b4%d0%bd%d0%b5%d1%81-%d0%b5-1-%d1%8e%d0%bd%d0%b8-%d0%b4%d0%b5%d0%bd%d1%8f%d1%82-%d0%bd%d0%b0-%d0%b4%d0%b5%d1%82%d0%b5%d1%82%d0%be/710227252_1413741150781615_4441822250813261522_n/",
+  "title": {
+   "rendered": "710227252_1413741150781615_4441822250813261522_n"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-3799",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2026/06/710227252_1413741150781615_4441822250813261522_n.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"225\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/06/710227252_1413741150781615_4441822250813261522_n-300x225.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/06/710227252_1413741150781615_4441822250813261522_n-300x225.jpg 300w, https://probuda-1896.bg/wp-content/uploads/2026/06/710227252_1413741150781615_4441822250813261522_n.jpg 590w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+   "width": 590,
+   "height": 443,
+   "file": "2026/06/710227252_1413741150781615_4441822250813261522_n.jpg",
+   "filesize": 40987,
+   "sizes": {
+    "medium": {
+     "file": "710227252_1413741150781615_4441822250813261522_n-300x225.jpg",
+     "width": 300,
+     "height": 225,
+     "filesize": 15498,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710227252_1413741150781615_4441822250813261522_n-300x225.jpg"
+    },
+    "thumbnail": {
+     "file": "710227252_1413741150781615_4441822250813261522_n-150x150.jpg",
+     "width": 150,
+     "height": 150,
+     "filesize": 6635,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710227252_1413741150781615_4441822250813261522_n-150x150.jpg"
+    },
+    "full": {
+     "file": "710227252_1413741150781615_4441822250813261522_n.jpg",
+     "width": 590,
+     "height": 443,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710227252_1413741150781615_4441822250813261522_n.jpg"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": [],
+    "alt": ""
+   }
+  },
+  "post": 3797,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/710227252_1413741150781615_4441822250813261522_n.jpg",
+  "filename": "710227252_1413741150781615_4441822250813261522_n.jpg",
+  "filesize": 40987,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3799",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3799"
+    }
+   ],
+   "wp:attached-to": [
+    {
+     "embeddable": true,
+     "post_type": "post",
+     "id": 3797,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/posts/3797"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3798,
+  "date": "2026-06-02T06:05:25",
+  "date_gmt": "2026-06-02T06:05:25",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2026/06/image.png"
+  },
+  "modified": "2026-06-02T06:05:25",
+  "modified_gmt": "2026-06-02T06:05:25",
+  "slug": "image",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/%d0%b4%d0%bd%d0%b5%d1%81-%d0%b5-1-%d1%8e%d0%bd%d0%b8-%d0%b4%d0%b5%d0%bd%d1%8f%d1%82-%d0%bd%d0%b0-%d0%b4%d0%b5%d1%82%d0%b5%d1%82%d0%be/image/",
+  "title": {
+   "rendered": "image"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-3798",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2026/06/image.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"225\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/06/image-300x225.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/06/image-300x225.png 300w, https://probuda-1896.bg/wp-content/uploads/2026/06/image.png 590w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/png",
+  "media_details": {
+   "width": 590,
+   "height": 443,
+   "file": "2026/06/image.png",
+   "filesize": 414327,
+   "sizes": {
+    "medium": {
+     "file": "image-300x225.png",
+     "width": 300,
+     "height": 225,
+     "filesize": 105948,
+     "mime_type": "image/png",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/image-300x225.png"
+    },
+    "thumbnail": {
+     "file": "image-150x150.png",
+     "width": 150,
+     "height": 150,
+     "filesize": 40410,
+     "mime_type": "image/png",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/image-150x150.png"
+    },
+    "full": {
+     "file": "image.png",
+     "width": 590,
+     "height": 443,
+     "mime_type": "image/png",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/image.png"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": [],
+    "alt": ""
+   }
+  },
+  "post": 3797,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/06/image.png",
+  "filename": "image.png",
+  "filesize": 414327,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3798",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3798"
+    }
+   ],
+   "wp:attached-to": [
+    {
+     "embeddable": true,
+     "post_type": "post",
+     "id": 3797,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/posts/3797"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3781,
+  "date": "2026-05-25T12:39:27",
+  "date_gmt": "2026-05-25T12:39:27",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9892.jpg"
+  },
+  "modified": "2026-05-25T12:39:27",
+  "modified_gmt": "2026-05-25T12:39:27",
+  "slug": "dsc_9892",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/%d0%bf%d1%84%d0%b8-%d0%ba%d0%b0%d1%82%d0%be-%d0%b6%d0%b8%d0%b2%d0%b0-%d0%b2%d0%be%d0%b4%d0%b0-2026-%d0%b3/dsc_9892/",
+  "title": {
+   "rendered": "DSC_9892"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-3781",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9892-scaled.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"200\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9892-300x200.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9892-300x200.jpg 300w, https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9892-1024x684.jpg 1024w, https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9892-768x513.jpg 768w, https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9892-1536x1025.jpg 1536w, https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9892-2048x1367.jpg 2048w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+   "width": 2560,
+   "height": 1709,
+   "file": "2026/05/DSC_9892-scaled.jpg",
+   "filesize": 1003588,
+   "sizes": {
+    "medium": {
+     "file": "DSC_9892-300x200.jpg",
+     "width": 300,
+     "height": 200,
+     "filesize": 45087,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9892-300x200.jpg"
+    },
+    "large": {
+     "file": "DSC_9892-1024x684.jpg",
+     "width": 1024,
+     "height": 684,
+     "filesize": 241740,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9892-1024x684.jpg"
+    },
+    "thumbnail": {
+     "file": "DSC_9892-150x150.jpg",
+     "width": 150,
+     "height": 150,
+     "filesize": 29845,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9892-150x150.jpg"
+    },
+    "medium_large": {
+     "file": "DSC_9892-768x513.jpg",
+     "width": 768,
+     "height": 513,
+     "filesize": 155782,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9892-768x513.jpg"
+    },
+    "1536x1536": {
+     "file": "DSC_9892-1536x1025.jpg",
+     "width": 1536,
+     "height": 1025,
+     "filesize": 451451,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9892-1536x1025.jpg"
+    },
+    "2048x2048": {
+     "file": "DSC_9892-2048x1367.jpg",
+     "width": 2048,
+     "height": 1367,
+     "filesize": 705717,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9892-2048x1367.jpg"
+    },
+    "full": {
+     "file": "DSC_9892-scaled.jpg",
+     "width": 2560,
+     "height": 1709,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9892-scaled.jpg"
+    }
+   },
+   "image_meta": {
+    "aperture": "11",
+    "credit": "SVETLA VELIKOVA",
+    "camera": "NIKON Z 7_2",
+    "caption": "",
+    "created_timestamp": "1577956302",
+    "copyright": "SVETLAVELIKOVA",
+    "focal_length": "51",
+    "iso": "400",
+    "shutter_speed": "0.005",
+    "title": "",
+    "orientation": "0",
+    "keywords": [],
+    "alt": ""
+   },
+   "original_image": "DSC_9892.jpg"
+  },
+  "post": 3775,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9892-scaled.jpg",
+  "filename": "DSC_9892.jpg",
+  "filesize": 1003588,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3781",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3781"
+    }
+   ],
+   "wp:attached-to": [
+    {
+     "embeddable": true,
+     "post_type": "post",
+     "id": 3775,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/posts/3775"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3779,
+  "date": "2026-05-25T12:15:35",
+  "date_gmt": "2026-05-25T12:15:35",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9916.jpg"
+  },
+  "modified": "2026-05-25T12:15:35",
+  "modified_gmt": "2026-05-25T12:15:35",
+  "slug": "dsc_9916",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/%d0%bf%d1%84%d0%b8-%d0%ba%d0%b0%d1%82%d0%be-%d0%b6%d0%b8%d0%b2%d0%b0-%d0%b2%d0%be%d0%b4%d0%b0-2026-%d0%b3/dsc_9916/",
+  "title": {
+   "rendered": "DSC_9916"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-3779",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9916-scaled.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"200\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9916-300x200.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9916-300x200.jpg 300w, https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9916-1024x682.jpg 1024w, https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9916-768x512.jpg 768w, https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9916-1536x1023.jpg 1536w, https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9916-2048x1364.jpg 2048w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+   "width": 2560,
+   "height": 1705,
+   "file": "2026/05/DSC_9916-scaled.jpg",
+   "filesize": 1031984,
+   "sizes": {
+    "medium": {
+     "file": "DSC_9916-300x200.jpg",
+     "width": 300,
+     "height": 200,
+     "filesize": 46539,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9916-300x200.jpg"
+    },
+    "large": {
+     "file": "DSC_9916-1024x682.jpg",
+     "width": 1024,
+     "height": 682,
+     "filesize": 254282,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9916-1024x682.jpg"
+    },
+    "thumbnail": {
+     "file": "DSC_9916-150x150.jpg",
+     "width": 150,
+     "height": 150,
+     "filesize": 30480,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9916-150x150.jpg"
+    },
+    "medium_large": {
+     "file": "DSC_9916-768x512.jpg",
+     "width": 768,
+     "height": 512,
+     "filesize": 164345,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9916-768x512.jpg"
+    },
+    "1536x1536": {
+     "file": "DSC_9916-1536x1023.jpg",
+     "width": 1536,
+     "height": 1023,
+     "filesize": 471012,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9916-1536x1023.jpg"
+    },
+    "2048x2048": {
+     "file": "DSC_9916-2048x1364.jpg",
+     "width": 2048,
+     "height": 1364,
+     "filesize": 730197,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9916-2048x1364.jpg"
+    },
+    "full": {
+     "file": "DSC_9916-scaled.jpg",
+     "width": 2560,
+     "height": 1705,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9916-scaled.jpg"
+    }
+   },
+   "image_meta": {
+    "aperture": "7.1",
+    "credit": "SVETLA VELIKOVA",
+    "camera": "NIKON Z 7_2",
+    "caption": "",
+    "created_timestamp": "1577957535",
+    "copyright": "SVETLAVELIKOVA",
+    "focal_length": "62",
+    "iso": "400",
+    "shutter_speed": "0.00125",
+    "title": "",
+    "orientation": "0",
+    "keywords": [],
+    "alt": ""
+   },
+   "original_image": "DSC_9916.jpg"
+  },
+  "post": 3775,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9916-scaled.jpg",
+  "filename": "DSC_9916.jpg",
+  "filesize": 1031984,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3779",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3779"
+    }
+   ],
+   "wp:attached-to": [
+    {
+     "embeddable": true,
+     "post_type": "post",
+     "id": 3775,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/posts/3775"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3778,
+  "date": "2026-05-25T12:15:33",
+  "date_gmt": "2026-05-25T12:15:33",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9918.jpg"
+  },
+  "modified": "2026-05-25T12:15:33",
+  "modified_gmt": "2026-05-25T12:15:33",
+  "slug": "dsc_9918",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/%d0%bf%d1%84%d0%b8-%d0%ba%d0%b0%d1%82%d0%be-%d0%b6%d0%b8%d0%b2%d0%b0-%d0%b2%d0%be%d0%b4%d0%b0-2026-%d0%b3/dsc_9918/",
+  "title": {
+   "rendered": "DSC_9918"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-3778",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9918-scaled.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"200\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9918-300x200.jpg\" class=\"attachment-medium size-medium\" alt=\"\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+   "width": 2560,
+   "height": 1707,
+   "file": "2026/05/DSC_9918-scaled.jpg",
+   "filesize": 1165773,
+   "sizes": {
+    "medium": {
+     "file": "DSC_9918-300x200.jpg",
+     "width": 300,
+     "height": 200,
+     "filesize": 46347,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9918-300x200.jpg"
+    },
+    "full": {
+     "file": "DSC_9918-scaled.jpg",
+     "width": 2560,
+     "height": 1707,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9918-scaled.jpg"
+    }
+   },
+   "image_meta": {
+    "aperture": "7.1",
+    "credit": "SVETLA VELIKOVA",
+    "camera": "NIKON Z 7_2",
+    "caption": "",
+    "created_timestamp": "1577957671",
+    "copyright": "SVETLAVELIKOVA",
+    "focal_length": "60",
+    "iso": "400",
+    "shutter_speed": "0.00125",
+    "title": "",
+    "orientation": "0",
+    "keywords": [],
+    "alt": ""
+   },
+   "original_image": "DSC_9918.jpg"
+  },
+  "post": 3775,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9918-scaled.jpg",
+  "filename": "DSC_9918.jpg",
+  "filesize": 1165773,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3778",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3778"
+    }
+   ],
+   "wp:attached-to": [
+    {
+     "embeddable": true,
+     "post_type": "post",
+     "id": 3775,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/posts/3775"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3764,
+  "date": "2026-05-18T20:26:53",
+  "date_gmt": "2026-05-18T20:26:53",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9975-1.jpg"
+  },
+  "modified": "2026-05-18T20:26:53",
+  "modified_gmt": "2026-05-18T20:26:53",
+  "slug": "dsc_9975-1",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/dsc_9975-1/",
+  "title": {
+   "rendered": "DSC_9975 (1)"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-3764",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9975-1-scaled.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"200\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9975-1-300x200.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9975-1-300x200.jpg 300w, https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9975-1-1024x683.jpg 1024w, https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9975-1-768x512.jpg 768w, https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9975-1-1536x1024.jpg 1536w, https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9975-1-2048x1365.jpg 2048w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+   "width": 2560,
+   "height": 1707,
+   "file": "2026/05/DSC_9975-1-scaled.jpg",
+   "filesize": 1109357,
+   "sizes": {
+    "medium": {
+     "file": "DSC_9975-1-300x200.jpg",
+     "width": 300,
+     "height": 200,
+     "filesize": 23989,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9975-1-300x200.jpg"
+    },
+    "large": {
+     "file": "DSC_9975-1-1024x683.jpg",
+     "width": 1024,
+     "height": 683,
+     "filesize": 231047,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9975-1-1024x683.jpg"
+    },
+    "thumbnail": {
+     "file": "DSC_9975-1-150x150.jpg",
+     "width": 150,
+     "height": 150,
+     "filesize": 9583,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9975-1-150x150.jpg"
+    },
+    "medium_large": {
+     "file": "DSC_9975-1-768x512.jpg",
+     "width": 768,
+     "height": 512,
+     "filesize": 136712,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9975-1-768x512.jpg"
+    },
+    "1536x1536": {
+     "file": "DSC_9975-1-1536x1024.jpg",
+     "width": 1536,
+     "height": 1024,
+     "filesize": 470214,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9975-1-1536x1024.jpg"
+    },
+    "2048x2048": {
+     "file": "DSC_9975-1-2048x1365.jpg",
+     "width": 2048,
+     "height": 1365,
+     "filesize": 765997,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9975-1-2048x1365.jpg"
+    },
+    "full": {
+     "file": "DSC_9975-1-scaled.jpg",
+     "width": 2560,
+     "height": 1707,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9975-1-scaled.jpg"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": []
+   },
+   "original_image": "DSC_9975-1.jpg"
+  },
+  "post": null,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9975-1-scaled.jpg",
+  "filename": "DSC_9975-1.jpg",
+  "filesize": 1109357,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3764",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3764"
+    }
+   ]
+  }
+ },
+ {
+  "id": 3725,
+  "date": "2026-05-12T05:05:48",
+  "date_gmt": "2026-05-12T05:05:48",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1.png"
+  },
+  "modified": "2026-05-12T05:05:48",
+  "modified_gmt": "2026-05-12T05:05:48",
+  "slug": "logo_transparent-2",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/logo_transparent/logo_transparent-2/",
+  "title": {
+   "rendered": "logo_transparent"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-3725",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1-300x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1-300x300.png 300w, https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1-150x150.png 150w, https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1-270x270.png 270w, https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1-192x192.png 192w, https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1-180x180.png 180w, https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1-32x32.png 32w, https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1.png 512w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n<p>https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1.png</p>\n"
+  },
+  "caption": {
+   "rendered": "<p>https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1.png</p>\n"
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/png",
+  "media_details": {
+   "width": 512,
+   "height": 512,
+   "file": "2026/05/cropped-logo_transparent-scaled-1.png",
+   "filesize": 375429,
+   "sizes": {
+    "medium": {
+     "file": "cropped-logo_transparent-scaled-1-300x300.png",
+     "width": 300,
+     "height": 300,
+     "filesize": 169937,
+     "mime_type": "image/png",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1-300x300.png"
+    },
+    "thumbnail": {
+     "file": "cropped-logo_transparent-scaled-1-150x150.png",
+     "width": 150,
+     "height": 150,
+     "filesize": 55931,
+     "mime_type": "image/png",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1-150x150.png"
+    },
+    "site_icon-270": {
+     "file": "cropped-logo_transparent-scaled-1-270x270.png",
+     "width": 270,
+     "height": 270,
+     "filesize": 144304,
+     "mime_type": "image/png",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1-270x270.png"
+    },
+    "site_icon-192": {
+     "file": "cropped-logo_transparent-scaled-1-192x192.png",
+     "width": 192,
+     "height": 192,
+     "filesize": 84128,
+     "mime_type": "image/png",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1-192x192.png"
+    },
+    "site_icon-180": {
+     "file": "cropped-logo_transparent-scaled-1-180x180.png",
+     "width": 180,
+     "height": 180,
+     "filesize": 75811,
+     "mime_type": "image/png",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1-180x180.png"
+    },
+    "site_icon-32": {
+     "file": "cropped-logo_transparent-scaled-1-32x32.png",
+     "width": 32,
+     "height": 32,
+     "filesize": 3272,
+     "mime_type": "image/png",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1-32x32.png"
+    },
+    "full": {
+     "file": "cropped-logo_transparent-scaled-1.png",
+     "width": 512,
+     "height": 512,
+     "mime_type": "image/png",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1.png"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": []
+   }
+  },
+  "post": 3480,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/cropped-logo_transparent-scaled-1.png",
+  "filename": "cropped-logo_transparent-scaled-1.png",
+  "filesize": 375429,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3725",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3725"
+    }
+   ],
+   "wp:attached-to": [
+    {
+     "embeddable": true,
+     "post_type": "attachment",
+     "id": 3480,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3480,
+  "date": "2026-05-09T17:50:25",
+  "date_gmt": "2026-05-09T17:50:25",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent.png"
+  },
+  "modified": "2026-05-09T17:50:25",
+  "modified_gmt": "2026-05-09T17:50:25",
+  "slug": "logo_transparent",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/logo_transparent/",
+  "title": {
+   "rendered": "logo_transparent"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-3480",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-scaled.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"164\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-300x164.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-300x164.png 300w, https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-1024x559.png 1024w, https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-768x419.png 768w, https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-1536x838.png 1536w, https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-2048x1117.png 2048w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/png",
+  "media_details": {
+   "width": 2560,
+   "height": 1396,
+   "file": "2026/05/logo_transparent-scaled.png",
+   "filesize": 1258781,
+   "sizes": {
+    "medium": {
+     "file": "logo_transparent-300x164.png",
+     "width": 300,
+     "height": 164,
+     "filesize": 43517,
+     "mime_type": "image/png",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-300x164.png"
+    },
+    "large": {
+     "file": "logo_transparent-1024x559.png",
+     "width": 1024,
+     "height": 559,
+     "filesize": 299398,
+     "mime_type": "image/png",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-1024x559.png"
+    },
+    "thumbnail": {
+     "file": "logo_transparent-150x150.png",
+     "width": 150,
+     "height": 150,
+     "filesize": 37139,
+     "mime_type": "image/png",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-150x150.png"
+    },
+    "medium_large": {
+     "file": "logo_transparent-768x419.png",
+     "width": 768,
+     "height": 419,
+     "filesize": 192448,
+     "mime_type": "image/png",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-768x419.png"
+    },
+    "1536x1536": {
+     "file": "logo_transparent-1536x838.png",
+     "width": 1536,
+     "height": 838,
+     "filesize": 559744,
+     "mime_type": "image/png",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-1536x838.png"
+    },
+    "2048x2048": {
+     "file": "logo_transparent-2048x1117.png",
+     "width": 2048,
+     "height": 1117,
+     "filesize": 883398,
+     "mime_type": "image/png",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-2048x1117.png"
+    },
+    "full": {
+     "file": "logo_transparent-scaled.png",
+     "width": 2560,
+     "height": 1396,
+     "mime_type": "image/png",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-scaled.png"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": []
+   },
+   "original_image": "logo_transparent.png"
+  },
+  "post": null,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/logo_transparent-scaled.png",
+  "filename": "logo_transparent.png",
+  "filesize": 1258781,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3480"
+    }
+   ]
+  }
+ },
+ {
+  "id": 3389,
+  "date": "2026-05-08T18:29:11",
+  "date_gmt": "2026-05-08T18:29:11",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2026/05/organizirane-na-koncerti.jpg"
+  },
+  "modified": "2026-05-08T18:29:11",
+  "modified_gmt": "2026-05-08T18:29:11",
+  "slug": "organizirane-na-koncerti",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/%d0%bf%d1%80%d0%be%d0%bb%d0%b5%d1%82%d0%b5%d0%bd-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d1%80%d1%82-%d0%b2-%d1%87%d0%b8%d1%82%d0%b0%d0%bb%d0%b8%d1%89%d0%b5%d1%82%d0%be/organizirane-na-koncerti/",
+  "title": {
+   "rendered": "organizirane-na-koncerti"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-3389",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2026/05/organizirane-na-koncerti.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"193\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/05/organizirane-na-koncerti-300x193.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/05/organizirane-na-koncerti-300x193.jpg 300w, https://probuda-1896.bg/wp-content/uploads/2026/05/organizirane-na-koncerti.jpg 534w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+   "width": 534,
+   "height": 344,
+   "file": "2026/05/organizirane-na-koncerti.jpg",
+   "filesize": 54765,
+   "sizes": {
+    "medium": {
+     "file": "organizirane-na-koncerti-300x193.jpg",
+     "width": 300,
+     "height": 193,
+     "filesize": 13074,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/organizirane-na-koncerti-300x193.jpg"
+    },
+    "thumbnail": {
+     "file": "organizirane-na-koncerti-150x150.jpg",
+     "width": 150,
+     "height": 150,
+     "filesize": 5843,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/organizirane-na-koncerti-150x150.jpg"
+    },
+    "full": {
+     "file": "organizirane-na-koncerti.jpg",
+     "width": 534,
+     "height": 344,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/organizirane-na-koncerti.jpg"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": []
+   }
+  },
+  "post": 3313,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/organizirane-na-koncerti.jpg",
+  "filename": "organizirane-na-koncerti.jpg",
+  "filesize": 54765,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3389",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3389"
+    }
+   ],
+   "wp:attached-to": [
+    {
+     "embeddable": true,
+     "post_type": "post",
+     "id": 3313,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/posts/3313"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3296,
+  "date": "2026-05-08T10:47:05",
+  "date_gmt": "2026-05-08T10:47:05",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2026/05/309113258_458916982930708_2198643105604561787_n.jpg"
+  },
+  "modified": "2026-05-08T10:47:05",
+  "modified_gmt": "2026-05-08T10:47:05",
+  "slug": "309113258_458916982930708_2198643105604561787_n",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/%d0%bd%d0%b0%d1%87%d0%b0%d0%bb%d0%be/309113258_458916982930708_2198643105604561787_n/",
+  "title": {
+   "rendered": "309113258_458916982930708_2198643105604561787_n"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-3296",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2026/05/309113258_458916982930708_2198643105604561787_n.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"180\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/05/309113258_458916982930708_2198643105604561787_n-300x180.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/05/309113258_458916982930708_2198643105604561787_n-300x180.jpg 300w, https://probuda-1896.bg/wp-content/uploads/2026/05/309113258_458916982930708_2198643105604561787_n-1024x614.jpg 1024w, https://probuda-1896.bg/wp-content/uploads/2026/05/309113258_458916982930708_2198643105604561787_n-768x461.jpg 768w, https://probuda-1896.bg/wp-content/uploads/2026/05/309113258_458916982930708_2198643105604561787_n-1536x921.jpg 1536w, https://probuda-1896.bg/wp-content/uploads/2026/05/309113258_458916982930708_2198643105604561787_n.jpg 2048w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+   "width": 2048,
+   "height": 1228,
+   "file": "2026/05/309113258_458916982930708_2198643105604561787_n.jpg",
+   "filesize": 210804,
+   "sizes": {
+    "medium": {
+     "file": "309113258_458916982930708_2198643105604561787_n-300x180.jpg",
+     "width": 300,
+     "height": 180,
+     "filesize": 13879,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/309113258_458916982930708_2198643105604561787_n-300x180.jpg"
+    },
+    "large": {
+     "file": "309113258_458916982930708_2198643105604561787_n-1024x614.jpg",
+     "width": 1024,
+     "height": 614,
+     "filesize": 85767,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/309113258_458916982930708_2198643105604561787_n-1024x614.jpg"
+    },
+    "thumbnail": {
+     "file": "309113258_458916982930708_2198643105604561787_n-150x150.jpg",
+     "width": 150,
+     "height": 150,
+     "filesize": 7828,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/309113258_458916982930708_2198643105604561787_n-150x150.jpg"
+    },
+    "medium_large": {
+     "file": "309113258_458916982930708_2198643105604561787_n-768x461.jpg",
+     "width": 768,
+     "height": 461,
+     "filesize": 54746,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/309113258_458916982930708_2198643105604561787_n-768x461.jpg"
+    },
+    "1536x1536": {
+     "file": "309113258_458916982930708_2198643105604561787_n-1536x921.jpg",
+     "width": 1536,
+     "height": 921,
+     "filesize": 166774,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/309113258_458916982930708_2198643105604561787_n-1536x921.jpg"
+    },
+    "full": {
+     "file": "309113258_458916982930708_2198643105604561787_n.jpg",
+     "width": 2048,
+     "height": 1228,
+     "mime_type": "image/jpeg",
+     "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/309113258_458916982930708_2198643105604561787_n.jpg"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": []
+   }
+  },
+  "post": 3282,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2026/05/309113258_458916982930708_2198643105604561787_n.jpg",
+  "filename": "309113258_458916982930708_2198643105604561787_n.jpg",
+  "filesize": 210804,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3296",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3296"
+    }
+   ],
+   "wp:attached-to": [
+    {
+     "embeddable": true,
+     "post_type": "page",
+     "id": 3282,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3282"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 2857,
+  "date": "2020-01-31T14:58:09",
+  "date_gmt": "2020-01-31T14:58:09",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/wp-content/uploads/2020/01/map-pin.svg"
+  },
+  "modified": "2020-01-31T14:58:09",
+  "modified_gmt": "2020-01-31T14:58:09",
+  "slug": "map-pin",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://probuda-1896.bg/map-pin/",
+  "title": {
+   "rendered": "map-pin"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-2857",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://probuda-1896.bg/wp-content/uploads/2020/01/map-pin.svg'><img loading=\"lazy\" decoding=\"async\" width=\"27\" height=\"32\" src=\"https://probuda-1896.bg/wp-content/uploads/2020/01/map-pin.svg\" class=\"attachment-medium size-medium\" alt=\"\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/svg+xml",
+  "media_details": {
+   "filesize": 1110,
+   "width": 27,
+   "height": 32,
+   "sizes": {}
+  },
+  "post": null,
+  "source_url": "https://probuda-1896.bg/wp-content/uploads/2020/01/map-pin.svg",
+  "filename": "map-pin.svg",
+  "filesize": 1110,
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/2857",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=2857"
+    }
+   ]
+  }
+ }
+]

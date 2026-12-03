@@ -1,0 +1,182 @@
+[
+ {
+  "id": 1,
+  "count": 3,
+  "description": "",
+  "link": "https://probuda-1896.bg/category/%d0%b0%d0%ba%d1%82%d1%83%d0%b0%d0%bb%d0%bd%d0%be/",
+  "name": "Актуално",
+  "slug": "%d0%b0%d0%ba%d1%82%d1%83%d0%b0%d0%bb%d0%bd%d0%be",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/categories/1",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/posts?categories=1"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 15,
+  "count": 0,
+  "description": "",
+  "link": "https://probuda-1896.bg/category/obqvi/",
+  "name": "Важни обяви",
+  "slug": "obqvi",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/categories/15",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/posts?categories=15"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 16,
+  "count": 0,
+  "description": "",
+  "link": "https://probuda-1896.bg/category/momenti/",
+  "name": "Моменти от нашата работа",
+  "slug": "momenti",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/categories/16",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/posts?categories=16"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 14,
+  "count": 1,
+  "description": "",
+  "link": "https://probuda-1896.bg/category/events/",
+  "name": "Събития",
+  "slug": "events",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/categories/14",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/posts?categories=14"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+]

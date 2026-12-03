@@ -1,0 +1,2137 @@
+[
+ {
+  "id": 3809,
+  "date": "2026-08-08T13:28:50",
+  "date_gmt": "2026-08-08T13:28:50",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/?page_id=3809"
+  },
+  "modified": "2026-08-08T13:34:13",
+  "modified_gmt": "2026-08-08T13:34:13",
+  "slug": "digital-catalog",
+  "status": "publish",
+  "type": "page",
+  "link": "https://probuda-1896.bg/digital-catalog/",
+  "title": {
+   "rendered": "Дигитален Каталог"
+  },
+  "content": {
+   "rendered": "\t<div class=\"probuda-catalog\" data-cols=\"3\">\n\n\t\t\t\t\t<p class=\"probuda-eyebrow\">Читалище „Пробуда-1896“</p>\n\t\t\t\t\t\t\t<h2 class=\"probuda-heading\">Дигитален каталог на художествения фонд</h2>\n\t\t\n\t\t\t\t<div class=\"probuda-toolbar\">\n\t\t\t\t\t\t\t<div class=\"probuda-search\">\n\t\t\t\t\t<label class=\"screen-reader-text\" for=\"probuda-q\">Търсене в каталога</label>\n\t\t\t\t\t<input type=\"search\" id=\"probuda-q\" class=\"probuda-q\" placeholder=\"Търсене по заглавие, автор, година…\" autocomplete=\"off\">\n\t\t\t\t</div>\n\t\t\t\n\t\t\t\t\t\t\t<a class=\"probuda-pdf-btn\" href=\"https://probuda-1896.bg/?probuda_print=catalog\" target=\"_blank\" rel=\"noopener\">\n\t\t\t\t\tКаталог за печат / PDF\n\t\t\t\t</a>\n\t\t\t\t\t</div>\n\t\t\n\t\t\n\t\t<p class=\"probuda-count\" aria-live=\"polite\"><span class=\"probuda-count-n\">1</span> творби</p>\n\n\t\t<ul class=\"probuda-grid\">\n\t\t\t\t\t\t\t\t\t\t\t<li class=\"probuda-card\"\n\t\t\t\t\tstyle=\"--pk-ar: 0.6667;\"\n\t\t\t\t\tdata-index=\"0\"\n\t\t\t\t\tdata-slug=\"%d1%82%d0%b5%d1%81%d1%82-%d0%bf%d1%80%d0%b5%d1%81%d1%82%d0%b8%d0%bb%d0%ba%d0%b0-%d1%82%d1%80%d0%b0%d0%ba%d0%b8%d1%8f\"\n\t\t\t\t\tdata-author=\"Ников\"\n\t\t\t\t\tdata-region=\"Варнански край\"\n\t\t\t\t\tdata-technique=\"Ганкино хоро\"\n\t\t\t\t\tdata-search=\"тест престилка тракия ников 1956/1967 001-1 ямбол няколко вълна и памук варнански край ганкино хоро \">\n\t\t\t\t\t<button type=\"button\" class=\"probuda-card-btn\" aria-haspopup=\"dialog\">\n\t\t\t\t\t\t<span class=\"probuda-thumb\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img width=\"600\" height=\"900\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03c-min.jpg\" class=\"attachment-medium_large size-medium_large\" alt=\"Тест ПРЕСТИЛКА ТРАКИЯ\" loading=\"lazy\" decoding=\"async\" sizes=\"auto, (max-width: 600px) 46vw, (max-width: 1000px) 30vw, 320px\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03c-min.jpg 600w, https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03c-min-200x300.jpg 200w\" />\t\t\t\t\t\t\t\t<img width=\"600\" height=\"900\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03b-min.jpg\" class=\"probuda-thumb-alt\" alt=\"\" aria-hidden=\"true\" loading=\"lazy\" decoding=\"async\" sizes=\"auto, (max-width: 600px) 46vw, (max-width: 1000px) 30vw, 320px\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03b-min.jpg 600w, https://probuda-1896.bg/wp-content/uploads/2026/08/shevitza03b-min-200x300.jpg 200w\" />\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t<span class=\"probuda-cap\">\n\t\t\t\t\t\t\t<span class=\"probuda-cap-title\">Тест ПРЕСТИЛКА ТРАКИЯ</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"probuda-cap-sub\">Ников, 1956/1967</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t</button>\n\t\t\t\t\t<span class=\"probuda-ornament\">&#10022;</span>\n\n\t\t\t\t\t<script type=\"application/json\" class=\"probuda-data\">\n\t\t\t\t\t{\"title\":\"\\u0422\\u0435\\u0441\\u0442 \\u041f\\u0420\\u0415\\u0421\\u0422\\u0418\\u041b\\u041a\\u0410 \\u0422\\u0420\\u0410\\u041a\\u0418\\u042f\",\"byline\":\"\\u041d\\u0438\\u043a\\u043e\\u0432, 1956\\/1967\",\"slug\":\"%d1%82%d0%b5%d1%81%d1%82-%d0%bf%d1%80%d0%b5%d1%81%d1%82%d0%b8%d0%bb%d0%ba%d0%b0-%d1%82%d1%80%d0%b0%d0%ba%d0%b8%d1%8f\",\"url\":\"https:\\/\\/probuda-1896.bg\\/kolekciya\\/%d1%82%d0%b5%d1%81%d1%82-%d0%bf%d1%80%d0%b5%d1%81%d1%82%d0%b8%d0%bb%d0%ba%d0%b0-%d1%82%d1%80%d0%b0%d0%ba%d0%b8%d1%8f\\/\",\"img\":\"https:\\/\\/probuda-1896.bg\\/wp-content\\/uploads\\/2026\\/08\\/shevitza03c-min.jpg\",\"w\":600,\"h\":900,\"excerpt\":\"\",\"html\":\"<p>\\u0422\\u0430\\u0437\\u0438 \\u043f\\u0440\\u0435\\u0441\\u0442\\u0438\\u043b\\u043a\\u0430 \\u0435 \\u0441\\u0430\\u043c\\u043e \\u0442\\u0435\\u0441\\u0442\\u043e\\u0432\\u0430. \\u0421 \\u0435\\u0434\\u0438\\u043d \\u0438\\u0434\\u0438\\u043e\\u0442 \\u043f\\u0440\\u0430\\u0432\\u0438\\u043c \\u043e\\u043f\\u0438\\u0442\\u0438 \\u0434\\u0430 \\u043d\\u0430\\u0441\\u0442\\u0440\\u043e\\u0438\\u043c \\u0432\\u0441\\u0438\\u0447\\u043a\\u043e, \\u043d\\u043e \\u0442\\u0440\\u0443\\u0434\\u043d\\u043e \\u0441\\u0435 \\u043f\\u043e\\u043b\\u0443\\u0447\\u0432\\u0430. \\u041c\\u0430\\u043b\\u043a\\u043e \\u043f\\u043e \\u043c\\u0430\\u043b\\u043a\\u043e \\u0441\\u0442\\u0430\\u0432\\u0430, \\u0430\\u043c\\u0430 \\u0434\\u0430 \\u0432\\u0438\\u0434\\u0438\\u043c, \\u0422\\u0430 \\u0442\\u0430\\u043a\\u0430, \\u0441\\u043b\\u0435\\u0434 \\u043c\\u0430\\u043b\\u043a\\u043e \\u0449\\u0435 \\u0441\\u0442\\u0430\\u043d\\u0430 \\u0438 \\u0442\\u043e\\u0433\\u0430\\u0432\\u0430 \\u0434\\u0430 \\u0432\\u0438\\u0434\\u0438\\u043c..<\\/p>\\n\",\"table\":\"<section class=\\\"probuda-facts-wrap\\\"><p class=\\\"probuda-facts-t\\\">\\u0414\\u0430\\u043d\\u043d\\u0438 \\u0437\\u0430 \\u0435\\u043a\\u0441\\u043f\\u043e\\u043d\\u0430\\u0442\\u0430<\\/p><dl class=\\\"probuda-facts\\\"><div class=\\\"probuda-fact\\\"><dt>\\u0410\\u0432\\u0442\\u043e\\u0440 \\/ \\u0438\\u0437\\u0440\\u0430\\u0431\\u043e\\u0442\\u0438\\u043b<\\/dt><dd>\\u041d\\u0438\\u043a\\u043e\\u0432<\\/dd><\\/div><div class=\\\"probuda-fact\\\"><dt>\\u0413\\u043e\\u0434\\u0438\\u043d\\u0430 \\u043d\\u0430 \\u0438\\u0437\\u0440\\u0430\\u0431\\u043e\\u0442\\u043a\\u0430<\\/dt><dd>1956\\/1967<\\/dd><\\/div><div class=\\\"probuda-fact\\\"><dt>\\u041c\\u0430\\u0442\\u0435\\u0440\\u0438\\u0430\\u043b\\u0438<\\/dt><dd>\\u0412\\u044a\\u043b\\u043d\\u0430 \\u0438 \\u043f\\u0430\\u043c\\u0443\\u043a<\\/dd><\\/div><div class=\\\"probuda-fact\\\"><dt>\\u0420\\u0430\\u0437\\u043c\\u0435\\u0440\\u0438<\\/dt><dd>\\u0434\\u044a\\u043b\\u0436\\u0438\\u043d\\u0430 132 \\u0441\\u043c, \\u0448\\u0438\\u0440\\u0438\\u043d\\u0430 \\u0432 \\u0440\\u0430\\u043c\\u0435\\u043d\\u0435\\u0442\\u0435 42 \\u0441\\u043c<\\/dd><\\/div><div class=\\\"probuda-fact\\\"><dt>\\u0418\\u043d\\u0432\\u0435\\u043d\\u0442\\u0430\\u0440\\u0435\\u043d \\u043d\\u043e\\u043c\\u0435\\u0440<\\/dt><dd>001-1<\\/dd><\\/div><\\/dl><\\/section>\",\"audio\":\"\",\"gallery\":[\"https:\\/\\/probuda-1896.bg\\/wp-content\\/uploads\\/2026\\/08\\/shevitza03b-min.jpg\",\"https:\\/\\/probuda-1896.bg\\/wp-content\\/uploads\\/2026\\/08\\/veze-dress06.jpg\"]}\t\t\t\t\t</script>\n\t\t\t\t</li>\n\t\t\t\t\t</ul>\n\n\t\t<p class=\"probuda-noresult\" hidden>Няма съвпадения. Опитайте с друга дума.</p>\n\n\t\t<div class=\"probuda-modal\" hidden role=\"dialog\" aria-modal=\"true\" aria-label=\"Детайли за творбата\">\n\t\t\t<div class=\"probuda-modal-backdrop\" data-close></div>\n\t\t\t<div class=\"probuda-modal-box\">\n\t\t\t\t<button type=\"button\" class=\"probuda-close\" data-close aria-label=\"Затвори\">&times;</button>\n\t\t\t\t<div class=\"probuda-modal-media\">\n\t\t\t\t\t<div class=\"probuda-zoom\" tabindex=\"0\">\n\t\t\t\t\t\t<img decoding=\"async\" class=\"probuda-zoom-img\" src=\"\" alt=\"\">\n\t\t\t\t\t</div>\n\t\t\t\t\t<div class=\"probuda-zoom-bar\"><div class=\"probuda-zoom-ctl\"><button type=\"button\" class=\"probuda-zoom-out\" title=\"Намали\" aria-label=\"Намали\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"M20 20l-4.6-4.6M7.5 10.5h6\"/></svg></button><button type=\"button\" class=\"probuda-zoom-reset\" title=\"Побери в екрана\" aria-label=\"Побери в екрана\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5\"/></svg></button><button type=\"button\" class=\"probuda-zoom-in\" title=\"Увеличи\" aria-label=\"Увеличи\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"M20 20l-4.6-4.6M7.5 10.5h6M10.5 7.5v6\"/></svg></button></div><span class=\"probuda-thumbs\"></span></div>\t\t\t\t</div>\n\t\t\t\t<div class=\"probuda-modal-info\">\n\t\t\t\t\t<p class=\"probuda-modal-eyebrow\">Из фонда на читалището</p>\n\t\t\t\t\t<h2 class=\"probuda-modal-title\"></h2>\n\t\t\t\t\t<p class=\"probuda-modal-byline\"></p>\n\t\t\t\t\t<div class=\"probuda-modal-rule\"></div>\n\t\t\t\t\t<div class=\"probuda-modal-audio\"></div>\n\t\t\t\t\t<div class=\"probuda-modal-text\"></div>\n\t\t\t\t\t<div class=\"probuda-modal-table\"></div>\n\t\t\t\t\t<p class=\"probuda-modal-links\">\n\t\t\t\t\t\t<a class=\"probuda-modal-perma\" href=\"#\">Цялото описание и всички данни &rarr;</a>\n\t\t\t\t\t</p>\n\t\t\t\t</div>\n\t\t\t\t<nav class=\"probuda-modal-nav\">\n\t\t\t\t\t<button type=\"button\" class=\"probuda-prev\">← Предишна</button>\n\t\t\t\t\t<span class=\"probuda-pos\"></span>\n\t\t\t\t\t<button type=\"button\" class=\"probuda-next\">Следваща →</button>\n\t\t\t\t</nav>\n\t\t\t</div>\n\t\t</div>\n\t</div>\n\t\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 3480,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-3809",
+   "page",
+   "type-page",
+   "status-publish",
+   "has-post-thumbnail",
+   "hentry"
+  ],
+  "blocksy_meta": {
+   "styles_descriptor": {
+    "styles": {
+     "desktop": "",
+     "tablet": "",
+     "mobile": ""
+    },
+    "google_fonts": [],
+    "version": 7
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3809",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3809"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 2,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3809/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 3811,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3809/revisions/3811"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media?parent=3809"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3752,
+  "date": "2026-05-14T11:38:09",
+  "date_gmt": "2026-05-14T11:38:09",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/?page_id=3752"
+  },
+  "modified": "2026-05-14T11:38:09",
+  "modified_gmt": "2026-05-14T11:38:09",
+  "slug": "%d0%bf%d1%80%d0%b8%d0%bb%d0%be%d0%b6%d0%bd%d0%b8-%d0%b8%d0%b7%d0%ba%d1%83%d1%81%d1%82%d0%b2%d0%b0",
+  "status": "publish",
+  "type": "page",
+  "link": "https://probuda-1896.bg/%d0%bf%d1%80%d0%b8%d0%bb%d0%be%d0%b6%d0%bd%d0%b8-%d0%b8%d0%b7%d0%ba%d1%83%d1%81%d1%82%d0%b2%d0%b0/",
+  "title": {
+   "rendered": "Приложни изкуства"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 3480,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-3752",
+   "page",
+   "type-page",
+   "status-publish",
+   "has-post-thumbnail",
+   "hentry"
+  ],
+  "blocksy_meta": {
+   "styles_descriptor": {
+    "styles": {
+     "desktop": "",
+     "tablet": "",
+     "mobile": ""
+    },
+    "google_fonts": [],
+    "version": 7
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3752",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3752"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3752/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 3753,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3752/revisions/3753"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media?parent=3752"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3736,
+  "date": "2026-05-14T10:04:17",
+  "date_gmt": "2026-05-14T10:04:17",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/?page_id=3736"
+  },
+  "modified": "2026-05-19T05:04:02",
+  "modified_gmt": "2026-05-19T05:04:02",
+  "slug": "nakratko",
+  "status": "publish",
+  "type": "page",
+  "link": "https://probuda-1896.bg/nakratko/",
+  "title": {
+   "rendered": "Накратко"
+  },
+  "content": {
+   "rendered": "\n<style>\n.za-nas-wrapper {\n    max-width: 860px;\n    margin: 0 auto;\n    font-family: Georgia, serif;\n    color: #333;\n    line-height: 1.8;\n}\n.za-nas-wrapper h2 {\n    font-size: 13px;\n    letter-spacing: 0.15em;\n    color: #8B1A1A;\n    text-transform: uppercase;\n    margin-bottom: 8px;\n}\n.za-nas-divider {\n    width: 40px;\n    height: 2px;\n    background: #C4A027;\n    margin-bottom: 28px;\n}\n.za-nas-wrapper p {\n    margin-bottom: 18px;\n    font-size: 16px;\n}\n.za-nas-baza {\n    background: #f9f5f0;\n    border-left: 3px solid #8B1A1A;\n    padding: 20px 24px;\n    margin: 28px 0;\n}\n.za-nas-baza h3 {\n    font-size: 13px;\n    letter-spacing: 0.1em;\n    text-transform: uppercase;\n    color: #8B1A1A;\n    margin-bottom: 14px;\n}\n.za-nas-baza ul {\n    list-style: none;\n    padding: 0;\n    margin: 0;\n}\n.za-nas-baza ul li {\n    padding: 5px 0;\n    font-size: 14px;\n    border-bottom: 0.5px solid #e8e0d8;\n}\n.za-nas-baza ul li:last-child {\n    border-bottom: none;\n}\n</style>\n\n<div class=\"za-nas-wrapper\">\n    <h2>За нас</h2>\n    <div class=\"za-nas-divider\"></div>\n\n    <p>Народно читалище „Пробуда-1896&#8243; е независима и самоуправляваща се българска културно-просветна организация на населението. В неговата дейност могат да участват всички граждани без ограничения за възраст, пол, партийна, етническа или религиозна принадлежност.</p>\n\n    <p>Читалището работи в тясна връзка с учебните заведения, обществените и стопански организации, неправителствени организации и фирми на територията на града. Целта му е да обогатява културния живот, да подпомага социалната и образователната дейност, да запазва обичаите и традициите на родния край и да създава условия за изяви на народните таланти.</p>\n\n    <p>През годините организацията се е наложила като водеща в културния живот на общината и областта. Многото изяви на самодейците в събори и фестивали на регионално, национално и международно ниво са донесли безброй призови места и награди.</p>\n\n    <p>Читалището е съорганизатор, съвместно с Община Суворово, на традиционния Празник на фолклорното изкуство <strong>„Като жива вода&#8220;</strong> — вече 19 години в два дни на три сцени си дават среща изпълнители от всички възрасти и от различни краища на страната. От 4 години организира и <strong>„Онлайн фестивал на народните певци и свирачи&#8220;</strong>.</p>\n\n    <div class=\"za-nas-baza\">\n        <h3>Материално-техническа база</h3>\n        <ul>\n            <li>Репетиционна зала за танцовите школи</li>\n            <li>Репетиционна зала за певческите колективи</li>\n            <li>Репетиционна зала за оркестър</li>\n            <li>Конферентна зала с 40 седящи места</li>\n            <li>Зрителски салон с 400 места и сцена ~70 кв.м. с гримьорни</li>\n            <li>Дигитален клуб</li>\n            <li>Озвучителна и осветителна техника</li>\n        </ul>\n    </div>\n</div>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>За нас Народно читалище „Пробуда-1896&#8243; е независима и самоуправляваща се българска културно-просветна организация на населението. В неговата дейност могат да участват всички граждани без ограничения за възраст, пол, партийна, етническа [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 3480,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-3736",
+   "page",
+   "type-page",
+   "status-publish",
+   "has-post-thumbnail",
+   "hentry"
+  ],
+  "blocksy_meta": {
+   "styles_descriptor": {
+    "styles": {
+     "desktop": "",
+     "tablet": "",
+     "mobile": ""
+    },
+    "google_fonts": [],
+    "version": 7
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3736",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3736"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 2,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3736/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 3739,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3736/revisions/3739"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media?parent=3736"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3637,
+  "date": "2026-05-10T16:50:41",
+  "date_gmt": "2026-05-10T16:50:41",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/?page_id=3637"
+  },
+  "modified": "2026-05-10T16:50:55",
+  "modified_gmt": "2026-05-10T16:50:55",
+  "slug": "%d0%bc%d0%be%d0%bc%d0%b5%d0%bd%d1%82%d0%b8-%d0%be%d1%8a-%d0%bd%d0%b0%d1%88%d0%b0%d1%82%d0%b0-%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%b0",
+  "status": "publish",
+  "type": "page",
+  "link": "https://probuda-1896.bg/%d0%bc%d0%be%d0%bc%d0%b5%d0%bd%d1%82%d0%b8-%d0%be%d1%8a-%d0%bd%d0%b0%d1%88%d0%b0%d1%82%d0%b0-%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%b0/",
+  "title": {
+   "rendered": "Моменти от нашата работа"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 3480,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-3637",
+   "page",
+   "type-page",
+   "status-publish",
+   "has-post-thumbnail",
+   "hentry"
+  ],
+  "blocksy_meta": {
+   "styles_descriptor": {
+    "styles": {
+     "desktop": "",
+     "tablet": "",
+     "mobile": ""
+    },
+    "google_fonts": [],
+    "version": 7
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3637",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3637"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 2,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3637/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 3639,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3637/revisions/3639"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media?parent=3637"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3635,
+  "date": "2026-05-10T16:50:17",
+  "date_gmt": "2026-05-10T16:50:17",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/?page_id=3635"
+  },
+  "modified": "2026-05-10T16:50:17",
+  "modified_gmt": "2026-05-10T16:50:17",
+  "slug": "%d0%b4%d0%b0%d1%80%d0%b8%d1%82%d0%b5%d0%bb%d1%81%d1%82%d0%b2%d0%be",
+  "status": "publish",
+  "type": "page",
+  "link": "https://probuda-1896.bg/%d0%b4%d0%b0%d1%80%d0%b8%d1%82%d0%b5%d0%bb%d1%81%d1%82%d0%b2%d0%be/",
+  "title": {
+   "rendered": "Дарителство"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 3480,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-3635",
+   "page",
+   "type-page",
+   "status-publish",
+   "has-post-thumbnail",
+   "hentry"
+  ],
+  "blocksy_meta": {
+   "styles_descriptor": {
+    "styles": {
+     "desktop": "",
+     "tablet": "",
+     "mobile": ""
+    },
+    "google_fonts": [],
+    "version": 7
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3635",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3635"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3635/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 3636,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3635/revisions/3636"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media?parent=3635"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3633,
+  "date": "2026-05-10T16:49:03",
+  "date_gmt": "2026-05-10T16:49:03",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/?page_id=3633"
+  },
+  "modified": "2026-05-19T05:04:25",
+  "modified_gmt": "2026-05-19T05:04:25",
+  "slug": "nastoqtelstvo",
+  "status": "publish",
+  "type": "page",
+  "link": "https://probuda-1896.bg/nastoqtelstvo/",
+  "title": {
+   "rendered": "Настоятелство"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 3480,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-3633",
+   "page",
+   "type-page",
+   "status-publish",
+   "has-post-thumbnail",
+   "hentry"
+  ],
+  "blocksy_meta": {
+   "styles_descriptor": {
+    "styles": {
+     "desktop": "",
+     "tablet": "",
+     "mobile": ""
+    },
+    "google_fonts": [],
+    "version": 7
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3633",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3633"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3633/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 3634,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3633/revisions/3634"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media?parent=3633"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3572,
+  "date": "2026-05-10T11:31:32",
+  "date_gmt": "2026-05-10T11:31:32",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/?page_id=3572"
+  },
+  "modified": "2026-05-10T11:44:56",
+  "modified_gmt": "2026-05-10T11:44:56",
+  "slug": "privacy-policy",
+  "status": "publish",
+  "type": "page",
+  "link": "https://probuda-1896.bg/privacy-policy/",
+  "title": {
+   "rendered": "Политика за поверителност"
+  },
+  "content": {
+   "rendered": "\n<h2>Кои сме ние</h2>\n<p>Адресът на нашия уебсайт е: https://probuda-1896.bg</p>\n\n<h2>Коментари</h2>\n<p>Когато посетителите оставят коментари на сайта, ние събираме данните, показани във формата за коментари, както и IP адреса на посетителя и низа на браузъра, за да помогнем за откриване на спам. Анонимизиран низ, създаден от вашия имейл адрес, може да бъде предоставен на услугата Gravatar, за да се провери дали я използвате.</p>\n\n<h2>Медия</h2>\n<p>Ако качвате изображения на уебсайта, избягвайте да качвате изображения с вградени данни за местоположение (EXIF GPS). Посетителите на уебсайта могат да изтеглят и извлекат данни за местоположение от изображенията на сайта.</p>\n\n<h2>Бисквитки</h2>\n<p>Ако оставите коментар на нашия сайт, може да изберете да запазите вашето име, имейл адрес и уебсайт в бисквитки за ваше удобство, така че да не се налага да попълвате данните си отново при следващ коментар. Тези бисквитки ще се съхраняват една година.</p>\n\n<h2>Вградено съдържание от други уебсайтове</h2>\n<p>Статиите на този сайт може да включват вградено съдържание (видеа, изображения, статии и др.). Вграденото съдържание от други уебсайтове се държи по абсолютно същия начин, като че ли посетителят е посетил другия уебсайт. Тези уебсайтове може да събират данни за вас, да използват бисквитки и да следят взаимодействието ви с вграденото съдържание.</p>\n\n<h2>С кого споделяме вашите данни</h2>\n<p>Ако поискате нулиране на парола, вашият IP адрес ще бъде включен в имейла за нулиране.</p>\n\n<h2>Колко дълго съхраняваме вашите данни</h2>\n<p>Ако оставите коментар, коментарът и неговите метаданни се съхраняват за неопределено време, за да можем автоматично да разпознаем и одобрим последващи коментари. За потребители, които се регистрират на уебсайта, съхраняваме и личната информация, която предоставят в профила си.</p>\n\n<h2>Какви права имате върху вашите данни</h2>\n<p>Ако имате акаунт на този сайт или сте оставили коментари, можете да поискате да получите експортиран файл с личните данни, които съхраняваме за вас. Можете също да поискате изтриване на личните данни, които съхраняваме за вас, освен данните, които сме задължени да пазим по административни, правни или причини за сигурност.</p>\n\n<h2>Къде се изпращат вашите данни</h2>\n<p>Коментарите на посетителите може да се проверяват чрез автоматизирана услуга за откриване на спам.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Кои сме ние Адресът на нашия уебсайт е: https://probuda-1896.bg Коментари Когато посетителите оставят коментари на сайта, ние събираме данните, показани във формата за коментари, както и IP адреса на посетителя [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 3480,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-3572",
+   "page",
+   "type-page",
+   "status-publish",
+   "has-post-thumbnail",
+   "hentry"
+  ],
+  "blocksy_meta": {
+   "styles_descriptor": {
+    "styles": {
+     "desktop": "",
+     "tablet": "",
+     "mobile": ""
+    },
+    "google_fonts": [],
+    "version": 7
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3572",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3572"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 3,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3572/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 3576,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3572/revisions/3576"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media?parent=3572"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3497,
+  "date": "2026-05-10T03:42:12",
+  "date_gmt": "2026-05-10T03:42:12",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/?page_id=3497"
+  },
+  "modified": "2026-05-10T03:42:12",
+  "modified_gmt": "2026-05-10T03:42:12",
+  "slug": "%d0%b4%d0%be%d0%ba%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b8",
+  "status": "publish",
+  "type": "page",
+  "link": "https://probuda-1896.bg/%d0%b4%d0%be%d0%ba%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b8/",
+  "title": {
+   "rendered": "Документи"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 3480,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-3497",
+   "page",
+   "type-page",
+   "status-publish",
+   "has-post-thumbnail",
+   "hentry"
+  ],
+  "blocksy_meta": {
+   "page_structure_type": "default",
+   "disable_header": "no",
+   "vertical_spacing_source": "custom",
+   "styles_descriptor": {
+    "styles": {
+     "desktop": "",
+     "tablet": "",
+     "mobile": ""
+    },
+    "google_fonts": [],
+    "version": 7
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3497",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3497"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3497/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 3498,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3497/revisions/3498"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media?parent=3497"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3495,
+  "date": "2026-05-10T03:39:42",
+  "date_gmt": "2026-05-10T03:39:42",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/?page_id=3495"
+  },
+  "modified": "2026-05-14T11:40:37",
+  "modified_gmt": "2026-05-14T11:40:37",
+  "slug": "%d1%82%d0%b5%d0%b0%d1%82%d1%80%d0%b0%d0%bb%d0%bd%d0%b0-%d0%b3%d1%80%d1%83%d0%bf%d0%b0",
+  "status": "publish",
+  "type": "page",
+  "link": "https://probuda-1896.bg/%d1%82%d0%b5%d0%b0%d1%82%d1%80%d0%b0%d0%bb%d0%bd%d0%b0-%d0%b3%d1%80%d1%83%d0%bf%d0%b0/",
+  "title": {
+   "rendered": "Театър"
+  },
+  "content": {
+   "rendered": "\n<style>\n.theater-wrapper {\n    max-width: 860px;\n    margin: 0 auto;\n    font-family: Georgia, serif;\n    color: #333;\n    line-height: 1.8;\n}\n.theater-wrapper h2 {\n    font-size: 13px;\n    letter-spacing: 0.15em;\n    color: #8B1A1A;\n    text-transform: uppercase;\n    margin-bottom: 8px;\n}\n.theater-divider {\n    width: 40px;\n    height: 2px;\n    background: #C4A027;\n    margin-bottom: 32px;\n}\n.theater-wrapper p { margin-bottom: 18px; font-size: 16px; }\n.theater-card {\n    background: #f9f5f0;\n    border-left: 3px solid #8B1A1A;\n    padding: 24px;\n    margin-bottom: 24px;\n    border-radius: 0 8px 8px 0;\n}\n.theater-card h3 {\n    font-size: 16px;\n    color: #8B1A1A;\n    margin-bottom: 12px;\n    font-family: Georgia, serif;\n}\n.theater-card p { margin-bottom: 10px; font-size: 15px; }\n.award {\n    display: inline-block;\n    background: #C4A027;\n    color: white;\n    font-size: 12px;\n    padding: 4px 12px;\n    border-radius: 20px;\n    margin-top: 8px;\n    letter-spacing: 0.05em;\n}\n</style>\n\n<div class=\"theater-wrapper\">\n    <h2>Театър</h2>\n    <div class=\"theater-divider\"></div>\n\n    <p>НЧ „Пробуда-1896&#8243; е <strong>единственото читалище във Варненска област</strong>, което развива театрална дейност. От двадесет години неизменен режисьор на постановките е <strong>Александър Александров</strong>.</p>\n\n    <div class=\"theater-card\">\n        <h3>Самодеен театрален колектив „Стоян Ангелов-Чингиза&#8220;</h3>\n        <p>Основан през <strong>1905 година</strong>, колективът подготвя и представя на сцена обичани комедийни постановки от наши и чужди автори. Включва в себе си хора в пенсионна възраст, трудещи се и студенти.</p>\n        <p>Репертоарът е предимно насочен към комедийния жанр. Наред с утвърдените имена, в колектива с голям успех се включват и талантливи млади хора.</p>\n        <p><strong>Текуща постановка:</strong> „Само за мъже&#8220; от Дарил Фо (2026)</p>\n        <span class=\"award\">🏆 Голяма награда — Национален фестивал „Каварна 2019&#8243;</span>\n    </div>\n\n    <div class=\"theater-card\">\n        <h3>Арт студио „При Петя&#8220;</h3>\n        <p>Предлага занимания за деца в начална училищна възраст. Децата подготвят театрални постановки и програми по повод празници и чествания.</p>\n    </div>\n</div>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Театър НЧ „Пробуда-1896&#8243; е единственото читалище във Варненска област, което развива театрална дейност. От двадесет години неизменен режисьор на постановките е Александър Александров. Самодеен театрален колектив „Стоян Ангелов-Чингиза&#8220; Основан през [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 3480,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-3495",
+   "page",
+   "type-page",
+   "status-publish",
+   "has-post-thumbnail",
+   "hentry"
+  ],
+  "blocksy_meta": {
+   "styles_descriptor": {
+    "styles": {
+     "desktop": "",
+     "tablet": "",
+     "mobile": ""
+    },
+    "google_fonts": [],
+    "version": 7
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3495",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3495"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 3,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3495/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 3755,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3495/revisions/3755"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media?parent=3495"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3493,
+  "date": "2026-05-10T03:38:49",
+  "date_gmt": "2026-05-10T03:38:49",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/?page_id=3493"
+  },
+  "modified": "2026-05-26T10:36:55",
+  "modified_gmt": "2026-05-26T10:36:55",
+  "slug": "%d1%80%d1%8a%d0%ba%d0%be%d0%b2%d0%be%d0%b4%d1%81%d1%82%d0%b2%d0%be",
+  "status": "publish",
+  "type": "page",
+  "link": "https://probuda-1896.bg/%d1%80%d1%8a%d0%ba%d0%be%d0%b2%d0%be%d0%b4%d1%81%d1%82%d0%b2%d0%be/",
+  "title": {
+   "rendered": "Екип"
+  },
+  "content": {
+   "rendered": "\n<style>\n  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap');\n\n  .pt-root { padding: 2rem 0; font-family: 'Jost', sans-serif; }\n\n  .pt-section-label {\n    font-family: 'Jost', sans-serif;\n    font-size: 10px; font-weight: 500;\n    letter-spacing: 0.22em; text-transform: uppercase;\n    color: #C4A027; margin: 0 0 6px 2px;\n  }\n\n  .pt-section-title {\n    font-family: 'Cormorant Garamond', serif;\n    font-size: 22px; font-weight: 600;\n    color: #8B1A1A; margin: 0 0 20px 0; line-height: 1;\n  }\n\n  .pt-grid {\n    display: grid;\n    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));\n    gap: 14px; margin-bottom: 2.5rem;\n  }\n\n  /* Основен CSS за картичката */\n  .pt-card {\n    position: relative;\n    background: #FFFDF9;\n    border: 0.5px solid rgba(196,160,39,0.3);\n    border-radius: 14px;\n    padding: 0;\n    overflow: hidden;\n    cursor: default;\n    transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), box-shadow 0.4s ease, border-color 0.4s ease;\n    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);\n  }\n\n  /* Предотвратява разтягането на Секретаря, когато е сам на реда */\n  .pt-grid .pt-card {\n    max-width: 100%;\n  }\n  @media (min-width: 480px) {\n    .pt-grid:has(> .pt-card:only-child) {\n      grid-template-columns: repeat(auto-fit, minmax(200px, 260px));\n    }\n  }\n\n  /* Ефект на ДВИЖЕНИЕ и СЯНКА при посочване */\n  .pt-card:hover {\n    transform: translateY(-8px);\n    border-color: rgba(139, 26, 26, 0.5);\n    box-shadow: 0 20px 45px rgba(139, 26, 26, 0.12);\n  }\n\n  .pt-card-accent {\n    height: 3px;\n    background: linear-gradient(90deg, #8B1A1A 0%, #C4A027 50%, #8B1A1A 100%);\n    background-size: 200% 100%;\n    transition: background-position 0.6s ease;\n  }\n\n  .pt-card:hover .pt-card-accent { background-position: 100% 0; }\n\n  .pt-card-body { padding: 25px 22px 25px; }\n\n  .pt-monogram {\n    width: 44px; height: 44px; border-radius: 50%;\n    background: rgba(139,26,26,0.07);\n    border: 1px solid rgba(139,26,26,0.15);\n    display: flex; align-items: center; justify-content: center;\n    font-family: 'Cormorant Garamond', serif;\n    font-size: 16px; font-weight: 600; color: #8B1A1A;\n    margin-bottom: 16px; letter-spacing: 0.04em;\n    transition: background 0.3s ease, border-color 0.3s ease;\n  }\n\n  .pt-card:hover .pt-monogram {\n    background: rgba(139,26,26,0.15);\n    border-color: rgba(139,26,26,0.35);\n  }\n\n  .pt-name {\n    font-family: 'Cormorant Garamond', serif;\n    font-size: 19px; font-weight: 600; color: #222;\n    margin: 0 0 4px 0; line-height: 1.15;\n  }\n\n  .pt-role {\n    font-family: 'Cormorant Garamond', serif;\n    font-size: 13px; font-style: italic; color: #C4A027;\n    margin: 0 0 18px 0; letter-spacing: 0.03em;\n  }\n\n  /* Корекция за членовете без телефони */\n  .member .pt-role {\n    margin-bottom: 2px;\n  }\n  .member-spacer {\n    height: 35px;\n  }\n\n  .pt-divider {\n    width: 28px; height: 1px;\n    background: rgba(196,160,39,0.4); margin-bottom: 14px;\n  }\n\n  .pt-phone {\n    display: inline-flex; align-items: center; gap: 7px;\n    font-family: 'Jost', sans-serif; font-size: 13px;\n    font-weight: 400; color: #555; text-decoration: none;\n    letter-spacing: 0.02em; transition: color 0.25s ease;\n  }\n\n  .pt-phone:hover { color: #8B1A1A; }\n\n  .pt-phone-icon {\n    font-size: 14px; color: #8B1A1A; opacity: 0.6;\n    transition: opacity 0.25s ease, transform 0.25s ease;\n    display: inline-block;\n  }\n\n  .pt-phone:hover .pt-phone-icon { opacity: 1; transform: rotate(-10deg) scale(1.1); }\n\n  .pt-ornament {\n    font-family: 'Cormorant Garamond', serif;\n    font-size: 11px; color: rgba(196,160,39,0.35);\n    position: absolute; bottom: 14px; right: 18px;\n    letter-spacing: 0.15em; user-select: none;\n  }\n</style>\n\n<div class=\"pt-root\">\n\n  <p class=\"pt-section-label\">Читалище „Пробуда-1896&#8243;</p>\n  <h2 class=\"pt-section-title\">Читалищно Настоятелство</h2>\n\n  <div class=\"pt-grid\">\n    <div class=\"pt-card\">\n      <div class=\"pt-card-accent\"></div>\n      <div class=\"pt-card-body\">\n        <div class=\"pt-monogram\">СЕ</div>\n        <p class=\"pt-name\">Светлана Енева</p>\n        <p class=\"pt-role\">Председател на ЧН</p>\n        <div class=\"pt-divider\"></div>\n        <a href=\"tel:0893405733\" class=\"pt-phone\">\n          <span class=\"pt-phone-icon\">📞</span>0893 40 57 33\n        </a>\n      </div>\n      <span class=\"pt-ornament\">✦</span>\n    </div>\n\n    <div class=\"pt-card member\">\n      <div class=\"pt-card-accent\"></div>\n      <div class=\"pt-card-body\">\n        <div class=\"pt-monogram\">АЛ</div>\n        <p class=\"pt-name\">Ани Любенова</p>\n        <p class=\"pt-role\">Член на настоятелството</p>\n        <div class=\"member-spacer\"></div>\n      </div>\n      <span class=\"pt-ornament\">✦</span>\n    </div>\n\n    <div class=\"pt-card member\">\n      <div class=\"pt-card-accent\"></div>\n      <div class=\"pt-card-body\">\n        <div class=\"pt-monogram\">АТ</div>\n        <p class=\"pt-name\">Анка Тилива</p>\n        <p class=\"pt-role\">Член на настоятелството</p>\n        <div class=\"member-spacer\"></div>\n      </div>\n      <span class=\"pt-ornament\">✦</span>\n    </div>\n\n    <div class=\"pt-card member\">\n      <div class=\"pt-card-accent\"></div>\n      <div class=\"pt-card-body\">\n        <div class=\"pt-monogram\">ВТ</div>\n        <p class=\"pt-name\">Веселинка Тодорова</p>\n        <p class=\"pt-role\">Член на настоятелството</p>\n        <div class=\"member-spacer\"></div>\n      </div>\n      <span class=\"pt-ornament\">✦</span>\n    </div>\n\n    <div class=\"pt-card member\">\n      <div class=\"pt-card-accent\"></div>\n      <div class=\"pt-card-body\">\n        <div class=\"pt-monogram\">ДС</div>\n        <p class=\"pt-name\">Диян Станков</p>\n        <p class=\"pt-role\">Член на настоятелството</p>\n        <div class=\"member-spacer\"></div>\n      </div>\n      <span class=\"pt-ornament\">✦</span>\n    </div>\n\n    <div class=\"pt-card member\">\n      <div class=\"pt-card-accent\"></div>\n      <div class=\"pt-card-body\">\n        <div class=\"pt-monogram\">ПИ</div>\n        <p class=\"pt-name\">Петя Иванова</p>\n        <p class=\"pt-role\">Член на настоятелството</p>\n        <div class=\"member-spacer\"></div>\n      </div>\n      <span class=\"pt-ornament\">✦</span>\n    </div>\n\n    <div class=\"pt-card member\">\n      <div class=\"pt-card-accent\"></div>\n      <div class=\"pt-card-body\">\n        <div class=\"pt-monogram\">РЯ</div>\n        <p class=\"pt-name\">Райко Янев</p>\n        <p class=\"pt-role\">Член на настоятелството</p>\n        <div class=\"member-spacer\"></div>\n      </div>\n      <span class=\"pt-ornament\">✦</span>\n    </div>\n  </div>\n\n  <p class=\"pt-section-label\">Читалище „Пробуда-1896&#8243;</p>\n  <h2 class=\"pt-section-title\">Администрация</h2>\n\n  <div class=\"pt-grid\">\n    <div class=\"pt-card\">\n      <div class=\"pt-card-accent\"></div>\n      <div class=\"pt-card-body\">\n        <div class=\"pt-monogram\">БН</div>\n        <p class=\"pt-name\">Божидар Ников</p>\n        <p class=\"pt-role\">Секретар</p>\n        <div class=\"pt-divider\"></div>\n        <a href=\"tel:0896264378\" class=\"pt-phone\">\n          <span class=\"pt-phone-icon\">📞</span>0896 26 43 78\n        </a>\n      </div>\n      <span class=\"pt-ornament\">✦</span>\n    </div>\n  </div>\n\n  <p class=\"pt-section-label\">Читалище „Пробуда-1896&#8243;</p>\n  <h2 class=\"pt-section-title\">Специалисти и Творчески Екип</h2>\n\n  <div class=\"pt-grid\">\n    <div class=\"pt-card\">\n      <div class=\"pt-card-accent\"></div>\n      <div class=\"pt-card-body\">\n        <div class=\"pt-monogram\">ПД</div>\n        <p class=\"pt-name\">Петя Демирева</p>\n        <p class=\"pt-role\">Библиотекар</p>\n        <div class=\"pt-divider\"></div>\n        <a href=\"tel:0889350079\" class=\"pt-phone\">\n          <span class=\"pt-phone-icon\">📞</span>0889 35 00 79\n        </a>\n      </div>\n      <span class=\"pt-ornament\">✦</span>\n    </div>\n\n    <div class=\"pt-card\">\n      <div class=\"pt-card-accent\"></div>\n      <div class=\"pt-card-body\">\n        <div class=\"pt-monogram\">КА</div>\n        <p class=\"pt-name\">Калина Александрова</p>\n        <p class=\"pt-role\">Хореограф</p>\n        <div class=\"pt-divider\"></div>\n        <a href=\"tel:0896781184\" class=\"pt-phone\">\n          <span class=\"pt-phone-icon\">📞</span>0896 78 11 84\n        </a>\n      </div>\n      <span class=\"pt-ornament\">✦</span>\n    </div>\n\n    <div class=\"pt-card\">\n      <div class=\"pt-card-accent\"></div>\n      <div class=\"pt-card-body\">\n        <div class=\"pt-monogram\">ХВ</div>\n        <p class=\"pt-name\">Христина Вълчева</p>\n        <p class=\"pt-role\">Вокален педагог</p>\n        <div class=\"pt-divider\"></div>\n        <a href=\"tel:0898581854\" class=\"pt-phone\">\n          <span class=\"pt-phone-icon\">📞</span>0898 58 18 54\n        </a>\n      </div>\n      <span class=\"pt-ornament\">✦</span>\n    </div>\n  </div>\n\n</div>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Читалище „Пробуда-1896&#8243; Читалищно Настоятелство СЕ Светлана Енева Председател на ЧН 📞0893 40 57 33 ✦ АЛ Ани Любенова Член на настоятелството ✦ АТ Анка Тилива Член на настоятелството ✦ ВТ [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 3480,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-3493",
+   "page",
+   "type-page",
+   "status-publish",
+   "has-post-thumbnail",
+   "hentry"
+  ],
+  "blocksy_meta": {
+   "styles_descriptor": {
+    "styles": {
+     "desktop": "",
+     "tablet": "",
+     "mobile": ""
+    },
+    "google_fonts": [],
+    "version": 7
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3493",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3493"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 11,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3493/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 3796,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3493/revisions/3796"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media?parent=3493"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3367,
+  "date": "2026-05-08T13:18:21",
+  "date_gmt": "2026-05-08T13:18:21",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/?page_id=3367"
+  },
+  "modified": "2026-05-19T05:04:43",
+  "modified_gmt": "2026-05-19T05:04:43",
+  "slug": "istoriq",
+  "status": "publish",
+  "type": "page",
+  "link": "https://probuda-1896.bg/istoriq/",
+  "title": {
+   "rendered": "История"
+  },
+  "content": {
+   "rendered": "\n<style>\n.history-wrapper {\n    max-width: 860px;\n    margin: 0 auto;\n    font-family: Georgia, serif;\n    color: #333;\n    line-height: 1.8;\n}\n.history-wrapper h2 {\n    font-size: 13px;\n    letter-spacing: 0.15em;\n    color: #8B1A1A;\n    text-transform: uppercase;\n    margin-bottom: 8px;\n}\n.history-divider {\n    width: 40px;\n    height: 2px;\n    background: #C4A027;\n    margin-bottom: 32px;\n}\n.history-wrapper p {\n    margin-bottom: 18px;\n    font-size: 16px;\n}\n.timeline {\n    position: relative;\n    margin: 32px 0;\n    padding-left: 24px;\n    border-left: 2px solid #C4A027;\n}\n.timeline-item {\n    margin-bottom: 28px;\n    position: relative;\n}\n.timeline-item::before {\n    content: '';\n    width: 10px;\n    height: 10px;\n    background: #8B1A1A;\n    border-radius: 50%;\n    position: absolute;\n    left: -30px;\n    top: 6px;\n}\n.timeline-year {\n    font-size: 13px;\n    font-weight: bold;\n    color: #C4A027;\n    letter-spacing: 0.1em;\n    margin-bottom: 4px;\n}\n.timeline-text {\n    font-size: 15px;\n    color: #444;\n}\n</style>\n\n<div class=\"history-wrapper\">\n    <h2>История</h2>\n    <div class=\"history-divider\"></div>\n\n    <p>Народно читалище „Пробуда-1896&#8243; е основано през <strong>1896 година</strong> в гр. Суворово. От над 130 години то пази и развива българската култура, традиции и духовност, обединявайки стотици жители от всички възрасти.</p>\n\n    <div class=\"timeline\">\n        <div class=\"timeline-item\">\n            <div class=\"timeline-year\">1896</div>\n            <div class=\"timeline-text\">Основаване на Народно читалище „Пробуда&#8220; в гр. Суворово.</div>\n        </div>\n        <div class=\"timeline-item\">\n            <div class=\"timeline-year\">1905</div>\n            <div class=\"timeline-text\">Към читалището е учредена театрална трупа, която представя пред населението първата пиеса „Ильо Войвода&#8220;.</div>\n        </div>\n        <div class=\"timeline-item\">\n            <div class=\"timeline-year\">След Първата Световна Война</div>\n            <div class=\"timeline-text\">Театралният колектив възобновява дейността си с пиесите „Балканска комедия&#8220;, „Край солунските стени&#8220; и др.</div>\n        </div>\n        <div class=\"timeline-item\">\n            <div class=\"timeline-year\">1956</div>\n            <div class=\"timeline-text\">Театралната трупа е обявена за <strong>национален първенец</strong> с пиесата „Сватбено пътешествие&#8220;. Следват редица успешни постановки — „Хан Татар&#8220;, „Службогонци&#8220;, „Големанов&#8220;, „Бойка&#8220;, „Царска милост&#8220; и др.</div>\n        </div>\n        <div class=\"timeline-item\">\n            <div class=\"timeline-year\">1970-те и 1980-те</div>\n            <div class=\"timeline-text\">На сцена се представят „Вражалец&#8220;, „Снаха&#8220;, „Всяка есенна вечер&#8220;, „Криворазбраната цивилизация&#8220;.</div>\n        </div>\n        <div class=\"timeline-item\">\n            <div class=\"timeline-year\">1990-те</div>\n            <div class=\"timeline-text\">Играят се „Женско царство&#8220; и „Новото пристанище&#8220;.</div>\n        </div>\n        <div class=\"timeline-item\">\n            <div class=\"timeline-year\">2004 — 2005</div>\n            <div class=\"timeline-text\">След кратко прекъсване се подготвя „Милионерът&#8220;. По случай <strong>100 години театрална дейност</strong> е представена пиесата „Доктор&#8220;.</div>\n        </div>\n        <div class=\"timeline-item\">\n            <div class=\"timeline-year\">2019</div>\n            <div class=\"timeline-text\">С постановката „Българи от време&#8220; театралният колектив печели <strong>голямата награда на 22-я Национален Фестивал на Любителските Театри „Каварна 2019&#8243;</strong>.</div>\n        </div>\n        <div class=\"timeline-item\">\n            <div class=\"timeline-year\">2021</div>\n            <div class=\"timeline-text\">Премиера на „Големанов&#8220; по Ст. Костов — декември 2021 г.</div>\n        </div>\n        <div class=\"timeline-item\">\n            <div class=\"timeline-year\">2022 — 2023</div>\n            <div class=\"timeline-text\">Подготвя се и се играе пиесата „Вражалец&#8220;.</div>\n        </div>\n        <div class=\"timeline-item\">\n            <div class=\"timeline-year\">2024 — 2025</div>\n            <div class=\"timeline-text\">На сцена е „Рибарски свади&#8220; по Карло Голдони.</div>\n        </div>\n        <div class=\"timeline-item\">\n            <div class=\"timeline-year\">2026</div>\n            <div class=\"timeline-text\">Екипът подготвя пиесата <strong>„Само за мъже&#8220;</strong> от Дарил Фо.</div>\n        </div>\n    </div>\n\n    <p>От двадесет години неизменен режисьор на постановките е <strong>Александър Александров</strong>. НЧ „Пробуда&#8220; е единственото читалище във Варненска област, което развива театрална дейност.</p>\n</div>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>История Народно читалище „Пробуда-1896&#8243; е основано през 1896 година в гр. Суворово. От над 130 години то пази и развива българската култура, традиции и духовност, обединявайки стотици жители от всички [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 3480,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-3367",
+   "page",
+   "type-page",
+   "status-publish",
+   "has-post-thumbnail",
+   "hentry"
+  ],
+  "blocksy_meta": {
+   "styles_descriptor": {
+    "styles": {
+     "desktop": "",
+     "tablet": "",
+     "mobile": ""
+    },
+    "google_fonts": [],
+    "version": 7
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3367",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3367"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 2,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3367/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 3745,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3367/revisions/3745"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media?parent=3367"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3335,
+  "date": "2026-05-08T12:03:13",
+  "date_gmt": "2026-05-08T12:03:13",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/?page_id=3335"
+  },
+  "modified": "2026-05-14T11:35:20",
+  "modified_gmt": "2026-05-14T11:35:20",
+  "slug": "%d1%82%d0%b0%d0%bd%d1%86%d0%be%d0%b2-%d1%81%d1%8a%d1%81%d1%82%d0%b0%d0%b2",
+  "status": "publish",
+  "type": "page",
+  "link": "https://probuda-1896.bg/%d1%82%d0%b0%d0%bd%d1%86%d0%be%d0%b2-%d1%81%d1%8a%d1%81%d1%82%d0%b0%d0%b2/",
+  "title": {
+   "rendered": "Фолклор"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 3480,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-3335",
+   "page",
+   "type-page",
+   "status-publish",
+   "has-post-thumbnail",
+   "hentry"
+  ],
+  "blocksy_meta": {
+   "styles_descriptor": {
+    "styles": {
+     "desktop": "",
+     "tablet": "",
+     "mobile": ""
+    },
+    "google_fonts": [],
+    "version": 7
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3335",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3335"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 2,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3335/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 3750,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3335/revisions/3750"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media?parent=3335"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3333,
+  "date": "2026-05-08T12:02:38",
+  "date_gmt": "2026-05-08T12:02:38",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/?page_id=3333"
+  },
+  "modified": "2026-05-08T12:02:38",
+  "modified_gmt": "2026-05-08T12:02:38",
+  "slug": "%d0%b1%d0%b8%d0%b1%d0%bb%d0%b8%d0%be%d1%82%d0%b5%d0%ba%d0%b0",
+  "status": "publish",
+  "type": "page",
+  "link": "https://probuda-1896.bg/%d0%b1%d0%b8%d0%b1%d0%bb%d0%b8%d0%be%d1%82%d0%b5%d0%ba%d0%b0/",
+  "title": {
+   "rendered": "Библиотека"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 3480,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-3333",
+   "page",
+   "type-page",
+   "status-publish",
+   "has-post-thumbnail",
+   "hentry"
+  ],
+  "blocksy_meta": {
+   "styles_descriptor": {
+    "styles": {
+     "desktop": "",
+     "tablet": "",
+     "mobile": ""
+    },
+    "google_fonts": [],
+    "version": 7
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3333",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3333"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3333/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 3334,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3333/revisions/3334"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media?parent=3333"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3322,
+  "date": "2026-05-08T11:32:16",
+  "date_gmt": "2026-05-08T11:32:16",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/?page_id=3322"
+  },
+  "modified": "2026-05-10T15:23:16",
+  "modified_gmt": "2026-05-10T15:23:16",
+  "slug": "%d0%b3%d0%b0%d0%bb%d0%b5%d1%80%d0%b8%d1%8f",
+  "status": "publish",
+  "type": "page",
+  "link": "https://probuda-1896.bg/%d0%b3%d0%b0%d0%bb%d0%b5%d1%80%d0%b8%d1%8f/",
+  "title": {
+   "rendered": "Галерия"
+  },
+  "content": {
+   "rendered": "ngg_shortcode_0_placeholder\n\n\nngg_shortcode_1_placeholder\n\n\nngg_shortcode_2_placeholder\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 3480,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-3322",
+   "page",
+   "type-page",
+   "status-publish",
+   "has-post-thumbnail",
+   "hentry"
+  ],
+  "blocksy_meta": {
+   "styles_descriptor": {
+    "styles": {
+     "desktop": "",
+     "tablet": "",
+     "mobile": ""
+    },
+    "google_fonts": [],
+    "version": 7
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3322",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3322"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 8,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3322/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 3632,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3322/revisions/3632"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media?parent=3322"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3288,
+  "date": "2026-05-08T10:29:14",
+  "date_gmt": "2026-05-08T10:29:14",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/?page_id=3288"
+  },
+  "modified": "2026-05-19T05:04:53",
+  "modified_gmt": "2026-05-19T05:04:53",
+  "slug": "za-nas",
+  "status": "publish",
+  "type": "page",
+  "link": "https://probuda-1896.bg/za-nas/",
+  "title": {
+   "rendered": "За нас"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 3480,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-3288",
+   "page",
+   "type-page",
+   "status-publish",
+   "has-post-thumbnail",
+   "hentry"
+  ],
+  "blocksy_meta": {
+   "styles_descriptor": {
+    "styles": {
+     "desktop": "",
+     "tablet": "",
+     "mobile": ""
+    },
+    "google_fonts": [],
+    "version": 7
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3288",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3288"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 3,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3288/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 3366,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3288/revisions/3366"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media?parent=3288"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3286,
+  "date": "2026-05-08T10:28:57",
+  "date_gmt": "2026-05-08T10:28:57",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/?page_id=3286"
+  },
+  "modified": "2026-08-14T16:03:31",
+  "modified_gmt": "2026-08-14T16:03:31",
+  "slug": "kontakti",
+  "status": "publish",
+  "type": "page",
+  "link": "https://probuda-1896.bg/kontakti/",
+  "title": {
+   "rendered": "Контакти"
+  },
+  "content": {
+   "rendered": "\n<div style=\"display: flex; flex-wrap: wrap; gap: 40px; font-family: 'Open Sans', system-ui, sans-serif; line-height: 1.6; padding: 20px 0;\">\n    \n    <div style=\"flex: 1; min-width: 300px; background: #F9F5EF; padding: 30px; border-radius: 12px; border-top: 4px solid #7B2D2D; box-shadow: 0 4px 15px rgba(0,0,0,0.05);\">\n        <h3 style=\"color: #7B2D2D; margin-top: 0; margin-bottom: 20px; font-size: 22px; font-family: 'Playfair Display', Georgia, serif;\">Информация за връзка</h3>\n        \n        <div style=\"margin-bottom: 15px;\">\n            <strong style=\"color: #7B2D2D; text-transform: uppercase; font-size: 13px; letter-spacing: 1px;\">📍 Адрес:</strong><br>\n            <span style=\"font-size: 16px; color: #2C2C2A;\">гр. Суворово, п.к. 9170<br>бул. &#8222;Възраждане&#8220; 1</span>\n        </div>\n        \n        <div style=\"margin-bottom: 15px;\">\n            <strong style=\"color: #7B2D2D; text-transform: uppercase; font-size: 13px; letter-spacing: 1px;\">📞 Телефон:</strong><br>\n            <a href=\"tel:0898581854\" style=\"color: #C17F2A; text-decoration: none; font-size: 16px; font-weight: bold;\">0898 58 18 54</a>\n        </div>\n        \n        <div style=\"margin-bottom: 15px;\">\n            <strong style=\"color: #7B2D2D; text-transform: uppercase; font-size: 13px; letter-spacing: 1px;\">✉️ Електронна поща:</strong><br>\n            <a href=\"mailto:probuda1896@abv.bg\" style=\"color: #C17F2A; text-decoration: none; font-size: 16px;\">probuda1896@abv.bg</a>\n        </div>\n        \n        <div style=\"margin-top: 25px; padding-top: 15px; border-top: 1px solid #D3D1C7;\">\n            <strong style=\"color: #7B2D2D; text-transform: uppercase; font-size: 13px; letter-spacing: 1px;\">🕒 Работно време:</strong><br>\n            <span style=\"font-size: 15px; color: #2C2C2A;\">Понеделник &#8211; Петък<br>08:30 – 17:00 ч.</span><br>\n            <em style=\"font-size: 13px; color: #888;\">(почивен ден: събота и неделя)</em>\n        </div>\n    </div>\n\n    <div style=\"flex: 1; min-width: 300px;\">\n        <iframe \n            src=\"https://maps.google.com/maps?q=Народно%20читалище%20Пробуда%201896%20Суворово&#038;t=&#038;z=16&#038;ie=UTF8&#038;iwloc=&#038;output=embed\" \n            width=\"100%\" \n            height=\"100%\" \n            style=\"border:0; border-radius: 12px; min-height: 400px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);\" \n            allowfullscreen=\"\" \n            loading=\"lazy\">\n        </iframe>\n    </div>\n</div>\n\n\n\n<div class=\"wp-block-columns is-layout-flex wp-container-core-columns-is-layout-995f960e wp-block-columns-is-layout-flex\">\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\" style=\"flex-basis:100%\">\n<div class=\"wp-block-columns is-layout-flex wp-container-core-columns-is-layout-995f960e wp-block-columns-is-layout-flex\">\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\" style=\"flex-basis:100%\">\n<div class=\"wp-block-stackable-columns stk-block-columns stk-block stk-4a03744\" data-block-id=\"4a03744\"><div class=\"stk-row stk-inner-blocks stk-block-content stk-content-align stk-4a03744-column\">\n<div class=\"wp-block-stackable-column stk-block-column stk-column stk-block stk-79ccc76\" data-v=\"4\" data-block-id=\"79ccc76\"><style>.stk-79ccc76-container{max-width:600px !important;min-width:auto !important;}</style><div class=\"stk-column-wrapper stk-block-column__content stk-container stk-79ccc76-container stk--no-background stk--no-padding\"><div class=\"stk-block-content stk-inner-blocks stk-79ccc76-inner-blocks\">        <div class=\"custom_contact_form_wrapper theme-transparent\" id=\"custom_contact_form_form_6b1124b2d7692_wrap\">\n            <form class=\"custom_contact_form_form\" id=\"custom_contact_form_form_6b1124b2d7692\" method=\"post\" novalidate>\n                <input type=\"hidden\" id=\"custom_contact_form_nonce\" name=\"custom_contact_form_nonce\" value=\"a8a2106087\" /><input type=\"hidden\" name=\"_wp_http_referer\" value=\"/wp-json/wp/v2/pages?context=view&#038;per_page=100&#038;page=1\" />                <input type=\"hidden\" name=\"action\" value=\"custom_contact_form_submit\">\n                <input type=\"hidden\" name=\"page_url\" value=\"https://probuda-1896.bg/kontakti/\">\n                \n                                    <!-- Скрито поле за спиране на спам ботове (Honeypot) -->\n                    <div style=\"display:none !important; opacity:0; visibility:hidden; height:0; width:0; overflow:hidden;\" aria-hidden=\"true\">\n                        <label for=\"custom_contact_form_form_6b1124b2d7692_hp\">Оставете това поле празно</label>\n                        <input type=\"text\" name=\"custom_contact_form_hp_check\" id=\"custom_contact_form_form_6b1124b2d7692_hp\" value=\"\" tabindex=\"-1\" autocomplete=\"off\">\n                    </div>\n                \n                <div class=\"custom_contact_form_messages\" style=\"display:none;\" role=\"alert\"></div>\n\n                <div class=\"custom_contact_form_fields-grid\">\n                                            <div class=\"custom_contact_form_field-group field-type-text\">\n                            <label for=\"custom_contact_form_form_6b1124b2d7692_name\" class=\"custom_contact_form_label\">\n                                Вашето име <span class=\"required\" aria-hidden=\"true\">*</span>                            </label>\n\n                                                            <input \n                                    type=\"text\" \n                                    name=\"name\" \n                                    id=\"custom_contact_form_form_6b1124b2d7692_name\" \n                                    class=\"custom_contact_form_input\" \n                                    placeholder=\"напр. Иван Иванов\" \n                                    required aria-required=\"true\">\n                            \n                                                    </div>\n                                            <div class=\"custom_contact_form_field-group field-type-email\">\n                            <label for=\"custom_contact_form_form_6b1124b2d7692_email\" class=\"custom_contact_form_label\">\n                                Имейл адрес за обратна връзка <span class=\"required\" aria-hidden=\"true\">*</span>                            </label>\n\n                                                            <input \n                                    type=\"email\" \n                                    name=\"email\" \n                                    id=\"custom_contact_form_form_6b1124b2d7692_email\" \n                                    class=\"custom_contact_form_input\" \n                                    placeholder=\"ivan@example.com\" \n                                    required aria-required=\"true\">\n                            \n                                                    </div>\n                                            <div class=\"custom_contact_form_field-group field-type-tel\">\n                            <label for=\"custom_contact_form_form_6b1124b2d7692_phone\" class=\"custom_contact_form_label\">\n                                Телефон за връзка                            </label>\n\n                                                            <input \n                                    type=\"tel\" \n                                    name=\"phone\" \n                                    id=\"custom_contact_form_form_6b1124b2d7692_phone\" \n                                    class=\"custom_contact_form_input\" \n                                    placeholder=\"+359 888 123 456\" \n                                    >\n                            \n                                                    </div>\n                                            <div class=\"custom_contact_form_field-group field-type-text\">\n                            <label for=\"custom_contact_form_form_6b1124b2d7692_subject\" class=\"custom_contact_form_label\">\n                                Тема / Относно                            </label>\n\n                                                            <input \n                                    type=\"text\" \n                                    name=\"subject\" \n                                    id=\"custom_contact_form_form_6b1124b2d7692_subject\" \n                                    class=\"custom_contact_form_input\" \n                                    placeholder=\"напр. Запитване за оферта\" \n                                    >\n                            \n                                                    </div>\n                                            <div class=\"custom_contact_form_field-group field-type-textarea\">\n                            <label for=\"custom_contact_form_form_6b1124b2d7692_message\" class=\"custom_contact_form_label\">\n                                Вашето съобщение <span class=\"required\" aria-hidden=\"true\">*</span>                            </label>\n\n                                                            <textarea \n                                    name=\"message\" \n                                    id=\"custom_contact_form_form_6b1124b2d7692_message\" \n                                    class=\"custom_contact_form_input custom_contact_form_textarea\" \n                                    rows=\"5\" \n                                    placeholder=\"Опишете подробно Вашето запитване...\" \n                                    required aria-required=\"true\"></textarea>\n\n                            \n                                                    </div>\n                                            <div class=\"custom_contact_form_field-group field-type-checkbox\">\n                            <label for=\"custom_contact_form_form_6b1124b2d7692_gdpr_consent\" class=\"custom_contact_form_label\">\n                                Съгласие за обработка на лични данни <span class=\"required\" aria-hidden=\"true\">*</span>                            </label>\n\n                                                            <div class=\"custom_contact_form_checkbox-wrap\">\n                                    <input \n                                        type=\"checkbox\" \n                                        name=\"gdpr_consent\" \n                                        id=\"custom_contact_form_form_6b1124b2d7692_gdpr_consent\" \n                                        value=\"1\" \n                                        class=\"custom_contact_form_checkbox\" \n                                        required aria-required=\"true\">\n                                    <label for=\"custom_contact_form_form_6b1124b2d7692_gdpr_consent\" class=\"custom_contact_form_checkbox-label\">\n                                        Съгласен съм предоставените лични данни да бъдат използвани за отговор на моето запитване.                                    </label>\n                                </div>\n\n                            \n                                                    </div>\n                                    </div>\n\n                <div class=\"custom_contact_form_submit-row\">\n                    <button type=\"submit\" class=\"custom_contact_form_submit-btn\">\n                        <span class=\"custom_contact_form_btn-text\">Изпрати съобщение</span>\n                        <span class=\"custom_contact_form_btn-spinner\" style=\"display:none;\">\n                            <svg class=\"spinner-icon\" viewBox=\"0 0 50 50\"><circle cx=\"25\" cy=\"25\" r=\"20\" fill=\"none\" stroke-width=\"5\"></circle></svg>\n                        </span>\n                    </button>\n                </div>\n            </form>\n        </div>\n        \n</div></div></div>\n</div></div>\n</div>\n</div>\n</div>\n</div>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Информация за връзка 📍 Адрес: гр. Суворово, п.к. 9170бул. &#8222;Възраждане&#8220; 1 📞 Телефон: 0898 58 18 54 ✉️ Електронна поща: probuda1896@abv.bg 🕒 Работно време: Понеделник &#8211; Петък08:30 – 17:00 ч. [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 3480,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-3286",
+   "page",
+   "type-page",
+   "status-publish",
+   "has-post-thumbnail",
+   "hentry"
+  ],
+  "blocksy_meta": {
+   "styles_descriptor": {
+    "styles": {
+     "desktop": "",
+     "tablet": "",
+     "mobile": ""
+    },
+    "google_fonts": [],
+    "version": 7
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3286",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3286"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 11,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3286/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 3842,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3286/revisions/3842"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media?parent=3286"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3284,
+  "date": "2026-05-08T10:28:42",
+  "date_gmt": "2026-05-08T10:28:42",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/?page_id=3284"
+  },
+  "modified": "2026-05-19T05:04:13",
+  "modified_gmt": "2026-05-19T05:04:13",
+  "slug": "novini",
+  "status": "publish",
+  "type": "page",
+  "link": "https://probuda-1896.bg/novini/",
+  "title": {
+   "rendered": "Новини"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 3480,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-3284",
+   "page",
+   "type-page",
+   "status-publish",
+   "has-post-thumbnail",
+   "hentry"
+  ],
+  "blocksy_meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3284",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3284"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3284/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 3285,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3284/revisions/3285"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media?parent=3284"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3282,
+  "date": "2026-05-08T10:27:31",
+  "date_gmt": "2026-05-08T10:27:31",
+  "guid": {
+   "rendered": "https://probuda-1896.bg/?page_id=3282"
+  },
+  "modified": "2026-05-18T20:30:55",
+  "modified_gmt": "2026-05-18T20:30:55",
+  "slug": "%d0%bd%d0%b0%d1%87%d0%b0%d0%bb%d0%be",
+  "status": "publish",
+  "type": "page",
+  "link": "https://probuda-1896.bg/",
+  "title": {
+   "rendered": "Начало"
+  },
+  "content": {
+   "rendered": "\n<style>\n@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600&display=swap');\n\n.ph-hero {\n  position: relative;\n  width: 100%;\n  height: 90vh;\n  min-height: 560px;\n  overflow: hidden;\n  display: flex;\n  align-items: flex-end;\n  padding: 0 0 64px 72px;\n}\n\n.ph-hero-img {\n  position: absolute;\n  inset: 0;\n  background-image: url('https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9975-1-scaled.jpg');\n  background-size: cover;\n  background-position: center 30%;\n  transform: scale(1.08);\n  transition: transform 8s ease;\n  filter: brightness(0.7);\n}\n\n.ph-hero.loaded .ph-hero-img {\n  transform: scale(1);\n}\n\n.ph-hero-overlay {\n  position: absolute;\n  inset: 0;\n  background: \n    linear-gradient(to top, rgba(60,10,10,0.92) 0%, rgba(60,10,10,0.3) 50%, transparent 100%),\n    linear-gradient(to right, rgba(60,10,10,0.65) 0%, transparent 60%);\n}\n\n.ph-hero-glow {\n  position: absolute;\n  bottom: 0;\n  left: 0;\n  right: 0;\n  height: 40%;\n  background: radial-gradient(ellipse at 20% 100%, rgba(196,154,42,0.12) 0%, transparent 60%);\n  pointer-events: none;\n}\n\n.ph-hero-line {\n  position: absolute;\n  left: 56px;\n  top: 15%;\n  bottom: 64px;\n  width: 1px;\n  background: linear-gradient(to bottom, transparent, #c49a2a60, #c49a2a, #c49a2a60, transparent);\n  animation: lineGrow 1.5s ease forwards;\n  transform-origin: top;\n}\n\n@keyframes lineGrow {\n  from { transform: scaleY(0); opacity: 0; }\n  to { transform: scaleY(1); opacity: 1; }\n}\n\n.ph-hero-content {\n  position: relative;\n  z-index: 2;\n  max-width: 720px;\n}\n\n.ph-hero-kicker {\n  display: flex;\n  align-items: center;\n  gap: 16px;\n  margin-bottom: 20px;\n  opacity: 0;\n  animation: fadeUp 0.8s ease 0.3s forwards;\n}\n\n.ph-hero-kicker-line {\n  width: 32px;\n  height: 1px;\n  background: #c49a2a;\n}\n\n.ph-hero-kicker span {\n  font-family: 'Cinzel', serif;\n  font-size: 10px;\n  letter-spacing: 5px;\n  text-transform: uppercase;\n  color: #c49a2a;\n}\n\n.ph-hero h1 {\n  font-family: 'Cormorant Garamond', serif;\n  font-size: 80px;\n  font-weight: 300;\n  line-height: 1.0;\n  color: #f5e8c0;\n  margin-bottom: 24px;\n  opacity: 0;\n  animation: fadeUp 0.8s ease 0.5s forwards;\n}\n\n.ph-hero h1 strong {\n  font-weight: 600;\n  color: white;\n  display: block;\n}\n\n.ph-hero h1 em {\n  font-style: italic;\n  color: #c49a2a;\n  font-size: 56px;\n}\n\n.ph-hero-sub {\n  font-family: 'Cormorant Garamond', serif;\n  font-size: 20px;\n  font-style: italic;\n  color: #f5e8c080;\n  margin-bottom: 40px;\n  opacity: 0;\n  animation: fadeUp 0.8s ease 0.7s forwards;\n}\n\n.ph-hero-btn {\n  display: inline-flex;\n  align-items: center;\n  gap: 16px;\n  font-family: 'Cinzel', serif;\n  font-size: 11px;\n  letter-spacing: 4px;\n  text-transform: uppercase;\n  color: #f5e8c0;\n  text-decoration: none;\n  border: 1px solid #f5e8c030;\n  padding: 16px 32px;\n  position: relative;\n  overflow: hidden;\n  transition: color 0.4s, border-color 0.4s;\n  opacity: 0;\n  animation: fadeUp 0.8s ease 0.9s forwards;\n}\n\n.ph-hero-btn::before {\n  content: '';\n  position: absolute;\n  inset: 0;\n  background: #8b1a1a;\n  transform: translateX(-100%);\n  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);\n}\n\n.ph-hero-btn:hover::before {\n  transform: translateX(0);\n}\n\n.ph-hero-btn:hover {\n  color: #f5e8c0;\n  border-color: #8b1a1a;\n}\n\n.ph-hero-btn span, .ph-hero-btn-arrow {\n  position: relative;\n  z-index: 1;\n}\n\n.ph-hero-btn-arrow {\n  font-size: 18px;\n  transition: transform 0.3s;\n}\n\n.ph-hero-btn:hover .ph-hero-btn-arrow {\n  transform: translateX(6px);\n}\n\n.ph-hero-stats {\n  position: absolute;\n  bottom: 0;\n  right: 0;\n  display: flex;\n  border-top: 1px solid #f5e8c015;\n  border-left: 1px solid #f5e8c015;\n  z-index: 2;\n  opacity: 0;\n  animation: fadeIn 1s ease 1.2s forwards;\n}\n\n.ph-hero-stat {\n  padding: 20px 32px;\n  border-right: 1px solid #f5e8c015;\n  text-align: center;\n}\n\n.ph-hero-stat:last-child { border-right: none; }\n\n.ph-hero-stat-num {\n  font-family: 'Cormorant Garamond', serif;\n  font-size: 28px;\n  font-weight: 600;\n  color: #c49a2a;\n  line-height: 1;\n  display: block;\n}\n\n.ph-hero-stat-label {\n  font-family: 'Cinzel', serif;\n  font-size: 9px;\n  letter-spacing: 3px;\n  text-transform: uppercase;\n  color: #f5e8c050;\n  display: block;\n  margin-top: 4px;\n}\n\n@keyframes fadeUp {\n  from { opacity: 0; transform: translateY(20px); }\n  to { opacity: 1; transform: translateY(0); }\n}\n\n@keyframes fadeIn {\n  from { opacity: 0; }\n  to { opacity: 1; }\n}\n\n@media (max-width: 768px) {\n  .ph-hero { padding: 0 0 48px 32px; height: 80vh; }\n  .ph-hero h1 { font-size: 48px; }\n  .ph-hero h1 em { font-size: 36px; }\n  .ph-hero-line { left: 20px; }\n  .ph-hero-stats { display: none; }\n}\n</style>\n\n<div class=\"ph-hero\" id=\"phHero\">\n  <div class=\"ph-hero-img\" id=\"phImg\"></div>\n  <div class=\"ph-hero-overlay\"></div>\n  <div class=\"ph-hero-glow\"></div>\n  <div class=\"ph-hero-line\"></div>\n\n  <div class=\"ph-hero-content\">\n    <div class=\"ph-hero-kicker\">\n      <div class=\"ph-hero-kicker-line\"></div>\n      <span>Гр. Суворово &bull; Обл. Варна &bull; От 1896 г.</span>\n    </div>\n\n    <h1>\n      <strong>Народно читалище</strong>\n      „Пробуда-1896&#8243;\n      <em>130+ години.</em>\n    </h1>\n\n    <p class=\"ph-hero-sub\">Пазители на традицията, будители на духа</p>\n\n    <a href=\"/nakratko/\" class=\"ph-hero-btn\">\n      <span>Научи повече</span>\n      <span class=\"ph-hero-btn-arrow\">›</span>\n    </a>\n  </div>\n\n  <div class=\"ph-hero-stats\">\n    <div class=\"ph-hero-stat\">\n      <span class=\"ph-hero-stat-num\">130+</span>\n      <span class=\"ph-hero-stat-label\">Години</span>\n    </div>\n    <div class=\"ph-hero-stat\">\n      <span class=\"ph-hero-stat-num\">3</span>\n      <span class=\"ph-hero-stat-label\">Колектива</span>\n    </div>\n    <div class=\"ph-hero-stat\">\n      <span class=\"ph-hero-stat-num\">∞</span>\n      <span class=\"ph-hero-stat-label\">Спомени</span>\n    </div>\n  </div>\n</div>\n\n<script>\nwindow.addEventListener('load', function() {\n  document.getElementById('phHero').classList.add('loaded');\n});\n\nwindow.addEventListener('scroll', function() {\n  const hero = document.getElementById('phImg');\n  const scroll = window.scrollY;\n  const heroHeight = document.getElementById('phHero').offsetHeight;\n  if (scroll < heroHeight) {\n    hero.style.transform = 'scale(1) translateY(' + (scroll * 0.3) + 'px)';\n  }\n});\n</script>\n\n\n\n<div class=\"wp-block-stackable-divider stk-block-divider stk-block stk-4814131\" data-block-id=\"4814131\"><style>.stk-4814131 hr.stk-block-divider__hr{background:#7b2d2d !important;width:77% !important;}</style><hr class=\"stk-block-divider__hr\"/></div>\n\n\n\n<div class=\"wp-block-stackable-heading stk-block-heading stk-block-heading--v2 stk-block stk-5d38d27\" id=\"a-href-новини-новини-amp-актуално-a\" data-block-id=\"5d38d27\"><style>.stk-5d38d27 .stk-block-heading__text{color:#7b2d2d !important;}</style><h2 class=\"stk-block-heading__text has-text-color has-text-align-center\"><a href=\"/новини/\">НОВИНИ &amp; АКТУАЛНО</a></h2></div>\n\n\n\n<div class=\"wp-block-stackable-posts stk-block-posts stk-block stk-274efed is-style-default\" data-v=\"2\" data-block-id=\"274efed\"><style>.stk-274efed {--stk-columns:3 !important;border-top-left-radius:var(--stk--preset--border-radius--none, 0px) !important;border-top-right-radius:var(--stk--preset--border-radius--none, 0px) !important;border-bottom-right-radius:var(--stk--preset--border-radius--none, 0px) !important;border-bottom-left-radius:var(--stk--preset--border-radius--none, 0px) !important;overflow:hidden !important;box-shadow:0 0 0 1px #7878781a !important;border-color:#7b2d2d !important;}.stk-274efed-container .stk-block-posts__image-link{margin-bottom:0px !important;}.stk-274efed .stk-block-posts__title{margin-bottom:0px !important;}.stk-274efed .stk-block-posts__category{margin-bottom:6px !important;}.stk-274efed .stk-block-posts__excerpt{margin-bottom:0px !important;}.stk-274efed .stk-block-posts__meta{margin-bottom:0px !important;font-size:var(--stk--preset--font-size--small, 13px) !important;line-height:0.1em !important;}.stk-274efed .stk-block-posts__readmore{margin-bottom:0px !important;}.stk-274efed .stk-img-wrapper{width:100% !important;}.stk-274efed .stk-img-wrapper img{border-radius:var(--stk--preset--border-radius--x-large, 24px) !important;}@media screen and (max-width:999px){.stk-274efed {--stk-columns:1 !important;}.stk-274efed .stk-block-posts__meta{font-size:var(--stk--preset--font-size--small, 13px) !important;}}</style><div class=\"stk-inner-blocks stk-content-align stk-274efed-column\"><div class=\"stk-block-posts__items\"><div class=\"stk-block-posts__item\"><div class=\"stk-container stk-274efed-container stk--no-background stk--no-padding\"><article><h5 class=\"stk-block-posts__title\"><a href='https://probuda-1896.bg/%d0%b4%d0%bd%d0%b5%d1%81-%d0%b5-1-%d1%8e%d0%bd%d0%b8-%d0%b4%d0%b5%d0%bd%d1%8f%d1%82-%d0%bd%d0%b0-%d0%b4%d0%b5%d1%82%d0%b5%d1%82%d0%be/'>Днес е 1 юни-Денят на детето</a></h5><a href=\"https://probuda-1896.bg/%d0%b4%d0%bd%d0%b5%d1%81-%d0%b5-1-%d1%8e%d0%bd%d0%b8-%d0%b4%d0%b5%d0%bd%d1%8f%d1%82-%d0%bd%d0%b0-%d0%b4%d0%b5%d1%82%d0%b5%d1%82%d0%be/\" class=\"stk-block-posts__image-link\"><figure class=\"stk-img-wrapper stk-image--shape-stretch\"><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"225\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/06/712684113_1413741204114943_8076623153310362877_n-300x225.jpg\" class=\"attachment-medium size-medium wp-post-image\" alt=\"Днес е 1 юни-Денят на детето\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/06/712684113_1413741204114943_8076623153310362877_n-300x225.jpg 300w, https://probuda-1896.bg/wp-content/uploads/2026/06/712684113_1413741204114943_8076623153310362877_n.jpg 590w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></figure></a><div class=\"stk-block-posts__excerpt\"><p>Децата от Арт студио зарадваха възрастни на площада пред общината със саморъчно приготвени здравословни солети от&hellip;</p>\n</div><a class=\"stk-block-posts__readmore\" href=\"https://probuda-1896.bg/%d0%b4%d0%bd%d0%b5%d1%81-%d0%b5-1-%d1%8e%d0%bd%d0%b8-%d0%b4%d0%b5%d0%bd%d1%8f%d1%82-%d0%bd%d0%b0-%d0%b4%d0%b5%d1%82%d0%b5%d1%82%d0%be/\">Прочети повече...</a></article></div></div><div class=\"stk-block-posts__item\"><div class=\"stk-container stk-274efed-container stk--no-background stk--no-padding\"><article><h5 class=\"stk-block-posts__title\"><a href='https://probuda-1896.bg/%d0%bf%d1%84%d0%b8-%d0%ba%d0%b0%d1%82%d0%be-%d0%b6%d0%b8%d0%b2%d0%b0-%d0%b2%d0%be%d0%b4%d0%b0-2026-%d0%b3/'>ПФИ &quot;Като жива вода&quot;, 2026 г.</a></h5><a href=\"https://probuda-1896.bg/%d0%bf%d1%84%d0%b8-%d0%ba%d0%b0%d1%82%d0%be-%d0%b6%d0%b8%d0%b2%d0%b0-%d0%b2%d0%be%d0%b4%d0%b0-2026-%d0%b3/\" class=\"stk-block-posts__image-link\"><figure class=\"stk-img-wrapper stk-image--shape-stretch\"><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"200\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9918-300x200.jpg\" class=\"attachment-medium size-medium wp-post-image\" alt=\"ПФИ &quot;Като жива вода&quot;, 2026 г.\" /></figure></a><div class=\"stk-block-posts__excerpt\"><p>Моменти от участието на нашите самодейци в ПФИ &#8222;Като жива вода&#8220;, 2026г</p>\n</div><a class=\"stk-block-posts__readmore\" href=\"https://probuda-1896.bg/%d0%bf%d1%84%d0%b8-%d0%ba%d0%b0%d1%82%d0%be-%d0%b6%d0%b8%d0%b2%d0%b0-%d0%b2%d0%be%d0%b4%d0%b0-2026-%d0%b3/\">Прочети повече...</a></article></div></div><div class=\"stk-block-posts__item\"><div class=\"stk-container stk-274efed-container stk--no-background stk--no-padding\"><article><h5 class=\"stk-block-posts__title\"><a href='https://probuda-1896.bg/%d0%bf%d1%80%d0%be%d0%bb%d0%b5%d1%82%d0%b5%d0%bd-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d1%80%d1%82-%d0%b2-%d1%87%d0%b8%d1%82%d0%b0%d0%bb%d0%b8%d1%89%d0%b5%d1%82%d0%be/'>„Пролетен концерт в читалището“</a></h5><a href=\"https://probuda-1896.bg/%d0%bf%d1%80%d0%be%d0%bb%d0%b5%d1%82%d0%b5%d0%bd-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d1%80%d1%82-%d0%b2-%d1%87%d0%b8%d1%82%d0%b0%d0%bb%d0%b8%d1%89%d0%b5%d1%82%d0%be/\" class=\"stk-block-posts__image-link\"><figure class=\"stk-img-wrapper stk-image--shape-stretch\"><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"193\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/05/organizirane-na-koncerti-300x193.jpg\" class=\"attachment-medium size-medium wp-post-image\" alt=\"„Пролетен концерт в читалището“\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/05/organizirane-na-koncerti-300x193.jpg 300w, https://probuda-1896.bg/wp-content/uploads/2026/05/organizirane-na-koncerti.jpg 534w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></figure></a><div class=\"stk-block-posts__excerpt\"><p>Магията на пролетта оживява в ритъма на българския фолклор! 🌸🎶 Скъпи приятели и съграждани, Пролетта е&hellip;</p>\n</div><a class=\"stk-block-posts__readmore\" href=\"https://probuda-1896.bg/%d0%bf%d1%80%d0%be%d0%bb%d0%b5%d1%82%d0%b5%d0%bd-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d1%80%d1%82-%d0%b2-%d1%87%d0%b8%d1%82%d0%b0%d0%bb%d0%b8%d1%89%d0%b5%d1%82%d0%be/\">Прочети повече...</a></article></div></div></div><div class=\"stk-inner-blocks\"></div></div></div>\n\n\n\n<div class=\"wp-block-stackable-button-group stk-block-button-group stk-block stk-7ce19b1\" data-block-id=\"7ce19b1\"><div class=\"stk-row stk-inner-blocks has-text-align-center stk-block-content stk-button-group\">\n<div class=\"wp-block-stackable-button stk-block-button stk-block stk-e915e60\" data-block-id=\"e915e60\"><style>.stk-e915e60 .stk-button{background:#7b2d2d !important;border-top-left-radius:25px !important;border-top-right-radius:25px !important;border-bottom-right-radius:25px !important;border-bottom-left-radius:25px !important;}.stk-e915e60 .stk-button__inner-text{color:#fffffe !important;}</style><a class=\"stk-link stk-button stk--hover-effect-darken\" href=\"/новини/\"><span class=\"has-text-color stk-button__inner-text\">ВСИЧКИ НОВИНИ</span></a></div>\n</div></div>\n\n\n\n<div class=\"wp-block-stackable-divider stk-block-divider stk-block stk-72b71fd is-style-bar\" data-block-id=\"72b71fd\"><style>.stk-72b71fd hr.stk-block-divider__hr{background:#7b2d2d !important;width:77% !important;}.stk-72b71fd {position:relative !important;}</style><hr class=\"stk-block-divider__hr\"/></div>\n\n\n\n<div class=\"wp-block-columns is-layout-flex wp-container-core-columns-is-layout-995f960e wp-block-columns-is-layout-flex\">\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">\n<div class=\"wp-block-stackable-heading stk-block-heading stk-block-heading--v2 stk-block stk-e1f981c\" id=\"🎭-танцов-състав\" data-block-id=\"e1f981c\"><h2 class=\"stk-block-heading__text\">🎭 Танцов състав</h2></div>\n\n\n\n<p class=\"wp-block-paragraph\">Пазим и представяме богатото българско фолклорно наследство. Открити сме за всички възрасти!</p>\n\n\n\n<div class=\"wp-block-stackable-button-group stk-block-button-group stk-block stk-dd8ac75\" data-block-id=\"dd8ac75\"><div class=\"stk-row stk-inner-blocks has-text-align-center stk-block-content stk-button-group\">\n<div class=\"wp-block-stackable-button stk-block-button has-text-align-center stk-block stk-0268405\" data-block-id=\"0268405\"><style>.stk-0268405 .stk-button{background:#7b2d2d !important;border-top-left-radius:25px !important;border-top-right-radius:25px !important;border-bottom-right-radius:25px !important;border-bottom-left-radius:25px !important;}.stk-0268405 .stk-button:before{border-style:solid !important;border-color:#7b2d2d !important;}.stk-0268405 .stk-button .stk--inner-svg svg:last-child, .stk-0268405 .stk-button .stk--inner-svg svg:last-child :is(g, path, rect, polygon, ellipse){fill:#7b2d2d !important;}</style><a class=\"stk-link stk-button stk--hover-effect-lift-scale-more\" href=\"/приложни-изкуства/\"><span class=\"stk-button__inner-text\">Научете повече</span></a></div>\n</div></div>\n</div>\n\n\n\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">\n<div class=\"wp-block-stackable-heading stk-block-heading stk-block-heading--v2 stk-block stk-615889a\" id=\"📚-библиотека\" data-block-id=\"615889a\"><h2 class=\"stk-block-heading__text\">📚 Библиотека</h2></div>\n\n\n\n<p class=\"wp-block-paragraph\">Богат фонд от книги, периодика и електронни ресурси. Запишете се и открийте света на знанието!</p>\n\n\n\n<div class=\"wp-block-stackable-divider stk-block-divider stk-block stk-8dfc29c\" data-block-id=\"8dfc29c\"><hr class=\"stk-block-divider__hr\"/></div>\n\n\n\n<div class=\"wp-block-stackable-button-group stk-block-button-group stk-block stk-875a2c3\" data-block-id=\"875a2c3\"><div class=\"stk-row stk-inner-blocks has-text-align-center stk-block-content stk-button-group\">\n<div class=\"wp-block-stackable-button stk-block-button stk-block stk-8485249\" data-block-id=\"8485249\"><style>.stk-8485249 {border-top-left-radius:25px !important;border-top-right-radius:25px !important;border-bottom-right-radius:25px !important;border-bottom-left-radius:25px !important;overflow:hidden !important;min-height:var(--stk--preset--block-height--none, 0px) !important;padding-top:var(--stk--preset--spacing--none, 0px) !important;padding-right:var(--stk--preset--spacing--none, 0px) !important;padding-bottom:var(--stk--preset--spacing--none, 0px) !important;padding-left:var(--stk--preset--spacing--none, 0px) !important;margin-top:var(--stk--preset--spacing--none, 0px) !important;}.stk-8485249 .stk-button{background:#7b2d2d !important;}</style><a class=\"stk-link stk-button stk--hover-effect-lift-scale-more\" href=\"/библиотека/\"><span class=\"stk-button__inner-text\">Научете повече</span></a></div>\n</div></div>\n</div>\n\n\n\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">\n<div class=\"wp-block-stackable-heading stk-block-heading stk-block-heading--v2 stk-block stk-8f7474a\" id=\"🎭-театър\" data-block-id=\"8f7474a\"><h2 class=\"stk-block-heading__text\">🎭 Театър</h2></div>\n\n\n\n<p class=\"wp-block-paragraph\">Любителски театър с дългогодишни традиции. Елате да творим заедно на сцената!</p>\n\n\n\n<div class=\"wp-block-stackable-divider stk-block-divider stk-block stk-5e65e02\" data-block-id=\"5e65e02\"><hr class=\"stk-block-divider__hr\"/></div>\n\n\n\n<div class=\"wp-block-stackable-button-group stk-block-button-group stk-block stk-00a0b85\" data-block-id=\"00a0b85\"><div class=\"stk-row stk-inner-blocks has-text-align-center stk-block-content stk-button-group\">\n<div class=\"wp-block-stackable-button stk-block-button stk-block stk-31bab6e\" data-block-id=\"31bab6e\"><style>.stk-31bab6e {border-top-left-radius:25px !important;border-top-right-radius:25px !important;border-bottom-right-radius:25px !important;border-bottom-left-radius:25px !important;overflow:hidden !important;box-shadow:0 0 0 2px #7878781a !important;}.stk-31bab6e .stk-button{background:#7b2d2d !important;}</style><a class=\"stk-link stk-button stk--hover-effect-lift-scale-more\" href=\"/театрална-група/\"><span class=\"stk-button__inner-text\">Научете повече</span></a></div>\n</div></div>\n</div>\n</div>\n\n\n\n<div class=\"wp-block-stackable-divider stk-block-divider stk-block stk-040201d\" data-block-id=\"040201d\"><style>.stk-040201d hr.stk-block-divider__hr{background:#7b2d2d !important;width:77% !important;}.stk-040201d {position:relative !important;}</style><hr class=\"stk-block-divider__hr\"/></div>\n\n\n\n<style>\n.stats-wrapper {\n    display: flex;\n    flex-wrap: wrap;\n    justify-content: space-around;\n    gap: 20px;\n    padding: 40px 20px;\n    background-color: #F5F0E8;\n    border-radius: 15px;\n    margin: 30px 0;\n    text-align: center;\n    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n}\n.stat-card { flex: 1; min-width: 200px; padding: 20px; transition: transform 0.3s ease; }\n.stat-card:hover { transform: translateY(-5px); }\n.stat-number { font-size: 3.5rem; font-weight: bold; color: #8B1A1A; margin-bottom: 5px; display: block; }\n.stat-label { font-size: 1.2rem; font-weight: 600; color: #5a1010; text-transform: uppercase; letter-spacing: 1px; }\n@media (max-width: 768px) { .stat-number { font-size: 2.5rem; } .stat-label { font-size: 1rem; } }\n</style>\n\n<div class=\"stats-wrapper\">\n    <div class=\"stat-card\">\n        <span class=\"stat-number\" data-target=\"130\" data-suffix=\"+\">0</span>\n        <span class=\"stat-label\">Години история</span>\n    </div>\n    <div class=\"stat-card\">\n        <span class=\"stat-number\" data-target=\"15000\" data-suffix=\"+\">0</span>\n        <span class=\"stat-label\">Тома литература</span>\n    </div>\n    <div class=\"stat-card\">\n        <span class=\"stat-number\" data-target=\"12\" data-suffix=\"\">0</span>\n        <span class=\"stat-label\">Творчески състава</span>\n    </div>\n    <div class=\"stat-card\">\n        <span class=\"stat-number\" data-target=\"50\" data-suffix=\"+\">0</span>\n        <span class=\"stat-label\">Награди и отличия</span>\n    </div>\n</div>\n\n<script>\nfunction animateCounter(el) {\n    const target = parseInt(el.getAttribute('data-target'));\n    const suffix = el.getAttribute('data-suffix');\n    const duration = 2000;\n    const steps = 60;\n    const increment = target / steps;\n    let current = 0;\n    let step = 0;\n    const timer = setInterval(() => {\n        step++;\n        current = Math.min(Math.round(increment * step), target);\n        el.textContent = target >= 1000 ? current.toLocaleString('bg-BG') : current;\n        if (current >= target) {\n            el.textContent = (target >= 1000 ? target.toLocaleString('bg-BG') : target) + suffix;\n            clearInterval(timer);\n        }\n    }, duration / steps);\n}\ndocument.querySelectorAll('.stat-number').forEach(el => animateCounter(el));\n</script>\n\n\n\n<div class=\"wp-block-stackable-posts stk-block-posts stk-block\" data-v=\"2\"><div class=\"stk-inner-blocks stk-content-align stk--column\"><div class=\"stk-block-posts__items\"><div class=\"stk-block-posts__item\"><div class=\"stk-container stk--container stk--no-background stk--no-padding\"><article><div class=\"stk-block-posts__category stk-subtitle\"><a href=\"https://probuda-1896.bg/category/%d0%b0%d0%ba%d1%82%d1%83%d0%b0%d0%bb%d0%bd%d0%be/\" rel=\"category tag\">Актуално</a></div><a href=\"https://probuda-1896.bg/%d0%b4%d0%bd%d0%b5%d1%81-%d0%b5-1-%d1%8e%d0%bd%d0%b8-%d0%b4%d0%b5%d0%bd%d1%8f%d1%82-%d0%bd%d0%b0-%d0%b4%d0%b5%d1%82%d0%b5%d1%82%d0%be/\" class=\"stk-block-posts__image-link\"><figure class=\"stk-img-wrapper stk-image--shape-stretch\"><img loading=\"lazy\" decoding=\"async\" width=\"590\" height=\"443\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/06/712684113_1413741204114943_8076623153310362877_n.jpg\" class=\"attachment-full size-full wp-post-image\" alt=\"Днес е 1 юни-Денят на детето\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/06/712684113_1413741204114943_8076623153310362877_n.jpg 590w, https://probuda-1896.bg/wp-content/uploads/2026/06/712684113_1413741204114943_8076623153310362877_n-300x225.jpg 300w\" sizes=\"auto, (max-width: 590px) 100vw, 590px\" /></figure></a><h3 class=\"stk-block-posts__title\"><a href='https://probuda-1896.bg/%d0%b4%d0%bd%d0%b5%d1%81-%d0%b5-1-%d1%8e%d0%bd%d0%b8-%d0%b4%d0%b5%d0%bd%d1%8f%d1%82-%d0%bd%d0%b0-%d0%b4%d0%b5%d1%82%d0%b5%d1%82%d0%be/'>Днес е 1 юни-Денят на детето</a></h3><div class=\"stk-block-posts__meta stk-subtitle\"><span>probudaadm</span><span class=\"stk-block-posts__meta-sep\">·</span><time datetime=\"2026-06-02T06:07:38+00:00\">юни 2, 2026</time><span class=\"stk-block-posts__meta-sep\">·</span><span>0 comments</span></div><div class=\"stk-block-posts__excerpt\"><p>Децата от Арт студио зарадваха възрастни на площада пред общината със саморъчно приготвени здравословни солети от нарязани зеленчуци. Идеята е свързана със здравословното хранене-приготвяне на храна в дома от страна на родителите и включване на децата в тази дейност според възрастовите им възможности. На финала малките готвачи си заслужиха сладоледа! Честит празник!</p>\n</div><a class=\"stk-block-posts__readmore\" href=\"https://probuda-1896.bg/%d0%b4%d0%bd%d0%b5%d1%81-%d0%b5-1-%d1%8e%d0%bd%d0%b8-%d0%b4%d0%b5%d0%bd%d1%8f%d1%82-%d0%bd%d0%b0-%d0%b4%d0%b5%d1%82%d0%b5%d1%82%d0%be/\">Continue Reading</a></article></div></div><div class=\"stk-block-posts__item\"><div class=\"stk-container stk--container stk--no-background stk--no-padding\"><article><div class=\"stk-block-posts__category stk-subtitle\"><a href=\"https://probuda-1896.bg/category/%d0%b0%d0%ba%d1%82%d1%83%d0%b0%d0%bb%d0%bd%d0%be/\" rel=\"category tag\">Актуално</a></div><a href=\"https://probuda-1896.bg/%d0%bf%d1%84%d0%b8-%d0%ba%d0%b0%d1%82%d0%be-%d0%b6%d0%b8%d0%b2%d0%b0-%d0%b2%d0%be%d0%b4%d0%b0-2026-%d0%b3/\" class=\"stk-block-posts__image-link\"><figure class=\"stk-img-wrapper stk-image--shape-stretch\"><img loading=\"lazy\" decoding=\"async\" width=\"2560\" height=\"1707\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9918-scaled.jpg\" class=\"attachment-full size-full wp-post-image\" alt=\"ПФИ &quot;Като жива вода&quot;, 2026 г.\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9918-scaled.jpg 2560w, https://probuda-1896.bg/wp-content/uploads/2026/05/DSC_9918-300x200.jpg 300w\" sizes=\"auto, (max-width: 2560px) 100vw, 2560px\" /></figure></a><h3 class=\"stk-block-posts__title\"><a href='https://probuda-1896.bg/%d0%bf%d1%84%d0%b8-%d0%ba%d0%b0%d1%82%d0%be-%d0%b6%d0%b8%d0%b2%d0%b0-%d0%b2%d0%be%d0%b4%d0%b0-2026-%d0%b3/'>ПФИ &quot;Като жива вода&quot;, 2026 г.</a></h3><div class=\"stk-block-posts__meta stk-subtitle\"><span>probudaadm</span><span class=\"stk-block-posts__meta-sep\">·</span><time datetime=\"2026-05-25T12:13:55+00:00\">май 25, 2026</time><span class=\"stk-block-posts__meta-sep\">·</span><span>0 comments</span></div><div class=\"stk-block-posts__excerpt\"><p>Моменти от участието на нашите самодейци в ПФИ &#8222;Като жива вода&#8220;, 2026г</p>\n</div><a class=\"stk-block-posts__readmore\" href=\"https://probuda-1896.bg/%d0%bf%d1%84%d0%b8-%d0%ba%d0%b0%d1%82%d0%be-%d0%b6%d0%b8%d0%b2%d0%b0-%d0%b2%d0%be%d0%b4%d0%b0-2026-%d0%b3/\">Continue Reading</a></article></div></div><div class=\"stk-block-posts__item\"><div class=\"stk-container stk--container stk--no-background stk--no-padding\"><article><div class=\"stk-block-posts__category stk-subtitle\"><a href=\"https://probuda-1896.bg/category/%d0%b0%d0%ba%d1%82%d1%83%d0%b0%d0%bb%d0%bd%d0%be/\" rel=\"category tag\">Актуално</a>, <a href=\"https://probuda-1896.bg/category/events/\" rel=\"category tag\">Събития</a></div><a href=\"https://probuda-1896.bg/%d0%bf%d1%80%d0%be%d0%bb%d0%b5%d1%82%d0%b5%d0%bd-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d1%80%d1%82-%d0%b2-%d1%87%d0%b8%d1%82%d0%b0%d0%bb%d0%b8%d1%89%d0%b5%d1%82%d0%be/\" class=\"stk-block-posts__image-link\"><figure class=\"stk-img-wrapper stk-image--shape-stretch\"><img loading=\"lazy\" decoding=\"async\" width=\"534\" height=\"344\" src=\"https://probuda-1896.bg/wp-content/uploads/2026/05/organizirane-na-koncerti.jpg\" class=\"attachment-full size-full wp-post-image\" alt=\"„Пролетен концерт в читалището“\" srcset=\"https://probuda-1896.bg/wp-content/uploads/2026/05/organizirane-na-koncerti.jpg 534w, https://probuda-1896.bg/wp-content/uploads/2026/05/organizirane-na-koncerti-300x193.jpg 300w\" sizes=\"auto, (max-width: 534px) 100vw, 534px\" /></figure></a><h3 class=\"stk-block-posts__title\"><a href='https://probuda-1896.bg/%d0%bf%d1%80%d0%be%d0%bb%d0%b5%d1%82%d0%b5%d0%bd-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d1%80%d1%82-%d0%b2-%d1%87%d0%b8%d1%82%d0%b0%d0%bb%d0%b8%d1%89%d0%b5%d1%82%d0%be/'>„Пролетен концерт в читалището“</a></h3><div class=\"stk-block-posts__meta stk-subtitle\"><span>probudaadm</span><span class=\"stk-block-posts__meta-sep\">·</span><time datetime=\"2026-05-08T10:58:29+00:00\">май 8, 2026</time><span class=\"stk-block-posts__meta-sep\">·</span><span>0 comments</span></div><div class=\"stk-block-posts__excerpt\"><p>Магията на пролетта оживява в ритъма на българския фолклор! 🌸🎶 Скъпи приятели и съграждани, Пролетта е време за пробуждане, за ново начало и за онази неповторима енергия, която само българският ритъм може да даде! Имаме огромното удоволствие да ви поканим на нашия традиционен Пролетен концерт, който ще превърне сцената на Народно читалище „Пробуда-1896“ в истински&hellip;</p>\n</div><a class=\"stk-block-posts__readmore\" href=\"https://probuda-1896.bg/%d0%bf%d1%80%d0%be%d0%bb%d0%b5%d1%82%d0%b5%d0%bd-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d1%80%d1%82-%d0%b2-%d1%87%d0%b8%d1%82%d0%b0%d0%bb%d0%b8%d1%89%d0%b5%d1%82%d0%be/\">Continue Reading</a></article></div></div></div><div class=\"stk-inner-blocks\"></div></div></div>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Гр. Суворово &bull; Обл. Варна &bull; От 1896 г. Народно читалище „Пробуда-1896&#8243; 130+ години. Пазители на традицията, будители на духа Научи повече › 130+ Години 3 Колектива ∞ Спомени НОВИНИ [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 3480,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-3282",
+   "page",
+   "type-page",
+   "status-publish",
+   "has-post-thumbnail",
+   "hentry"
+  ],
+  "blocksy_meta": {
+   "styles_descriptor": {
+    "styles": {
+     "desktop": "",
+     "tablet": "",
+     "mobile": ""
+    },
+    "google_fonts": [],
+    "version": 7
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3282",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/comments?post=3282"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 72,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3282/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 3767,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/pages/3282/revisions/3767"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media/3480"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://probuda-1896.bg/wp-json/wp/v2/media?parent=3282"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+]
