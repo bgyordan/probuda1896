@@ -151,3 +151,14 @@ export async function uniquePath(dir: string, base: string, ext: string) {
   for (let i = 2; existing.has(name); i++) name = `${base}-${i}.${ext}`;
   return `${dir}/${name}`;
 }
+
+// ---------- дневник и кошче (само за администратори) ----------
+export type LoginLog = { t: number; who: string; name: string; ok: boolean; via: string };
+export type TrashItem = { key: string; t: number; title: string; kind: string; who: string };
+export const loginLog = (): Promise<{ items: LoginLog[] }> => call('log/logins');
+export const trashList = (): Promise<{ items: TrashItem[] }> => call('trash');
+export const restoreTrash = (key: string): Promise<{ ok: boolean; path: string }> => call('trash/restore', { method: 'POST', body: JSON.stringify({ key }) });
+export async function changeLog(n = 100): Promise<Change[]> {
+  const j = await call(`repo/commits?per_page=${n}&sha=main&t=${Date.now()}`);
+  return (j as any[]).map((c) => ({ message: String(c.commit?.message || '').split('\n')[0], author: c.commit?.author?.name || '', date: c.commit?.author?.date || '' }));
+}

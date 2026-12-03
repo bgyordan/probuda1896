@@ -92,6 +92,7 @@ async function callback(request: Request, env: Env): Promise<Response> {
     if (user.login) {
       const g = ((await env.USERS.get(`gh:${user.login}`, 'json')) as { lastLogin?: number } | null) || {};
       await env.USERS.put(`gh:${user.login}`, JSON.stringify({ prevLogin: g.lastLogin, lastLogin: Date.now() }));
+      await logLogin(env.USERS, user.login, user.name || user.login, push, 'GitHub');
     }
     const sid = await newSession(env, { kind: 'github', token: j.access_token, login: user.login || '', name: user.name || user.login || '', avatar: user.avatar_url || '', push });
     const h = new Headers({ Location: '/admin/' });
@@ -182,6 +183,17 @@ const normEmail = (e: unknown) => clean(e, 200).toLowerCase().replace(/\s/g, '')
 const validLogin = (l: string) => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(l) || /^[\p{L}\p{N}._\-]{3,40}$/u.test(l);
 const loginProblem = (l: string) => !l ? 'Попълнете полето „Потребителско име“.' : l.length < 3 ? 'Потребителското име трябва да е поне 3 знака.' : l.length > 40 ? 'Потребителското име е твърде дълго (до 40 знака).' : 'Потребителското име може да съдържа само букви, цифри, точка, тире и долна черта (или да е имейл).';
 const gitEmail = (l: string) => (l.includes('@') ? l : `${l}@users.probuda-1896.bg`);
+
+// ---------- дневник и кошче ----------
+// Ключовете започват с обърнато време, за да излизат най-новите първи. Данните са в metadata (до 1 KB),
+// за да се чете целият списък с една заявка. Без IP адреси и устройства.
+const LOG_TTL = 365 * DAY;
+const TRASH_TTL = 30 * DAY;
+const revTs = () => String(9_999_999_999_999 - Date.now()).padStart(13, '0');
+async function logLogin(kv: KVNamespace, who: string, name: string, ok: boolean, via: 'парола' | 'GitHub') {
+  try { await kv.put(`log:login:${revTs()}:${randomHex(3)}`, '', { expirationTtl: LOG_TTL, metadata: { t: Date.now(), who: who.slice(0, 60), name: name.slice(0, 80), ok, via } }); } catch {}
+}
+const TRASHABLE = /^src\/content\/(posts|events|documents|team|units)\/[^/]+\.(md|ya?ml)$/;
 
 async function newSession(env: Env, s: Sess) {
   const sid = randomHex(32);
@@ -279,9 +291,11 @@ async function adminApi(request: Request, env: Env, pathname: string): Promise<R
     const ok = !!u && sameString(await hashPassword(password, u.salt), u.hash);
     if (!ok || !u) {
       await kv.put(failKey, String(fails + 1), { expirationTtl: 900 });
+      await logLogin(kv, email || '(празно)', u ? u.name : '', false, 'парола');
       return json({ error: 'Грешно потребителско име или парола.' }, 401);
     }
     await kv.delete(failKey);
+    await logLogin(kv, u.email, u.name, true, 'парола');
     u.prevLogin = u.lastLogin; u.lastLogin = Date.now();
     await kv.put(`user:${u.email}`, JSON.stringify(u));
     const newSid = await newSession(env, { kind: 'pw', email: u.email, name: u.name, admin: !!u.admin, units: u.admin ? [] : u.units || [] });
@@ -353,6 +367,41 @@ async function adminApi(request: Request, env: Env, pathname: string): Promise<R
     return json({ ok: true });
   }
 
+  if (pathname === '/api/log/logins') {
+    if (!isAdmin(sess)) return json({ error: 'Само администратор.' }, 403);
+    const list = await kv.list({ prefix: 'log:login:', limit: 300 });
+    return json({ items: list.keys.map((k) => k.metadata).filter(Boolean) });
+  }
+  if (pathname === '/api/trash' && request.method === 'GET') {
+    if (!isAdmin(sess)) return json({ error: 'Само администратор.' }, 403);
+    const list = await kv.list({ prefix: 'trash:', limit: 200 });
+    return json({ items: list.keys.map((k) => ({ key: k.name, ...(k.metadata as object) })) });
+  }
+  if (pathname === '/api/trash/restore' && request.method === 'POST') {
+    if (!isAdmin(sess)) return json({ error: 'Само администратор.' }, 403);
+    const b = await body();
+    const key = String(b.key || '');
+    if (!key.startsWith('trash:')) return json({ error: 'Няма такъв запис.' }, 400);
+    const item = (await kv.get(key, 'json')) as { path: string; text: string; title: string } | null;
+    if (!item || !TRASHABLE.test(item.path)) return json({ error: 'Записът вече не е в кошчето.' }, 404);
+    const svc = (await kv.get('svc:github', 'json')) as { token?: string } | null;
+    const token = sess.kind === 'github' ? sess.token : env.GITHUB_SAVE_TOKEN || (await appToken(env)) || svc?.token;
+    if (!token) return json({ error: 'Записването още не е настроено.' }, 503);
+    let bin = ''; for (const x of new TextEncoder().encode(item.text)) bin += String.fromCharCode(x);
+    const content = btoa(bin);
+    // Ако на същото място вече има друг файл, възстановяваме до него с „-2“, „-3“…
+    let path = item.path;
+    for (let n = 2; n < 20; n++) {
+      const ex = await gh(token, `repos/${repo}/contents/${path.split('/').map(encodeURIComponent).join('/')}`);
+      if (ex.status === 404) break;
+      path = item.path.replace(/(\.[^.]+)$/, `-${n}$1`);
+    }
+    const r = await gh(token, `repos/${repo}/contents/${path.split('/').map(encodeURIComponent).join('/')}`, { method: 'PUT', body: JSON.stringify({ message: `Възстановено: ${item.title} (${sess.name})`, content, ...(sess.kind === 'pw' ? { author: { name: sess.name, email: gitEmail(sess.email) } } : {}) }) });
+    if (!r.ok) return json({ error: 'GitHub не прие възстановяването. Опитайте пак.' }, 502);
+    await kv.delete(key);
+    return json({ ok: true, path });
+  }
+
   if (pathname === '/api/users') {
     if (!isAdmin(sess)) return json({ error: 'Само администратор може да управлява служителите.' }, 403);
     if (request.method === 'GET') {
@@ -418,6 +467,20 @@ async function adminApi(request: Request, env: Env, pathname: string): Promise<R
       b.author = { name: sess.name, email: gitEmail(sess.email) };
       reqBody = JSON.stringify(b);
     }
+  }
+  // Преди изтриване пазим копие в кошчето за 30 дни.
+  const delPath = request.method === 'DELETE' && /^contents\//.test(sub) ? decodeURIComponent(sub.slice('contents/'.length)) : '';
+  if (delPath && TRASHABLE.test(delPath)) {
+    try {
+      const cur = await gh(token, `repos/${repo}/${sub}`);
+      if (cur.ok) {
+        const cj = (await cur.json()) as { content?: string };
+        const text = new TextDecoder().decode(Uint8Array.from(atob((cj.content || '').replace(/\s/g, '')), (c) => c.charCodeAt(0)));
+        const title = (/^(?:title|name):\s*"?(.+?)"?\s*$/m.exec(text)?.[1] || delPath.split('/').pop() || '').slice(0, 120);
+        const kind = delPath.split('/')[2];
+        await kv.put(`trash:${revTs()}:${randomHex(3)}`, JSON.stringify({ path: delPath, text, title }), { expirationTtl: TRASH_TTL, metadata: { t: Date.now(), title, kind, who: sess.name } });
+      }
+    } catch {}
   }
   let res = await gh(token, `repos/${repo}/${sub}${url.search}`, { method: request.method, body: reqBody });
   // The long-lived token failed (revoked/expired): fall back to the last admin's GitHub key.
