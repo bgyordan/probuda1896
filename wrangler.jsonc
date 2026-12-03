@@ -20,7 +20,7 @@
     "CONTACT_FROM": "forma@probuda-1896.bg",
     "REPO": "bgyordan/probuda1896",
     // GitHub OAuth app за първия вход в /admin/ – Client ID се добавя тук след създаването му.
-    "GITHUB_CLIENT_ID": ""
+    "GITHUB_CLIENT_ID": "Ov23liYNa7Fc4IDoHPJQ"
   }
   // Secrets (set in the Cloudflare dashboard, never committed):
   //   GITHUB_CLIENT_SECRET  – секретът на GitHub OAuth приложението (Settings → Variables and Secrets)
