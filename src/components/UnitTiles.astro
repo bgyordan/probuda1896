@@ -1,0 +1,20 @@
+---
+// Всички звена като карти – на началната страница и на „Дейности“.
+import Icon from './Icon.astro';
+import { getUnits, unitUrl } from '../lib/util';
+const units = await getUnits();
+---
+<div class="unit-tiles" style={`--n:${Math.min(units.length, 5)}`}>
+  {units.map((u) => (
+    <a class="unit-tile" href={unitUrl(u)} style={`--u:${u.data.color}`}>
+      <span class="ut-media">
+        {u.data.image ? <img src={u.data.image} alt="" loading="lazy" /> : <span class="ut-icon"><Icon name={u.data.icon} /></span>}
+      </span>
+      <span class="ut-body">
+        <h3>{u.data.short}</h3>
+        {u.data.tagline && <p>{u.data.tagline}</p>}
+        {u.data.since && <small>От {u.data.since} г.</small>}
+      </span>
+    </a>
+  ))}
+</div>

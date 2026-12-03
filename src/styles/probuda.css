@@ -1,7 +1,8 @@
 /* ==========================================================================
    НЧ „Пробуда-1896“ — тема „Изгрев“.
    Идеята идва от емблемата: жар-птица, която се издига от разтворена книга на фона на слънчеви лъчи.
-   Нощно синьо → зора (медно, огнено, златно). Заглавия Playfair Display, текст Golos Text.
+   Нощно синьо → зора (медно, огнено, златно). Заглавия Old Standard TT (шрифт по образец на печата от края на XIX век – времето, когато е основано читалището), текст Golos Text.
+   Всяко звено има свой цвят – с него се отбелязват страницата му, новините и събитията му.
    Снимките са в кръг – като слънцето и като кръглата емблема – или в правоъгълник със златна рамка.
    ========================================================================== */
 :root {
@@ -12,15 +13,16 @@
   --green: #163a52; --green-d: #0f2a3d;
   --ochre: #e3a535; --ochre-l: #f4cf7a; --flame: #f08a24;
   --sans: 'Golos Text', system-ui, sans-serif;
-  --head: 'Playfair Display', Georgia, serif;
+  --head: 'Old Standard TT', Georgia, serif;
   --r: 6px;
   --sunmark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='3.6' fill='%23e3a535'/%3E%3Cg stroke='%23e3a535' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M10 1.5v2.6M10 15.9v2.6M1.5 10h2.6M15.9 10h2.6M4 4l1.8 1.8M14.2 14.2L16 16M16 4l-1.8 1.8M5.8 14.2L4 16'/%3E%3C/g%3E%3C/svg%3E");
 }
 body { font-size: 1.1rem; }
-h1, h2, h3, h4 { font-family: var(--head); font-weight: 700; letter-spacing: 0; line-height: 1.12; font-variant-numeric: lining-nums; }
+h1, h2, h3, h4 { font-family: var(--head); font-weight: 700; letter-spacing: -.005em; line-height: 1.1; font-variant-numeric: lining-nums; }
 .tl-meta, .dawn-stats dd, .seal b, .plaques dd, .stats b, .edate b, .contact-info .big-text { font-variant-numeric: lining-nums; }
-h3 { font-weight: 600; }
-h1 em, h2 em { font-style: italic; font-weight: 600; color: var(--red); }
+h3 { font-weight: 700; }
+/* Думите в *звездички* не се оцветяват – заглавието се чете като едно цяло. Изключение е името в началото. */
+h1 em, h2 em { font-style: normal; font-weight: inherit; color: inherit; }
 
 /* огнена линия вместо шевица */
 .flame-line { height: 4px; background: linear-gradient(90deg, var(--night) 0%, var(--ochre) 28%, var(--flame) 50%, var(--ochre) 72%, var(--night) 100%); }
@@ -39,8 +41,8 @@ h1 em, h2 em { font-style: italic; font-weight: 600; color: var(--red); }
 .join:hover { background: var(--ochre-l); }
 
 /* надписи и бутони */
-.label { color: var(--red); letter-spacing: .16em; font-size: .82rem; }
-.label::before { width: 18px; height: 18px; background: var(--sunmark) no-repeat center / contain; }
+.label { color: var(--muted); letter-spacing: 0; text-transform: none; font-size: 1rem; font-weight: 600; }
+.label::before { display: none; }
 .btn { background: var(--ochre); color: var(--night); border-color: var(--ochre); box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .12); }
 .btn:hover { background: var(--ochre-l); border-color: var(--ochre-l); color: var(--night); }
 .btn.ghost, .btn.ghost-dark { background: transparent; color: var(--night); border-color: color-mix(in srgb, var(--night) 35%, transparent); box-shadow: none; }
@@ -60,7 +62,7 @@ h1 em, h2 em { font-style: italic; font-weight: 600; color: var(--red); }
 .dawn-in { display: grid; grid-template-columns: 1.12fr .88fr; gap: 4.5rem; align-items: center; padding-bottom: 3.5rem; }
 .dawn .label { color: var(--ochre-l); }
 .dawn h1 { color: #fff8ea; font-size: clamp(2.9rem, 6vw, 5.3rem); line-height: 1.02; margin-bottom: 1.4rem; }
-.dawn h1 em { display: block; color: var(--ochre-l); }
+.dawn h1 em { display: block; font-style: italic; font-weight: 400; color: var(--ochre-l); }
 .dawn .hero-text { font-size: 1.25rem; line-height: 1.6; color: rgba(255, 248, 234, .86); max-width: 34rem; }
 .dawn .hero-text p:last-child { margin: 0; }
 .dawn .btn.ghost { color: #fff8ea; border-color: rgba(255, 248, 234, .55); }
@@ -77,7 +79,7 @@ h1 em, h2 em { font-style: italic; font-weight: 600; color: var(--red); }
 .dawn-stats div { padding-right: 3rem; }
 .dawn-stats div + div { padding-left: 3rem; border-left: 1px solid rgba(255, 248, 234, .2); }
 .dawn-stats dd { margin: 0; font-family: var(--head); font-weight: 700; font-size: 2.5rem; line-height: 1; color: var(--ochre-l); }
-.dawn-stats dt { margin-top: .35rem; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(255, 248, 234, .7); }
+.dawn-stats dt { margin-top: .35rem; font-size: .95rem; color: rgba(255, 248, 234, .75); }
 
 /* ---------- вътрешни страници: нощна лента с дъга ---------- */
 .hero { position: relative; overflow: hidden; isolation: isolate; color: #fff8ea; border: 0; padding: 4.5rem 0 7rem;
@@ -87,7 +89,7 @@ h1 em, h2 em { font-style: italic; font-weight: 600; color: var(--red); }
 .hero .wrap { position: relative; z-index: 1; }
 .hero .label { color: var(--ochre-l); }
 .hero h1 { color: #fff8ea; }
-.hero h1 em { color: var(--ochre-l); }
+
 .subtitle, .lead, .hero-body { color: rgba(255, 248, 234, .85); }
 .lead strong { color: #fff; }
 .hero .btn.ghost { color: #fff8ea; border-color: rgba(255, 248, 234, .55); }
@@ -129,7 +131,7 @@ a.card:hover .arch-icon .icon { transform: translateY(-6px); }
 .sec-cards.st-calendar::before { height: 4px; background: linear-gradient(90deg, transparent, var(--ochre), transparent); }
 .st-calendar .label { color: var(--red); }
 .st-calendar h2 { color: var(--ink); }
-.st-calendar h2 em { color: var(--red); }
+
 .st-calendar .intro { color: var(--muted); }
 .st-calendar .cards { gap: 1rem 1.25rem; }
 .st-calendar .card { display: grid; grid-template-columns: 6.8rem 1fr; align-items: center; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 0; overflow: hidden; position: relative;
@@ -152,13 +154,13 @@ a.card:hover .arch-icon .icon { transform: translateY(-6px); }
 .spotlight { display: grid; grid-template-columns: 1.25fr 1fr; gap: 4rem; align-items: center; padding: 0 2rem; }
 .spotlight .label { color: var(--ochre-l); }
 .spotlight h2 { color: #fff8ea; font-size: clamp(2.2rem, 4.2vw, 3.4rem); }
-.spotlight h2 em { color: var(--ochre-l); }
+
 .spotlight .prose { color: rgba(255, 248, 234, .85); font-size: 1.15rem; }
 .spotlight .prose strong { color: #fff; }
 .plaques { margin: 0; display: grid; gap: .9rem; }
 .plaques div { border: 1px solid rgba(244, 207, 122, .45); border-radius: 6px; padding: 1rem 1.3rem; background: rgba(255, 248, 234, .04); }
 .plaques div:first-child { background: linear-gradient(135deg, rgba(244, 207, 122, .22), rgba(244, 207, 122, .05)); border-color: var(--ochre-l); }
-.plaques dt { font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ochre-l); }
+.plaques dt { font-size: .95rem; color: var(--ochre-l); }
 .plaques dd { margin: .2rem 0 0; font-family: var(--head); font-size: 1.35rem; line-height: 1.25; color: #fff8ea; }
 
 /* призив: изгряващо слънце */
@@ -166,7 +168,7 @@ a.card:hover .arch-icon .icon { transform: translateY(-6px); }
 .cta::after { content: ''; position: absolute; right: -6rem; bottom: -6rem; width: 20rem; height: 20rem; pointer-events: none; border-radius: 50%;
   background: repeating-conic-gradient(from 0deg, rgba(255, 255, 255, .22) 0 4deg, transparent 4deg 12deg); -webkit-mask: radial-gradient(circle, #000 30%, transparent 70%); mask: radial-gradient(circle, #000 30%, transparent 70%); }
 .cta h2 { color: var(--night); }
-.cta h2 em { color: var(--red-d); }
+
 .cta p { color: rgba(15, 42, 61, .85); }
 .cta .btn.light, .cta .btn { background: var(--night); color: #fff; border-color: var(--night); box-shadow: none; }
 .cta .btn:hover { background: var(--night-2); border-color: var(--night-2); color: #fff; }
@@ -225,4 +227,81 @@ a.card:hover .arch-icon .icon { transform: translateY(-6px); }
   .sec-spotlight { padding: 4.5rem 0 !important; }
   .sec-spotlight::before, .sec-spotlight::after { width: 18px; }
   .footer-mark { width: 16rem; height: 16rem; }
+}
+
+/* ---------- малки надписи: без главни букви ---------- */
+.card .meta, .member .meta, .profile .meta, .facts dt { text-transform: none; letter-spacing: 0; font-size: .95rem; }
+.footer h4 { text-transform: none; letter-spacing: 0; font-size: 1rem; }
+
+/* ---------- звена ---------- */
+.unit-badge { display: inline-flex; align-items: center; gap: .4rem; padding: .1rem .6rem; border-radius: 999px; background: color-mix(in srgb, var(--u) 12%, #fff); color: var(--u); font-weight: 700; font-size: .9rem; text-decoration: none; line-height: 1.6; }
+.unit-badge::before { content: ''; width: .55rem; height: .55rem; border-radius: 50%; background: var(--u); }
+a.unit-badge:hover { background: var(--u); color: #fff; }
+a.unit-badge:hover::before { background: #fff; }
+.post-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .7rem; }
+.article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; margin-bottom: 1rem; font-weight: 600; }
+.article-meta > a:not(.unit-badge) { color: var(--muted); text-decoration: none; }
+.article-meta > a:not(.unit-badge):hover { color: var(--red); }
+.unit-chip { border-color: color-mix(in srgb, var(--u) 40%, transparent); color: var(--u); }
+.unit-chip:hover { background: var(--u) !important; border-color: var(--u) !important; color: #fff !important; }
+.event[style*='--u'] { border-left: 6px solid var(--u); }
+.event[style*='--u'] .edate { background: var(--u); color: #fff; box-shadow: none; }
+
+.unit-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.25rem; }
+@media (min-width: 1100px) { .unit-tiles { grid-template-columns: repeat(var(--n, 5), 1fr); } .unit-tiles .ut-body h3 { font-size: 1.45rem; } }
+.unit-tile { display: flex; flex-direction: column; text-decoration: none; color: var(--ink); background: var(--paper); border-radius: 10px; overflow: hidden; border: 1px solid var(--line); border-top: 6px solid var(--u); }
+.ut-media { display: block; aspect-ratio: 16 / 10; overflow: hidden; background: var(--u); }
+.ut-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+.ut-icon { display: grid; place-items: center; width: 100%; height: 100%; color: #fff; background: radial-gradient(70% 90% at 50% 110%, rgba(255, 255, 255, .22), transparent 70%), repeating-conic-gradient(from 0deg at 50% 110%, rgba(255, 255, 255, .08) 0 4deg, transparent 4deg 12deg), var(--u); }
+.ut-icon .icon { width: 28%; height: auto; }
+.ut-body { display: block; padding: 1.1rem 1.3rem 1.3rem; }
+.ut-body h3 { font-size: 1.6rem; margin: 0 0 .3rem; color: var(--u); }
+.ut-body p { margin: 0; color: var(--muted); font-size: 1.05rem; }
+.ut-body small { display: block; margin-top: .6rem; color: var(--muted); font-size: .9rem; }
+.unit-tile:hover .ut-media img { transform: scale(1.04); }
+.unit-tile:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
+.unit-tile:focus-visible { outline: 3px solid var(--u); outline-offset: 3px; }
+
+.unit-hero { position: relative; overflow: hidden; isolation: isolate; color: #fff; padding: 3.5rem 0 4rem;
+  background: radial-gradient(80% 120% at 90% 120%, color-mix(in srgb, var(--u) 60%, #f08a24) 0%, transparent 55%), linear-gradient(135deg, color-mix(in srgb, var(--u) 88%, #000) 0%, var(--u) 100%); }
+.unit-hero::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: linear-gradient(90deg, transparent, var(--ochre-l), transparent); }
+.unit-hero-in { display: grid; grid-template-columns: 1.15fr .85fr; gap: 3.5rem; align-items: center; }
+.crumbs a { color: rgba(255, 255, 255, .8); text-decoration: none; font-weight: 600; }
+.crumbs a:hover { color: #fff; text-decoration: underline; }
+.crumbs { margin-bottom: 1rem; }
+.unit-hero h1 { color: #fff; font-size: clamp(2.5rem, 5vw, 4.2rem); margin-bottom: .8rem; }
+.unit-tagline { font-size: 1.3rem; color: rgba(255, 255, 255, .88); max-width: 32rem; margin: 0; }
+.unit-hero .btn.ghost { color: #fff; border-color: rgba(255, 255, 255, .6); }
+.unit-hero .btn.ghost:hover { background: #fff; color: var(--u); border-color: #fff; }
+.unit-hero-media { position: relative; margin: 0; aspect-ratio: 4 / 3; border-radius: 10px; overflow: visible; }
+.unit-hero-media > img, .unit-hero-media > .ut-icon { width: 100%; height: 100%; object-fit: cover; border-radius: 10px; border: 3px solid rgba(255, 255, 255, .85); box-shadow: 0 30px 60px -25px rgba(0, 0, 0, .55); }
+.ut-icon.big { background: rgba(255, 255, 255, .08); }
+.ut-icon.big .icon { width: 34%; }
+.unit-hero-media .seal { left: -1.4rem; bottom: -1.4rem; }
+.unit-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 4rem; align-items: start; }
+.unit-grid .prose { font-size: 1.2rem; max-width: 40rem; }
+.unit-card { background: var(--paper); border: 1px solid var(--line); border-top: 6px solid var(--u); border-radius: 10px; padding: 1.6rem 1.7rem; position: sticky; top: 7rem; }
+.uc-block + .uc-block, .uc-block + .facts { margin-top: 1.4rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+.uc-block h2 { font-size: 1.35rem; margin-bottom: .6rem; color: var(--u); }
+.uc-block p { margin: 0; }
+.uc-people, .uc-schedule { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
+.uc-people li, .uc-schedule li { display: grid; }
+.uc-people span, .uc-schedule small { color: var(--muted); }
+.uc-people a { font-weight: 700; color: var(--u); text-decoration: none; font-size: 1.15rem; }
+.uc-people a:hover { text-decoration: underline; }
+.unit-h2 { font-size: clamp(1.9rem, 3vw, 2.5rem); margin-bottom: 1.5rem; }
+.unit .sec { padding-top: 0; }
+.unit .unit-info { padding-top: var(--sec); }
+.unit-join { display: grid; grid-template-columns: 1.3fr auto; gap: 2.5rem; align-items: center; border-radius: 12px; padding: 2.5rem 3rem; color: #fff; background: linear-gradient(135deg, var(--u), color-mix(in srgb, var(--u) 75%, #000)); }
+.unit-join h2 { color: #fff; margin-bottom: .4rem; }
+.unit-join p { margin: 0; color: rgba(255, 255, 255, .9); font-size: 1.15rem; }
+.unit-join-call { display: flex; flex-wrap: wrap; gap: .8rem; }
+.unit-join .btn { background: #fff; color: var(--u); border-color: #fff; box-shadow: none; }
+.unit-join .btn:hover { background: var(--ochre-l); border-color: var(--ochre-l); color: var(--night); }
+.unit-join .btn.ghost { background: transparent; color: #fff; border-color: rgba(255, 255, 255, .6); }
+@media (max-width: 960px) {
+  .unit-hero-in, .unit-grid, .unit-join { grid-template-columns: 1fr; }
+  .unit-hero-media { max-width: 30rem; }
+  .unit-card { position: static; }
+  .unit-join { padding: 2rem 1.5rem; }
 }

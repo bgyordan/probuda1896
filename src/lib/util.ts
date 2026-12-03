@@ -22,3 +22,9 @@ const months = ['януари', 'февруари', 'март', 'април', '�
 export const fmtDate = (d: Date) => `${d.getUTCDate()} ${months[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
 export const postUrl = (id: string) => `/${id}/`;
 export const catSlug = (name: string) => settings.categories.find((c) => c.name === name)?.slug ?? name.toLowerCase().replace(/\s+/g, '-');
+
+// ---------- звена ----------
+import { getCollection, type CollectionEntry } from 'astro:content';
+export type Unit = CollectionEntry<'units'>;
+export const getUnits = async () => (await getCollection('units')).sort((a, b) => a.data.order - b.data.order);
+export const unitUrl = (u: Unit) => `/${u.data.page}/`;

@@ -6,6 +6,8 @@ import '@fontsource/sofia-sans/latin-600.css';
 import '@fontsource/sofia-sans-condensed/cyrillic-700.css';
 import '@fontsource/sofia-sans-condensed/latin-700.css';
 import '../../admin/admin.css';
+import { getUnits } from '../../lib/util';
+const units = (await getUnits()).map((u) => ({ id: u.id, name: u.data.name, short: u.data.short, page: u.data.page, color: u.data.color }));
 ---
 <!doctype html>
 <html lang="bg">
@@ -17,6 +19,7 @@ import '../../admin/admin.css';
     <link rel="icon" href="/logo.png" />
   </head>
   <body>
+    <script type="application/json" id="units-data" set:html={JSON.stringify(units)} />
     <div id="app"><div class="boot"><span class="spin"></span> Зареждане…</div></div>
     <script>
       import '../../admin/app.ts';

@@ -6,6 +6,10 @@ import Contacts from './Contacts.astro';
 import ContactForm from './ContactForm.astro';
 import Gallery from './Gallery.astro';
 import Icon from './Icon.astro';
+import UnitTiles from './UnitTiles.astro';
+import { getUnits, unitUrl } from '../lib/util';
+const allUnits = await getUnits();
+const unitOf = (ids: string[]) => allUnits.find((u) => u.id === ids?.[0]);
 const { sections } = Astro.props;
 const posts = (await getCollection('posts', (p) => !p.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
 const team = (await getCollection('team')).sort((a, b) => a.data.order - b.data.order);
@@ -84,6 +88,8 @@ const lines = (t?: string) => (t || '').split('\n');
           {s.note && <div class="note" set:html={mdInline(s.note)} />}
         </>
       )}
+
+      {s.type === 'units' && <UnitTiles />}
 
       {s.type === 'spotlight' && (
         <div class="spotlight">
@@ -211,9 +217,9 @@ const lines = (t?: string) => (t || '').split('\n');
         <div class="events-wrap" data-events data-count={s.count || 0}>
           <div class="events">
             {events.map((e) => (
-              <a class="event" href={`/event/${e.id}/`} data-end={iso(e.data.end || e.data.start)} hidden={iso(e.data.end || e.data.start) < today}>
+              <a class="event" href={`/event/${e.id}/`} data-end={iso(e.data.end || e.data.start)} hidden={iso(e.data.end || e.data.start) < today} style={unitOf(e.data.units) ? `--u:${unitOf(e.data.units)!.data.color}` : undefined}>
                 <span class="edate"><b>{e.data.start.getUTCDate()}</b>{fmtDate(e.data.start).split(' ')[1]}</span>
-                <span class="ebody"><h3>{e.data.title}</h3><p>{[e.data.time, e.data.location].filter(Boolean).join(' · ')}</p></span>
+                <span class="ebody"><h3>{e.data.title}</h3><p>{[unitOf(e.data.units)?.data.short, e.data.time, e.data.location].filter(Boolean).join(', ')}</p></span>
                 <span class="earrow" aria-hidden="true">→</span>
               </a>
             ))}
@@ -234,11 +240,11 @@ const lines = (t?: string) => (t || '').split('\n');
 
       {s.type === 'posts' && (
         <>
-          {s.filters && cats.length > 1 && (
+          {s.filters && (cats.length > 1 || allUnits.length > 0) && (
             <div class="filters">
               <a href="/novini/" class="chip on">Всички</a>
+              {allUnits.map((u) => <a class="chip unit-chip" href={`${unitUrl(u)}#novini`} style={`--u:${u.data.color}`}>{u.data.short}</a>)}
               {cats.map((c) => <a class="chip" href={`/category/${catSlug(c)}/`}>{c}</a>)}
-              <a class="chip" href="/events/">Събития</a>
             </div>
           )}
           {posts.length

@@ -2,6 +2,10 @@
 import type { Field } from './forms';
 
 export const CATEGORIES = ['Актуално', 'Важни обяви', 'Моменти от нашата работа', 'Събития'];
+// Звената идват от сайта (вградени в страницата на админ панела при публикуване).
+export type UnitInfo = { id: string; name: string; short: string; page: string; color: string };
+export const UNITS: UnitInfo[] = (() => { try { return JSON.parse(document.getElementById('units-data')?.textContent || '[]'); } catch { return []; } })();
+export const unitOptions = (only?: string[]) => UNITS.filter((u) => !only?.length || only.includes(u.id)).map((u) => ({ value: u.id, label: u.short, color: u.color }));
 export const TEAM_GROUPS = ['Настоятелство', 'Администрация', 'Специалисти'].map((g) => ({ value: g, label: g }));
 
 const TITLE_HINT = 'Думи между *звездички* излизат в цветен курсив.';
@@ -52,6 +56,7 @@ export const SECTION_TYPES: Record<string, { name: string; icon: string; desc: s
     { key: 'facts', label: 'Табелки вдясно', type: 'list', itemLabel: 'Табелка', summary: (o: any) => [o.label, o.value].filter(Boolean).join(': '), fields: [
       { key: 'label', label: 'Малък надпис', type: 'text' }, { key: 'value', label: 'Текст', type: 'text' }] },
     buttons] },
+  units: { name: 'Звената', icon: '🎭', desc: 'Картите на всички звена (театър, фолклор…) – попълват се сами', fields: [label, heading] },
   stats: { name: 'Числа', icon: '🔢', desc: 'Големи числа с кратко описание', fields: [label, heading, stats] },
   mission: { name: 'Тъмно каре', icon: '🟩', desc: 'Тъмнозелено каре с текст и числа', fields: [label, heading, { key: 'text', label: 'Текст', type: 'textarea' }, stats] },
   list: { name: 'Списък', icon: '📋', desc: 'Номериран списък или етикети', fields: [
@@ -121,10 +126,6 @@ export const PAGES: { file: string; name: string; url: string }[] = [
   { file: 'dokumenti', name: 'Документи', url: '/документи/' },
   { file: 'daritelstvo', name: 'Дарителство', url: '/дарителство/' },
   { file: 'dejnosti', name: 'Дейности', url: '/dejnosti/' },
-  { file: 'tanzov-sastav', name: 'Фолклор', url: '/танцов-състав/' },
-  { file: 'teatralna-grupa', name: 'Театър', url: '/театрална-група/' },
-  { file: 'biblioteka', name: 'Библиотека', url: '/библиотека/' },
-  { file: 'prilozhni-izkustva', name: 'Приложни изкуства', url: '/приложни-изкуства/' },
   { file: 'novini', name: 'Новини', url: '/novini/' },
   { file: 'galeria', name: 'Галерия', url: '/галерия/' },
   { file: 'kontakti', name: 'Контакти', url: '/kontakti/' },
@@ -133,7 +134,7 @@ export const PAGES: { file: string; name: string; url: string }[] = [
 
 export type Coll = {
   key: string; name: string; one: string; dir: string; ext: 'md' | 'yml'; icon: string; addLabel: string;
-  titleKey: string; dateKey?: string; imageKey?: string; url?: (id: string) => string; sortKey: string; sortDesc?: boolean;
+  titleKey: string; dateKey?: string; imageKey?: string; url?: (id: string, data: Record<string, any>) => string; sortKey: string; sortDesc?: boolean;
   fields: Field[]; bodyLabel?: string; defaults: () => Record<string, any>;
 };
 
@@ -141,10 +142,11 @@ export const COLLECTIONS: Coll[] = [
   { key: 'posts', name: 'Новини', one: 'новина', dir: 'src/content/posts', ext: 'md', icon: 'news', addLabel: 'Напиши новина',
     titleKey: 'title', dateKey: 'date', imageKey: 'image', url: (id) => `/${id}/`, sortKey: 'date', sortDesc: true,
     bodyLabel: 'Текст на новината',
-    defaults: () => ({ date: new Date().toISOString().slice(0, 10), categories: ['Новини'] }),
+    defaults: () => ({ date: new Date().toISOString().slice(0, 10), categories: ['Актуално'] }),
     fields: [
       { key: 'title', label: 'Заглавие', type: 'text', big: true, placeholder: 'Напишете заглавие…' },
       { key: 'date', label: 'Дата', type: 'date' },
+      { key: 'units', label: 'Звено', type: 'chips', options: [], hint: 'От кое звено е новината – театър, фолклор… Показва се и на страницата на звеното.' },
       { key: 'categories', label: 'Категория', type: 'chips', options: CATEGORIES, hint: 'Изберете една или повече.' },
       { key: 'image', label: 'Снимки', type: 'photos', galleryKey: 'gallery', hint: 'Главната снимка (със звездичка) стои най-горе и в списъка с новини. Останалите се показват като галерия под текста.' },
     ] },
@@ -158,8 +160,37 @@ export const COLLECTIONS: Coll[] = [
       { key: 'end', label: 'Крайна дата (ако е повече от един ден)', type: 'date' },
       { key: 'time', label: 'Час', type: 'text', placeholder: '10:00 – 17:00' },
       { key: 'location', label: 'Място', type: 'text', placeholder: 'Читалищният салон' },
+      { key: 'units', label: 'Звено', type: 'chips', options: [], hint: 'Кое звено организира събитието. Показва се и на страницата на звеното.' },
       { key: 'image', label: 'Снимки', type: 'photos', galleryKey: 'gallery', hint: 'Главната снимка (със звездичка) стои най-горе. Останалите се показват като галерия.' },
       { key: 'link', label: 'Връзка за записване (по желание)', type: 'url', placeholder: 'https://…' },
+    ] },
+  { key: 'units', name: 'Звена', one: 'звено', dir: 'src/content/units', ext: 'yml', icon: 'layout', addLabel: 'Добави звено',
+    titleKey: 'name', imageKey: 'image', url: (_id, d) => `/${d.page}/`, sortKey: 'order',
+    defaults: () => ({ order: 10, color: '#1d4660', icon: 'sun' }),
+    fields: [
+      { key: 'name', label: 'Пълно име', type: 'text', big: true, placeholder: 'Театър „Стоян Ангелов-Чингиза“' },
+      { key: 'image', label: 'Главна снимка', type: 'image', hint: 'Ако няма снимка, се показва иконата на звеното.' },
+      { key: 'short', label: 'Кратко име (за менюто и етикетите)', type: 'text', placeholder: 'Театър' },
+      { key: 'tagline', label: 'Едно изречение под името', type: 'text' },
+      { key: 'since', label: 'Основано през (година)', type: 'text', placeholder: '1905' },
+      { key: 'about', label: 'Кои сме', type: 'rich' },
+      { key: 'people', label: 'Кой води звеното', type: 'list', itemLabel: 'Човек', summary: (o: any) => [o.name, o.role].filter(Boolean).join(', '), fields: [
+        { key: 'name', label: 'Име', type: 'text' }, { key: 'role', label: 'Роля', type: 'text', placeholder: 'Хореограф' }, { key: 'phone', label: 'Телефон (по желание)', type: 'text' }] },
+      { key: 'schedule', label: 'Кога се събирате (репетиции, работно време)', type: 'list', itemLabel: 'Ред', summary: (o: any) => [o.day, o.time].filter(Boolean).join(' '), fields: [
+        { key: 'day', label: 'Ден', type: 'text', placeholder: 'Вторник и четвъртък' }, { key: 'time', label: 'Час', type: 'text', placeholder: '18:00 – 20:00' }, { key: 'place', label: 'Място', type: 'text', placeholder: 'Голямата зала' }] },
+      { key: 'audience', label: 'За кого', type: 'text', placeholder: 'Деца от 7 до 12 години' },
+      { key: 'facts', label: 'Награди и още факти', type: 'list', itemLabel: 'Ред', summary: (o: any) => [o.label, o.value].filter(Boolean).join(': '), fields: [
+        { key: 'label', label: 'Надпис', type: 'text', placeholder: 'Голяма награда' }, { key: 'value', label: 'Текст', type: 'text' }] },
+      { key: 'gallery', label: 'Снимки на звеното', type: 'list', itemLabel: 'Снимка', summary: (o: any) => o.caption || o.src || '', fields: [
+        { key: 'src', label: 'Снимка', type: 'image' }, { key: 'caption', label: 'Надпис (по желание)', type: 'text' }] },
+      { key: 'join', label: 'Как да се включат', type: 'textarea' },
+      { key: 'description', label: 'Описание за Google', type: 'textarea' },
+      { key: 'page', label: 'Адрес на страницата (само администратор)', type: 'text', hint: 'Без наклонени черти, напр. театрална-група. Смяната чупи старите връзки.' },
+      { key: 'color', label: 'Цвят (само администратор)', type: 'text', placeholder: '#7a1f3d' },
+      { key: 'icon', label: 'Икона, ако няма снимка (само администратор)', type: 'select', options: [
+        { value: 'sun', label: 'Слънце' }, { value: 'folk', label: 'Шевица' }, { value: 'theatre', label: 'Театрални маски' }, { value: 'book', label: 'Книга' },
+        { value: 'needle', label: 'Игла и конец' }, { value: 'star', label: 'Звезда' }, { value: 'drop', label: 'Капка вода' }, { value: 'music', label: 'Ноти' }] },
+      { key: 'order', label: 'Подредба (1 = първо)', type: 'number' },
     ] },
   { key: 'team', name: 'Екип', one: 'член на екипа', dir: 'src/content/team', ext: 'md', icon: 'users', addLabel: 'Добави човек',
     titleKey: 'name', imageKey: 'photo', sortKey: 'order', bodyLabel: 'Биография',

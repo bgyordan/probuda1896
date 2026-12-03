@@ -2,6 +2,7 @@
 // GitHub sign-in for the admin panel and the contact form.
 import { EmailMessage } from 'cloudflare:email';
 import { createMimeMessage, Mailbox } from 'mimetext';
+import { load as yamlLoad } from 'js-yaml';
 
 interface Env {
   ASSETS: Fetcher;
@@ -167,8 +168,9 @@ async function appToken(env: Env): Promise<string | null> {
 // ---------- admin panel: sessions, e-mail + password editors ----------
 type Sess =
   | { kind: 'github'; token: string; login: string; name: string; avatar: string; push: boolean }
-  | { kind: 'pw'; email: string; name: string; admin: boolean };
-type User = { email: string; name: string; hash: string; salt: string; admin?: boolean; created: number; lastLogin?: number; prevLogin?: number };
+  | { kind: 'pw'; email: string; name: string; admin: boolean; units?: string[] };
+// units: звената, които служителят може да редактира. Празно = може всичко (стар режим).
+type User = { email: string; name: string; hash: string; salt: string; admin?: boolean; units?: string[]; created: number; lastLogin?: number; prevLogin?: number };
 
 const DAY = 86400;
 const SESSION_TTL = 30 * DAY;
@@ -198,7 +200,57 @@ function sameString(a: string, b: string) {
   return d === 0;
 }
 const isAdmin = (s: Sess) => (s.kind === 'github' ? s.push : s.admin);
-const publicUser = (u: User) => ({ email: u.email, name: u.name, admin: !!u.admin, created: u.created, lastLogin: u.lastLogin || null });
+const publicUser = (u: User) => ({ email: u.email, name: u.name, admin: !!u.admin, units: u.admin ? [] : u.units || [], created: u.created, lastLogin: u.lastLogin || null });
+const cleanUnits = (v: unknown) => (Array.isArray(v) ? [...new Set(v.map(String).filter((x) => /^[a-z0-9-]{1,40}$/.test(x)))].slice(0, 20) : []);
+
+// ---------- права по звена ----------
+// Служител със звена може да променя само: страницата на своето звено, новини и събития,
+// отбелязани само с негови звена, и да качва нови снимки/файлове. Всичко се проверява тук, на сървъра.
+const b64text = (b64: string) => new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\s/g, '')), (c) => c.charCodeAt(0)));
+function frontUnits(text: string): string[] {
+  const m = /^---\r?\n([\s\S]*?)\r?\n---/.exec(text);
+  try { const d = (m ? yamlLoad(m[1]) : {}) as { units?: unknown }; return Array.isArray(d?.units) ? d.units.map(String) : []; } catch { return []; }
+}
+function yamlField(text: string, key: string): string {
+  try { const d = yamlLoad(text) as Record<string, unknown>; return String(d?.[key] ?? ''); } catch { return ''; }
+}
+async function unitGuard(token: string, repo: string, units: string[], method: string, sub: string, body: string | undefined): Promise<string | null> {
+  const NO = 'Нямате права да променяте това. Можете да редактирате само страницата и новините на своето звено.';
+  const m = /^contents\/(.+)$/.exec(sub.split('?')[0]);
+  if (!m) return NO;
+  const path = decodeURIComponent(m[1]);
+  if (path.includes('..')) return NO;
+  const b = body ? (JSON.parse(body) as { content?: string; sha?: string }) : {};
+  const current = async () => {
+    const r = await gh(token, `repos/${repo}/contents/${m[1]}`);
+    if (!r.ok) return null;
+    const j = (await r.json()) as { content?: string };
+    return j.content ? b64text(j.content) : null;
+  };
+  // Нови снимки и файлове – да, подмяна на съществуващи – не.
+  if (/^public\/uploads\/[^/]+(\/[^/]+)*$/.test(path)) return method === 'PUT' && !b.sha ? null : NO;
+  // Страницата на собственото звено (без смяна на адреса ѝ).
+  const um = /^src\/content\/units\/([a-z0-9-]+)\.yml$/.exec(path);
+  if (um) {
+    if (method !== 'PUT' || !units.includes(um[1]) || !b.content) return NO;
+    const old = await current();
+    if (old !== null && yamlField(old, 'page') !== yamlField(b64text(b.content), 'page')) return 'Адресът на страницата на звеното може да се смени само от администратор.';
+    return null;
+  }
+  // Новини и събития на звеното.
+  if (/^src\/content\/(posts|events)\/[^/]+\.md$/.test(path)) {
+    if (method === 'PUT') {
+      const next = b.content ? frontUnits(b64text(b.content)) : [];
+      if (!next.length || next.some((u) => !units.includes(u))) return 'Изберете своето звено в „Звено“, преди да запишете.';
+    }
+    if (method === 'DELETE' || b.sha) {
+      const old = await current();
+      if (old !== null && !frontUnits(old).some((u) => units.includes(u))) return 'Това е новина на друго звено – не можете да я променяте.';
+    }
+    return null;
+  }
+  return NO;
+}
 
 async function adminApi(request: Request, env: Env, pathname: string): Promise<Response> {
   const url = new URL(request.url);
@@ -232,7 +284,7 @@ async function adminApi(request: Request, env: Env, pathname: string): Promise<R
     await kv.delete(failKey);
     u.prevLogin = u.lastLogin; u.lastLogin = Date.now();
     await kv.put(`user:${u.email}`, JSON.stringify(u));
-    const newSid = await newSession(env, { kind: 'pw', email: u.email, name: u.name, admin: !!u.admin });
+    const newSid = await newSession(env, { kind: 'pw', email: u.email, name: u.name, admin: !!u.admin, units: u.admin ? [] : u.units || [] });
     return new Response('{"ok":true}', { headers: { 'Content-Type': 'application/json', 'Set-Cookie': sessionCookie(newSid) } });
   }
 
@@ -266,7 +318,7 @@ async function adminApi(request: Request, env: Env, pathname: string): Promise<R
     }
     const u = (await kv.get(`user:${sess.email}`, 'json')) as User | null;
     if (!u) { await kv.delete(`sess:${sid}`); return json({ error: 'login' }, 401); }
-    return json({ kind: 'pw', login: u.email, name: u.name, avatar: '', admin: !!u.admin, repo, prevLogin: u.prevLogin || null });
+    return json({ kind: 'pw', login: u.email, name: u.name, avatar: '', admin: !!u.admin, units: u.admin ? [] : u.units || [], repo, prevLogin: u.prevLogin || null });
   }
 
 
@@ -320,7 +372,7 @@ async function adminApi(request: Request, env: Env, pathname: string): Promise<R
       if (pw && pw.length < 8) return json({ error: 'Паролата трябва да е поне 8 знака.' }, 400);
       if (sess.kind === 'pw' && sess.email === email && !b.admin) return json({ error: 'Не можете да махнете собствените си права на администратор.' }, 400);
       const u: User = existing || { email, name, hash: '', salt: '', created: Date.now() };
-      u.name = name; u.admin = !!b.admin;
+      u.name = name; u.admin = !!b.admin; u.units = u.admin ? [] : cleanUnits(b.units);
       if (pw) { u.salt = randomHex(16); u.hash = await hashPassword(pw, u.salt); }
       await kv.put(`user:${email}`, JSON.stringify(u));
       return json({ ok: true, user: publicUser(u) });
@@ -352,6 +404,14 @@ async function adminApi(request: Request, env: Env, pathname: string): Promise<R
   if (request.method !== 'GET') {
     reqBody = await request.text();
     if (sess.kind === 'pw') {
+      // Правата се взимат от профила (не от сесията), за да важат веднага след промяна.
+      const u = (await kv.get(`user:${sess.email}`, 'json')) as User | null;
+      if (!u) return json({ error: 'login' }, 401);
+      const units = u.admin ? [] : u.units || [];
+      if (units.length) {
+        const why = await unitGuard(token, repo, units, request.method, sub, reqBody);
+        if (why) return json({ error: why }, 403);
+      }
       // Record who made the change.
       const b = JSON.parse(reqBody || '{}');
       b.message = `${b.message || 'Промяна'} (${sess.name})`;

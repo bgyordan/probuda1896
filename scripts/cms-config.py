@@ -1,6 +1,8 @@
 # Generates public/admin/pro/config.yml (Sveltia CMS). Run: python3 scripts/cms-config.py
 import yaml, sys
 REPO = sys.argv[1] if len(sys.argv) > 1 else 'bgyordan/probuda1896'
+import glob, os
+UNITS = sorted(os.path.basename(f)[:-4] for f in glob.glob(os.path.join(os.path.dirname(__file__), '..', 'src', 'content', 'units', '*.yml')))
 CATS = ['Актуално', 'Важни обяви', 'Моменти от нашата работа', 'Събития']
 SITE = 'https://probuda-1896.bg'
 
@@ -51,6 +53,7 @@ types = [
     {'name': 'images', 'label': 'Снимки', 'widget': 'list', 'required': False, 'summary': '{{fields.caption}}', 'fields': [img('src', 'Снимка'), opt(s('caption', 'Надпис'))]}]},
   {'name': 'cta', 'label': 'Призив (зелено каре с бутон)', 'widget': 'object', 'fields': [s('heading', 'Заглавие', hint=TITLE_HINT), opt(t('text', 'Текст')),
     {'name': 'buttons', 'label': 'Бутони', 'widget': 'list', 'fields': link, 'required': False}, b('contacts', 'Покажи телефон и имейл')]},
+  {'name': 'units', 'label': 'Звената (карти)', 'widget': 'object', 'fields': [lbl, head]},
   {'name': 'team', 'label': 'Екип (от раздел „Екип“)', 'widget': 'object', 'fields': [lbl, head, opt(s('group', 'Само група (Настоятелство, Администрация, Специалисти)')), b('profiles', 'Покажи и пълните биографии')]},
   {'name': 'documents', 'label': 'Документи (от раздел „Документи“)', 'widget': 'object', 'fields': [lbl, head]},
   {'name': 'posts', 'label': 'Последни публикации', 'widget': 'object', 'fields': [lbl, head,
@@ -74,8 +77,8 @@ page_fields = [
   {'name': 'sections', 'label': 'Секции на страницата', 'widget': 'list', 'required': False, 'types': types, 'typeKey': 'type', 'summary': '{{fields.label}} {{fields.heading}}'},
 ]
 PAGES = [('home', 'Начало'), ('vklyuchi-se', 'Включи се'), ('za-nas', 'За читалището'), ('istoriq', 'История'), ('rakovodstvo', 'Екип'),
-         ('dokumenti', 'Документи'), ('daritelstvo', 'Дарителство'), ('dejnosti', 'Дейности'), ('tanzov-sastav', 'Фолклор'), ('teatralna-grupa', 'Театър'),
-         ('biblioteka', 'Библиотека'), ('prilozhni-izkustva', 'Приложни изкуства'), ('novini', 'Новини'), ('galeria', 'Галерия'), ('kontakti', 'Контакти'), ('poveritelnost', 'Поверителност')]
+         ('dokumenti', 'Документи'), ('daritelstvo', 'Дарителство'), ('dejnosti', 'Дейности'),
+         ('novini', 'Новини'), ('galeria', 'Галерия'), ('kontakti', 'Контакти'), ('poveritelnost', 'Поверителност')]
 
 config = {
   'backend': {'name': 'github', 'repo': REPO, 'branch': 'main', 'base_url': SITE, 'auth_endpoint': 'api/auth',
@@ -88,15 +91,24 @@ config = {
      'slug': '{{title}}', 'extension': 'md', 'format': 'frontmatter', 'sortable_fields': ['date', 'title'],
      'summary': '{{title}} ({{date | date(\'DD.MM.YYYY\')}})', 'preview_path': '/{{slug}}/',
      'fields': [s('title', 'Заглавие'), {'name': 'date', 'label': 'Дата', 'widget': 'datetime', 'time_format': False, 'date_format': 'DD.MM.YYYY', 'format': 'YYYY-MM-DD'},
-       {'name': 'categories', 'label': 'Категории', 'widget': 'select', 'multiple': True, 'options': CATS, 'default': ['Актуално']},
+       {'name': 'units', 'label': 'Звено', 'widget': 'select', 'multiple': True, 'required': False, 'options': UNITS}, {'name': 'categories', 'label': 'Категории', 'widget': 'select', 'multiple': True, 'options': CATS, 'default': ['Актуално']},
        img('image', 'Главна снимка'), img('gallery', 'Още снимки (галерия)', multiple=True), opt(t('excerpt', 'Кратко резюме (за списъка и Google)')), b('draft', 'Чернова (не се показва на сайта)'),
        mdw('body', 'Текст', buttons=None)]},
     {'name': 'events', 'label': 'Събития', 'label_singular': 'събитие', 'folder': 'src/content/events', 'create': True,
      'slug': '{{title}}', 'extension': 'md', 'format': 'frontmatter', 'summary': '{{title}} ({{start | date(\'DD.MM.YYYY\')}})',
      'fields': [s('title', 'Заглавие'), {'name': 'start', 'label': 'Начална дата', 'widget': 'datetime', 'time_format': False, 'date_format': 'DD.MM.YYYY', 'format': 'YYYY-MM-DD'},
        {'name': 'end', 'label': 'Крайна дата', 'widget': 'datetime', 'time_format': False, 'date_format': 'DD.MM.YYYY', 'format': 'YYYY-MM-DD', 'required': False},
-       opt(s('time', 'Час (напр. 10:00 – 17:00)')), opt(s('location', 'Място')), img('image', 'Снимка'), img('gallery', 'Още снимки (галерия)', multiple=True), opt(s('link', 'Връзка за регистрация')),
+       opt(s('time', 'Час (напр. 10:00 – 17:00)')), opt(s('location', 'Място')), {'name': 'units', 'label': 'Звено', 'widget': 'select', 'multiple': True, 'required': False, 'options': UNITS}, img('image', 'Снимка'), img('gallery', 'Още снимки (галерия)', multiple=True), opt(s('link', 'Връзка за регистрация')),
        mdw('body', 'Описание', buttons=None)]},
+    {'name': 'units', 'label': 'Звена', 'label_singular': 'звено', 'folder': 'src/content/units', 'create': True, 'extension': 'yml', 'format': 'yaml', 'identifier_field': 'name', 'sortable_fields': ['order', 'name'],
+     'fields': [s('name', 'Пълно име'), s('short', 'Кратко име'), s('page', 'Адрес на страницата (напр. театрална-група)'), {'name': 'order', 'label': 'Подредба', 'widget': 'number', 'value_type': 'int', 'default': 10},
+       s('color', 'Цвят (#7a1f3d)'), opt(s('icon', 'Икона (theatre, folk, book, needle, star, drop, music, sun)')), img('image', 'Главна снимка'), opt(s('tagline', 'Едно изречение')), opt(s('since', 'Основано през')),
+       opt(s('audience', 'За кого')), opt(mdw('about', 'Кои сме')),
+       {'name': 'people', 'label': 'Кой води', 'widget': 'list', 'required': False, 'fields': [s('name', 'Име'), opt(s('role', 'Роля')), opt(s('phone', 'Телефон'))]},
+       {'name': 'schedule', 'label': 'Кога', 'widget': 'list', 'required': False, 'fields': [s('day', 'Ден'), opt(s('time', 'Час')), opt(s('place', 'Място'))]},
+       {'name': 'facts', 'label': 'Факти', 'widget': 'list', 'required': False, 'fields': [s('label', 'Надпис'), s('value', 'Текст')]},
+       {'name': 'gallery', 'label': 'Снимки', 'widget': 'list', 'required': False, 'fields': [img('src', 'Снимка'), opt(s('caption', 'Надпис'))]},
+       opt(t('join', 'Как да се включат')), opt(t('description', 'Описание за Google'))]},
     {'name': 'team', 'label': 'Екип', 'label_singular': 'член на екипа', 'folder': 'src/content/team', 'create': True, 'slug': '{{name}}',
      'identifier_field': 'name', 'summary': '{{name}} – {{role}}', 'sortable_fields': ['order', 'name'],
      'fields': [s('name', 'Име'), opt(s('role', 'Позиция (напр. Председател на УС)')), opt(s('short', 'Кратко описание (под снимката)')),

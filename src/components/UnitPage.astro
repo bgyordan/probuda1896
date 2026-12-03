@@ -1,0 +1,107 @@
+---
+// Страница на звено: кои сме, кой води, кога репетираме, новини, събития, снимки, как да се включите.
+import { getCollection } from 'astro:content';
+import Icon from './Icon.astro';
+import Gallery from './Gallery.astro';
+import PostCard from './PostCard.astro';
+import { md, tel, fmtDate, settings, type Unit } from '../lib/util';
+const { unit } = Astro.props as { unit: Unit };
+const u = unit.data;
+const posts = (await getCollection('posts', (p) => !p.data.draft && p.data.units.includes(unit.id))).sort((a, b) => +b.data.date - +a.data.date);
+const events = (await getCollection('events', (e) => e.data.units.includes(unit.id))).sort((a, b) => +a.data.start - +b.data.start);
+const today = new Date().toISOString().slice(0, 10);
+const iso = (d?: Date) => (d ? d.toISOString().slice(0, 10) : '');
+const contact = u.people.find((p) => p.phone);
+---
+<div class="unit" style={`--u:${u.color}`}>
+  <section class="unit-hero">
+    <div class="wrap unit-hero-in">
+      <div class="unit-hero-text">
+        <nav class="crumbs" aria-label="Път"><a href="/dejnosti/">Дейности</a></nav>
+        <h1>{u.name}</h1>
+        {u.tagline && <p class="unit-tagline">{u.tagline}</p>}
+        <div class="btns">
+          <a class="btn" href="#vklyuchi-se">Как да се включа</a>
+          {posts.length > 0 && <a class="btn ghost" href="#novini">Новини</a>}
+        </div>
+      </div>
+      <figure class="unit-hero-media">
+        {u.image ? <img src={u.image} alt="" /> : <span class="ut-icon big"><Icon name={u.icon} /></span>}
+        {u.since && <figcaption class="seal"><small>от</small><b>{u.since}</b></figcaption>}
+      </figure>
+    </div>
+  </section>
+
+  <section class="sec unit-info">
+    <div class="wrap unit-grid">
+      <div class="prose" set:html={md(u.about)} />
+      <aside class="unit-card">
+        {u.people.length > 0 && (
+          <div class="uc-block">
+            <h2>Водят</h2>
+            <ul class="uc-people">{u.people.map((p) => <li><b>{p.name}</b>{p.role && <span>{p.role}</span>}{p.phone && <a href={tel(p.phone)}>{p.phone}</a>}</li>)}</ul>
+          </div>
+        )}
+        {u.schedule.length > 0 && (
+          <div class="uc-block">
+            <h2>Кога</h2>
+            <ul class="uc-schedule">{u.schedule.map((s) => <li><b>{s.day}</b>{s.time && <span>{s.time}</span>}{s.place && <small>{s.place}</small>}</li>)}</ul>
+          </div>
+        )}
+        {u.audience && <div class="uc-block"><h2>За кого</h2><p>{u.audience}</p></div>}
+        {u.facts.length > 0 && <dl class="facts">{u.facts.map((f) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}</dl>}
+      </aside>
+    </div>
+  </section>
+
+  {events.length > 0 && (
+    <section class="sec">
+      <div class="wrap">
+        <h2 class="unit-h2">Събития</h2>
+        <div class="events" data-unit-events>
+          {[...events].reverse().map((e) => (
+            <a class="event" href={`/event/${e.id}/`} data-end={iso(e.data.end || e.data.start)} style={`--u:${u.color}`}>
+              <span class="edate"><b>{e.data.start.getUTCDate()}</b>{fmtDate(e.data.start).split(' ').slice(1).join(' ')}</span>
+              <span class="ebody"><h3>{e.data.title}</h3><p>{[e.data.time, e.data.location, iso(e.data.end || e.data.start) < today ? 'отминало' : ''].filter(Boolean).join(', ')}</p></span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="sec" id="novini">
+    <div class="wrap">
+      <h2 class="unit-h2">Новини от {u.short === 'Театър' ? 'театъра' : u.short === 'Библиотека' ? 'библиотеката' : u.short === 'Фолклор' ? 'фолклорните състави' : u.short === 'Арт студио' ? 'арт студиото' : u.short.toLowerCase()}</h2>
+      {posts.length
+        ? <div class="posts">{posts.slice(0, 12).map((p) => <PostCard post={p} />)}</div>
+        : <p class="empty">Скоро тук ще има новини.</p>}
+    </div>
+  </section>
+
+  {u.gallery.length > 0 && (
+    <section class="sec">
+      <div class="wrap">
+        <h2 class="unit-h2">Снимки</h2>
+        <Gallery photos={u.gallery.map((g) => g.src)} captions={u.gallery.map((g) => g.caption || '')} wide />
+      </div>
+    </section>
+  )}
+
+  <section class="sec" id="vklyuchi-se">
+    <div class="wrap">
+      <div class="unit-join">
+        <div>
+          <h2>Искате да се включите?</h2>
+          <p>{u.join || 'Обадете се или елате в читалището в работно време.'}</p>
+        </div>
+        <div class="unit-join-call">
+          {contact
+            ? <a class="btn" href={tel(contact.phone!)}>Обадете се на {contact.name.split(' ')[0]}: {contact.phone}</a>
+            : <a class="btn" href={tel(settings.phone)}>Обадете се: {settings.phone}</a>}
+          <a class="btn ghost" href="/kontakti/">Пишете ни</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>

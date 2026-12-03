@@ -2,6 +2,7 @@
 title: "ПФИ „Като жива вода“, 2026 г."
 date: 2026-05-25
 categories: ["Моменти от нашата работа"]
+units: [folklor]
 image: /uploads/2026/05/DSC_9975-1.jpg
 gallery:
   - /uploads/2026/05/DSC_9916.jpg

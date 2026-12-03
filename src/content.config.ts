@@ -10,7 +10,7 @@ const item = z.object({
 const stat = z.object({ value: z.coerce.string(), label: z.string() });
 
 const section = z.object({
-  type: z.enum(['text', 'cards', 'stats', 'mission', 'list', 'quote', 'cta', 'team', 'documents', 'posts', 'events', 'contact', 'timeline', 'gallery', 'spotlight']),
+  type: z.enum(['text', 'cards', 'stats', 'mission', 'list', 'quote', 'cta', 'team', 'documents', 'posts', 'events', 'contact', 'timeline', 'gallery', 'spotlight', 'units']),
   label: z.string().optional(),
   heading: z.string().optional(),
   intro: z.string().optional(),
@@ -72,6 +72,7 @@ const posts = defineCollection({
     image: z.string().optional(),
     gallery: z.array(z.string()).default([]),
     excerpt: z.string().optional(),
+    units: z.array(z.string()).default([]),
     draft: z.boolean().default(false),
   }),
 });
@@ -87,6 +88,7 @@ const events = defineCollection({
     image: z.string().optional(),
     gallery: z.array(z.string()).default([]),
     link: z.string().optional(),
+    units: z.array(z.string()).default([]),
   }),
 });
 
@@ -105,4 +107,29 @@ const documents = defineCollection({
   }),
 });
 
-export const collections = { pages, posts, events, team, documents };
+// Звената на читалището (театър, фолклор, библиотека…). Всяко има своя страница,
+// свои новини и събития и може да има свои редактори в админ панела.
+const units = defineCollection({
+  loader: glob({ pattern: '*.{yml,yaml}', base: './src/content/units' }),
+  schema: z.object({
+    name: z.string(),
+    short: z.string(),
+    page: z.string(), // адресът на страницата, напр. театрална-група (полето не се казва slug, за да остане името на файла като id)
+    order: z.coerce.number().default(99),
+    color: z.string().default('#1d4660'),
+    icon: z.string().optional(),
+    image: z.string().optional(),
+    tagline: z.string().optional(),
+    since: z.coerce.string().optional(),
+    audience: z.string().optional(),
+    about: z.string().optional(),
+    people: z.array(z.object({ name: z.string(), role: z.string().optional(), phone: z.coerce.string().optional() })).default([]),
+    schedule: z.array(z.object({ day: z.string(), time: z.string().optional(), place: z.string().optional() })).default([]),
+    facts: z.array(z.object({ label: z.string(), value: z.coerce.string() })).default([]),
+    gallery: z.array(z.object({ src: z.string(), caption: z.string().optional() })).default([]),
+    join: z.string().optional(),
+    description: z.string().optional(),
+  }),
+});
+
+export const collections = { pages, posts, events, team, documents, units };
