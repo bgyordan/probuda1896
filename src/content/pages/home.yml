@@ -4,8 +4,8 @@ description: Народно читалище „Пробуда-1896“ в гр. 
 hero:
   style: image
   image: /uploads/2026/05/DSC_9975-1.jpg
-  label: Народно читалище · гр. Суворово
-  title: <span class="sr">Народно читалище </span>*Пробуда*<span class="sr">-1896</span>
+  label: Гр. Суворово · от 1896 г.
+  title: Народно читалище „Пробуда-1896“
   text: Пазим традицията и будим духа вече повече от 130 години. Тук се танцува, пее, играе театър и чете – и всеки е добре дошъл.
   buttons:
   - text: Предстоящи събития
@@ -13,7 +13,6 @@ hero:
   - text: Как да се включа
     link: /vklyuchi-se/
     outline: true
-  watermark: '1896'
   subtitle: Самодейците ни на празника „Като жива вода“, май 2026
 sections:
 - type: events

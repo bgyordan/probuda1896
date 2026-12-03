@@ -1,17 +1,16 @@
 ---
-// Звената като указател: голямо име, едно изречение, година. При посочване – цвят и снимка.
+// Звената като спокойни карти: снимка, име в цвета на звеното, едно изречение.
 import Icon from './Icon.astro';
 import { getUnits, unitUrl } from '../lib/util';
 const units = await getUnits();
 ---
-<ul class="unit-index">
+<ul class="unit-cards" style={`--n:${Math.min(units.length, 5)}`}>
   {units.map((u) => (
     <li>
       <a href={unitUrl(u)} style={`--u:${u.data.color}`}>
-        <span class="ui-thumb" aria-hidden="true">{u.data.image ? <img src={u.data.image} alt="" loading="lazy" /> : <span class="ut-icon"><Icon name={u.data.icon} /></span>}</span>
-        <span class="ui-name">{u.data.short}</span>
-        <span class="ui-tag">{u.data.tagline}</span>
-        <span class="ui-since">{u.data.since ? <><i>от</i> {u.data.since}</> : ''}</span>
+        <span class="uc-media">{u.data.image ? <img src={u.data.image} alt="" loading="lazy" /> : <span class="ut-icon"><Icon name={u.data.icon} /></span>}</span>
+        <span class="uc-name">{u.data.short}</span>
+        {u.data.tagline && <span class="uc-tag">{u.data.tagline}</span>}
       </a>
     </li>
   ))}
