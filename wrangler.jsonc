@@ -1,0 +1,27 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "probuda1896-site",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*", "/admin/pro/config.yml"]
+  },
+  // Формата за контакт праща писма през Cloudflare Email Routing (включен за probuda-1896.bg).
+  "send_email": [{ "name": "MAIL", "destination_address": "probuda1896@abv.bg" }],
+  // Admin panel editors and sessions. Wrangler creates the namespace on the first deploy.
+  "kv_namespaces": [{ "binding": "USERS" }],
+  "vars": {
+    "CONTACT_TO": "probuda1896@abv.bg",
+    "CONTACT_FROM": "forma@probuda-1896.bg",
+    "REPO": "bgyordan/probuda1896",
+    // GitHub OAuth app за първия вход в /admin/ – Client ID се добавя тук след създаването му.
+    "GITHUB_CLIENT_ID": ""
+  }
+  // Secrets (set in the Cloudflare dashboard, never committed):
+  //   GITHUB_CLIENT_SECRET  – секретът на GitHub OAuth приложението (Settings → Variables and Secrets)
+}

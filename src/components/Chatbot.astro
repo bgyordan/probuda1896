@@ -1,0 +1,55 @@
+---
+// „Пробуда Асистент“ – отделен Cloudflare Worker (settings.chatbot). POST {message, history} → {response}
+const { url, logo } = Astro.props;
+---
+{url && (
+  <>
+    <button type="button" class="chat-fab" id="chat-fab" aria-controls="chat-box" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+      <span>Попитайте ни</span>
+    </button>
+    <section class="chat-box" id="chat-box" hidden aria-label="Пробуда Асистент" data-url={url}>
+      <div class="chat-head">
+        <img src={logo} alt="" width="36" height="36" />
+        <div><b>Пробуда Асистент</b><small>Автоматични отговори за читалището</small></div>
+        <button type="button" id="chat-close" aria-label="Затвори чата">×</button>
+      </div>
+      <div class="chat-log" id="chat-log" aria-live="polite">
+        <div class="chat-msg bot">Здравейте! Питайте ме за колективите, събитията, библиотеката или как да се включите.</div>
+      </div>
+      <form class="chat-form" id="chat-form">
+        <label class="skip" for="chat-input">Вашият въпрос</label>
+        <input id="chat-input" type="text" maxlength="500" autocomplete="off" placeholder="Напишете въпрос…" />
+        <button type="submit">Изпрати</button>
+      </form>
+      <p class="chat-note">Не въвеждайте лични данни. За точна информация – <a href="/kontakti/">контакти</a>.</p>
+    </section>
+    <script is:inline>
+      (function () {
+        var fab = document.getElementById('chat-fab'), box = document.getElementById('chat-box'), log = document.getElementById('chat-log');
+        var form = document.getElementById('chat-form'), input = document.getElementById('chat-input'), url = box.dataset.url, history = [], busy = false;
+        function toggle(open) { box.hidden = !open; fab.setAttribute('aria-expanded', open ? 'true' : 'false'); if (open) input.focus(); }
+        fab.addEventListener('click', function () { toggle(box.hidden); });
+        document.getElementById('chat-close').addEventListener('click', function () { toggle(false); fab.focus(); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !box.hidden) toggle(false); });
+        function add(text, cls) { var d = document.createElement('div'); d.className = 'chat-msg ' + cls; d.textContent = text; log.appendChild(d); log.scrollTop = log.scrollHeight; return d; }
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var text = input.value.trim();
+          if (!text || busy) return;
+          busy = true; input.value = ''; add(text, 'me');
+          var wait = add('Пиша отговор…', 'bot wait');
+          fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message: text, history: history.slice(-10) }) })
+            .then(function (r) { return r.json(); })
+            .then(function (d) {
+              var reply = (d && d.response) || 'Съжалявам, възникна грешка. Опитайте отново или ни се обадете.';
+              wait.remove(); add(reply, 'bot');
+              history.push({ role: 'user', content: text }, { role: 'assistant', content: reply });
+            })
+            .catch(function () { wait.remove(); add('Няма връзка с асистента. Опитайте след малко или ни се обадете.', 'bot'); })
+            .finally(function () { busy = false; });
+        });
+      })();
+    </script>
+  </>
+)}

@@ -1,0 +1,9 @@
+---
+import Base from '../../layouts/Base.astro';
+import Hero from '../../components/Hero.astro';
+import Sections from '../../components/Sections.astro';
+---
+<Base title="Събития" description="Предстоящи събития в Народно читалище „Пробуда-1896“, гр. Суворово – концерти, празници, обичаи, представления.">
+  <Hero hero={{ label: 'Календар', title: 'Предстоящи *събития*', text: 'Концерти, празници, обичаи и представления в читалището и в селото.' }} />
+  <Sections sections={[{ type: 'events', empty: 'В момента няма обявени събития. Следете новините или ни се обадете.' }]} />
+</Base>

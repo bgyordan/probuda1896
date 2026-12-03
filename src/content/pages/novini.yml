@@ -1,0 +1,14 @@
+title: Новини
+slug: novini
+description: Новини, събития и обяви от Народно читалище „Пробуда-1896“, гр. Суворово.
+hero:
+  label: Новини
+  title: Какво се случва в *читалището*
+sections:
+- type: posts
+  count: 60
+  filters: true
+  empty: Скоро тук ще публикуваме новини, събития и обяви от читалището.
+- type: events
+  label: Събития
+  heading: Предстоящи *събития*

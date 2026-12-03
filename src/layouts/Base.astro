@@ -1,0 +1,158 @@
+---
+import '@fontsource/sofia-sans/cyrillic-400.css';
+import '@fontsource/sofia-sans/latin-400.css';
+import '@fontsource/sofia-sans/cyrillic-400-italic.css';
+import '@fontsource/sofia-sans/latin-400-italic.css';
+import '@fontsource/sofia-sans/cyrillic-600.css';
+import '@fontsource/sofia-sans/latin-600.css';
+import '@fontsource/sofia-sans/cyrillic-700.css';
+import '@fontsource/sofia-sans/latin-700.css';
+import '@fontsource/sofia-sans-condensed/cyrillic-700.css';
+import '@fontsource/sofia-sans-condensed/latin-700.css';
+import '@fontsource/sofia-sans-condensed/cyrillic-800.css';
+import '@fontsource/sofia-sans-condensed/latin-800.css';
+import '../styles/site.css';
+import { settings, tel } from '../lib/util';
+interface Props { title: string; description?: string; image?: string; }
+const { title, description, image } = Astro.props;
+const path = decodeURI(Astro.url.pathname);
+const fullTitle = title === 'Начало' ? `${settings.site_name} – ${settings.tagline}` : `${title} – ${settings.site_name}`;
+const isActive = (link: string) => (link === '/' ? path === '/' : path.startsWith(link));
+const year = new Date().getFullYear();
+const flatMenu = settings.menu.flatMap((m) => [m, ...(m.children || [])]).filter((m, i, all) => all.findIndex((x) => x.link === m.link) === i);
+import Chatbot from '../components/Chatbot.astro';
+---
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{fullTitle}</title>
+  {description && <meta name="description" content={description} />}
+  <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="bg_BG" />
+  <meta property="og:site_name" content={settings.site_name} />
+  <meta property="og:title" content={fullTitle} />
+  {description && <meta property="og:description" content={description} />}
+  {image && <meta property="og:image" content={new URL(image, Astro.site)} />}
+  <link rel="icon" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta name="theme-color" content="#1e4d1e" />
+  <link rel="alternate" type="application/rss+xml" title={settings.site_name} href="/feed/" />
+</head>
+<body>
+  <a class="skip" href="#main">Към съдържанието</a>
+  <script is:inline>try { if (localStorage.getItem('probuda_big') === '1') document.documentElement.classList.add('big'); } catch (e) {}</script>
+  <div class="topbar">
+    <div class="wrap topbar-in">
+      <p><span class="tb-item">{settings.address}</span><a class="tb-item" href={tel(settings.phone)}>☎ {settings.phone}</a>{settings.hours?.[0] && <span class="tb-item tb-hours">{settings.hours[0].day}: {settings.hours[0].time}</span>}</p>
+      <button type="button" class="textsize" id="textsize" aria-pressed="false" title="По-едър текст"><span aria-hidden="true">А<sup>+</sup></span> По-едър текст</button>
+    </div>
+  </div>
+  <div class="shevica" aria-hidden="true"></div>
+  <header class="header">
+    <div class="wrap header-in">
+      <a href="/" class="brand">
+        <img src={settings.logo} alt="" width="56" height="56" />
+        <span class="brand-name"><b>{settings.short_name}</b><small>{settings.place}</small></span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Отвори менюто" aria-controls="main-nav" />
+      <label for="nav-toggle" class="burger" aria-hidden="true"><span></span><em>Меню</em></label>
+      <nav class="nav" id="main-nav" aria-label="Основно меню">
+        <ul>
+          {settings.menu.map((m) => (
+            <li class={m.children?.length ? 'has-sub' : ''}>
+              <a href={m.link} class={isActive(m.link) ? 'active' : ''}>{m.text}</a>
+              {m.children?.length && (
+                <ul class="sub">{m.children.map((c) => <li><a href={c.link} class={isActive(c.link) ? 'active' : ''}>{c.text}</a></li>)}</ul>
+              )}
+            </li>
+          ))}
+        </ul>
+        {settings.join_button && <a class="join" href={settings.join_button.link}>{settings.join_button.text}</a>}
+        <div class="nav-extra">
+          <p class="nav-extra-t">Свържете се с нас</p>
+          <a class="nav-call" href={tel(settings.phone)}><span>Телефон</span><b>{settings.phone}</b></a>
+          <p class="nav-extra-s"><a href={`mailto:${settings.email}`}>{settings.email}</a></p>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main id="main"><slot /></main>
+  <footer class="footer">
+    <div class="shevica" aria-hidden="true"></div>
+    <div class="wrap footer-grid">
+      <div class="footer-about">
+        <a href="/" class="footer-brand"><img src={settings.logo} alt="" width="64" height="64" class="footer-logo" /><span><b>{settings.short_name}</b><small>Народно читалище</small></span></a>
+        {settings.about && <p>{settings.about}</p>}
+      </div>
+      <div>
+        <h4>Навигация</h4>
+        <ul>{flatMenu.map((m) => <li><a href={m.link}>{m.text}</a></li>)}</ul>
+      </div>
+      <div>
+        <h4>Контакти</h4>
+        <ul>
+          {settings.address && <li>{settings.address}</li>}
+          <li><a href={tel(settings.phone)}>{settings.phone}</a>{settings.phone2 && <> · <a href={tel(settings.phone2)}>{settings.phone2}</a></>}</li>
+          <li><a href={`mailto:${settings.email}`}>{settings.email}</a></li>
+          {settings.facebook && <li><a href={settings.facebook} target="_blank" rel="noopener">Facebook</a></li>}
+        </ul>
+      </div>
+      <div class="footer-help">
+        <h4>Работно време</h4>
+        {settings.hours && <dl class="hours">{settings.hours.map((h) => <><dt>{h.day}</dt><dd>{h.time}</dd></>)}</dl>}
+        <a class="btn small" href="/kontakti/">Пишете ни →</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>{settings.footer_text.replace('{year}', String(year))}{settings.eik && <> · Булстат {settings.eik}</>}</p>
+      <nav class="legal" aria-label="Правна информация">
+        <a href="/документи/">Документи</a>
+        <a href="/poveritelnost/">Поверителност</a>
+      </nav>
+    </div>
+  </footer>
+  <Chatbot url={settings.chatbot} logo={settings.logo} />
+  <div class="cookie-note" id="cookie-note" hidden>
+    <p><b>Без проследяване.</b> Сайтът не използва бисквитки за анализ или реклама. <a href="/poveritelnost/">Поверителност</a></p>
+    <button type="button" class="btn small" id="cookie-ok">Разбрах</button>
+  </div>
+  <script is:inline>
+    (function () {
+      var t = document.getElementById('nav-toggle'), nav = document.getElementById('main-nav');
+      if (!t || !nav) return;
+      function fit() { var h = t.closest('.header'); if (h) nav.style.setProperty('--nav-top', Math.max(0, h.getBoundingClientRect().bottom) + 'px'); }
+      t.addEventListener('change', function () { fit(); t.setAttribute('aria-label', t.checked ? 'Затвори менюто' : 'Отвори менюто'); });
+      window.addEventListener('resize', function () { if (t.checked) fit(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && t.checked) { t.checked = false; t.dispatchEvent(new Event('change')); } });
+      nav.addEventListener('click', function (e) { if (e.target.closest('a') && t.checked) { t.checked = false; } });
+      window.addEventListener('pageshow', function () { if (t.checked) { t.checked = false; } });
+    })();
+  </script>
+  <script is:inline>
+    (function () {
+      var b = document.getElementById('textsize'), h = document.documentElement;
+      if (!b) return;
+      b.setAttribute('aria-pressed', h.classList.contains('big') ? 'true' : 'false');
+      b.addEventListener('click', function () {
+        var on = h.classList.toggle('big');
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        try { localStorage.setItem('probuda_big', on ? '1' : '0'); } catch (e) {}
+      });
+    })();
+  </script>
+  <script is:inline>
+    (function () {
+      var k = 'probuda_notice', el = document.getElementById('cookie-note');
+      try { if (localStorage.getItem(k)) return; } catch (e) {}
+      el.hidden = false;
+      document.getElementById('cookie-ok').addEventListener('click', function () {
+        el.hidden = true;
+        try { localStorage.setItem(k, '1'); } catch (e) {}
+      });
+    })();
+  </script>
+</body>
+</html>
