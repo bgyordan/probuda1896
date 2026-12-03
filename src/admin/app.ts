@@ -195,18 +195,6 @@ async function dashboard() {
   if (isUnitEd()) return unitDashboard();
   const tiles = h('div', { class: 'tiles' });
   const setupSlot = h('div');
-  const changesList = h('ul', { class: 'changes' }, h('li', { class: 'muted' }, 'Зареждане…'));
-  const changes = h('div', { class: 'card changes-card' }, h('h2', null, 'Последни промени в сайта'), changesList);
-  api.recentChanges(6).then((list) => {
-    changesList.innerHTML = '';
-    for (const c of list) {
-      const m = /^(Ново|Промяна|Изтрито|Качен файл):\s*(.*?)(?:\s+\(([^)]+)\))?$/.exec(c.message);
-      const what = m ? `${m[1] === 'Ново' ? 'Публикувано' : m[1] === 'Качен файл' ? 'Качена снимка/файл' : m[1]}: ${m[2]}` : c.message.replace(/\s*\(#\d+\)$/, '');
-      const who = (m && m[3]) || (/^(bgyordan|Yordanbg|Claude|github-actions)/i.test(c.author) ? 'администратор' : c.author);
-      changesList.append(h('li', null, h('span', null, what), h('small', null, `${whenText(c.date)} · ${who}`)));
-    }
-    if (!list.length) changesList.append(h('li', { class: 'muted' }, 'Още няма промени.'));
-  }).catch(() => { changes.remove(); });
   if (user?.admin) api.listUsers().then((r) => { if (!r.permanent) setupSlot.append(saveSetupBox(r.appSlug, r.saver?.login || undefined)); }).catch(() => {});
   shell(`Здравейте${user?.name ? ', ' + user.name.split(' ')[0] : ''}!`,
     h('p', { class: 'lead' }, 'Какво искате да направите днес?', user?.prevLogin ? h('span', { class: 'last-login' }, ` Последно влизане: ${whenText(user.prevLogin)}.`) : null),
@@ -218,7 +206,6 @@ async function dashboard() {
     setupSlot,
     h('h2', null, 'Всичко в сайта'),
     tiles,
-    changes,
     h('div', { class: 'card help' },
       h('h2', null, 'Как се публикува новина?'),
       h('ol', null,
@@ -235,7 +222,7 @@ async function dashboard() {
     ...COLLECTIONS.map((c) => tile(`#/c/${c.key}`, c.icon, c.name, 'Преглед и редакция')),
     tile('#/pages', 'layout', 'Страници', 'Текстовете на всички страници'),
     tile('#/settings', 'phone', 'Контакти и меню', 'Телефони, имейл, адрес, работно време, меню'),
-    ...(user?.admin ? [tile('#/users', 'users', 'Служители', 'Кой може да влиза в панела')] : []),
+    ...(user?.admin ? [tile('#/users', 'users', 'Служители', 'Кой може да влиза в панела'), tile('#/log', 'file', 'Дневник', 'Кой кога е влизал, какво е променял, кошче')] : []),
   );
 }
 
@@ -357,7 +344,7 @@ async function editView(c: Coll, fileName?: string, restored?: { data: Record<st
   } }, 'Преглед');
 
   const del = !isNew && !(isUnitEd() && c.key === 'units') && h('button', { type: 'button', class: 'link-btn danger', onclick: async () => {
-    if (!(await confirmBox('Изтриване', `Сигурни ли сте, че искате да изтриете „${data[c.titleKey]}“ от сайта?`, 'Изтрий', true))) return;
+    if (!(await confirmBox('Изтриване', `Да изтрием ли „${data[c.titleKey]}“ от сайта? Записът остава 30 дни в кошчето и администраторът може да го върне.`, 'Изтрий', true))) return;
     try {
       await api.deleteFile(entry!.file.path, entry!.sha, `Изтрито: ${data[c.titleKey]}`);
       dirty = false; cache.delete(c.key); afterSave(); toast('Изтрито'); location.hash = `#/c/${c.key}`;
@@ -597,6 +584,7 @@ async function route() {
     if (parts[0] === 'pages') return parts[1] ? pageEdit(parts[1]) : pagesList();
     if (parts[0] === 'settings') return settingsView();
     if (parts[0] === 'users' && user?.admin) return usersView();
+    if (parts[0] === 'log' && user?.admin) return logView(parts[1] || 'logins');
     if (parts[0] === 'account') return accountView();
     dashboard();
   } catch (e) {
@@ -731,6 +719,65 @@ async function usersView() {
     } catch (e) { listEl.innerHTML = ''; listEl.append(h('p', { class: 'err' }, niceError(e))); }
   }
   load();
+}
+
+
+// ---------- дневник (само за администратори, показва се при поискване) ----------
+function describeChange(c: api.Change) {
+  const m = /^(Ново|Промяна|Изтрито|Качен файл|Възстановено):\s*(.*?)(?:\s+\(([^)]+)\))?$/.exec(c.message);
+  const what = m ? `${m[1] === 'Ново' ? 'Публикувано' : m[1] === 'Качен файл' ? 'Качена снимка/файл' : m[1]}: ${m[2]}` : c.message.replace(/\s*\(#\d+\)$/, '');
+  const who = (m && m[3]) || (/^(bgyordan|Yordanbg|Claude|github-actions)/i.test(c.author) ? 'администратор' : c.author);
+  return { what, who };
+}
+const fullDate = (t: number | string) => new Date(t).toLocaleString('bg-BG', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+
+async function logView(tab: string) {
+  const body = h('div', { class: 'list' }, h('div', { class: 'loading-row' }, h('span', { class: 'spin' }), ' Зареждане…'));
+  const tabs = h('div', { class: 'chips log-tabs' },
+    [['logins', 'Входове'], ['changes', 'Промени'], ['trash', 'Кошче']].map(([k, label]) => h('a', { class: 'chip' + (tab === k ? ' on' : ''), href: `#/log/${k}` }, label)));
+  const intro: Record<string, string> = {
+    logins: 'Кой и кога е влизал в панела през последните 12 месеца, включително неуспешните опити. Не се пазят IP адреси и устройства.',
+    changes: 'Последните 100 промени в сайта – кой какво е публикувал, променил или изтрил.',
+    trash: 'Изтритите новини, събития и други записи стоят тук 30 дни. С „Възстанови“ се връщат на сайта.',
+  };
+  shell('Дневник', back('#/', 'Начало'), tabs, h('p', { class: 'muted' }, intro[tab] || ''), body);
+  const row = (main: Node, sub: string, tools?: Node | false) =>
+    h('div', { class: 'list-item' }, h('div', { class: 'li-main' }, h('span', { class: 'li-text' }, main, h('small', null, sub))), tools ? h('div', { class: 'li-tools' }, tools) : null);
+  try {
+    body.innerHTML = '';
+    if (tab === 'logins') {
+      const { items } = await api.loginLog();
+      if (!items.length) body.append(h('p', { class: 'muted empty' }, 'Още няма записани входове.'));
+      for (const x of items) body.append(row(
+        h('b', null, x.ok ? `${x.name || x.who} влезе` : `Неуспешен опит: ${x.who}`, x.ok ? '' : h('span', { class: 'tag bad' }, ' грешна парола')),
+        `${fullDate(x.t)} · ${x.via === 'GitHub' ? 'с GitHub' : 'с име и парола'}${x.ok && x.name && x.who !== x.name ? ' · ' + x.who : ''}`));
+    } else if (tab === 'changes') {
+      const list = await api.changeLog(100);
+      const people = [...new Set(list.map((c) => describeChange(c).who))].sort();
+      const sel = h('select', { onchange: () => draw() }, h('option', { value: '' }, 'Всички хора'), people.map((p) => h('option', { value: p }, p)));
+      const listEl = h('div');
+      const draw = () => {
+        listEl.innerHTML = '';
+        for (const c of list) {
+          const d = describeChange(c);
+          if (sel.value && d.who !== sel.value) continue;
+          listEl.append(row(h('b', null, d.what), `${fullDate(c.date)} · ${d.who}`));
+        }
+      };
+      body.append(h('div', { class: 'row' }, sel), listEl);
+      draw();
+    } else {
+      const { items } = await api.trashList();
+      const kinds: Record<string, string> = { posts: 'Новина', events: 'Събитие', documents: 'Документ', team: 'Член на екипа', units: 'Звено' };
+      if (!items.length) body.append(h('p', { class: 'muted empty' }, 'Кошчето е празно.'));
+      for (const x of items) {
+        const btn: HTMLButtonElement = h('button', { class: 'btn small', onclick: () => busy(btn, 'Възстановяване…', async () => {
+          await api.restoreTrash(x.key); cache.clear(); afterSave(); toast('Възстановено. След 1–2 минути отново е на сайта.'); logView('trash');
+        }) }, 'Възстанови');
+        body.append(row(h('b', null, `${kinds[x.kind] || 'Запис'}: ${x.title}`), `Изтрито ${fullDate(x.t)} от ${x.who} · остава до ${fullDate(x.t + 30 * 86400000)}`, btn));
+      }
+    }
+  } catch (e) { body.innerHTML = ''; body.append(h('p', { class: 'err' }, niceError(e))); }
 }
 
 function accountView() {
