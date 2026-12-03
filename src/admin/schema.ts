@@ -33,15 +33,15 @@ export const SECTION_TYPES: Record<string, { name: string; icon: string; desc: s
     label, heading, { key: 'intro', label: 'Въвеждащ текст', type: 'rich', small: true },
     { key: 'style', label: 'Вид на картите', type: 'select', options: [
       { value: 'plain', label: 'Обикновени' }, { value: 'numbered', label: 'С номера 01, 02, 03…' },
-      { value: 'links', label: 'Връзки със стрелка' }, { value: 'arches', label: 'Арки със снимка или икона' }, { value: 'groups', label: 'Колективи (кръгче с буква)' }, { value: 'calendar', label: 'Календар (билети)' }, { value: 'steps', label: 'Големи карти (Включи се)' }] },
+      { value: 'links', label: 'Връзки със стрелка' }, { value: 'arches', label: 'Снимка или икона в рамка' }, { value: 'groups', label: 'Колективи (кръгче с буква)' }, { value: 'calendar', label: 'Календар (билети)' }, { value: 'steps', label: 'Големи карти (Включи се)' }] },
     { key: 'columns', label: 'Карти на ред', type: 'select', options: [{ value: 3, label: '3' }, { value: 2, label: '2' }, { value: 4, label: '4' }, { value: 6, label: '6' }] },
     { key: 'items', label: 'Карти', type: 'list', itemLabel: 'Карта', fields: [
       { key: 'meta', label: 'Малък надпис (по желание)', type: 'text' },
       { key: 'title', label: 'Заглавие', type: 'text' },
       { key: 'text', label: 'Текст', type: 'textarea' },
       { key: 'link', label: 'Води към (по желание)', type: 'text', placeholder: '/kontakti/' },
-      { key: 'image', label: 'Снимка (за вид „Арки“)', type: 'image' },
-      { key: 'icon', label: 'Икона, ако няма снимка (за вид „Арки“)', type: 'select', options: [
+      { key: 'image', label: 'Снимка (за вид „Снимка или икона“)', type: 'image' },
+      { key: 'icon', label: 'Икона, ако няма снимка', type: 'select', options: [
         { value: '', label: '—' }, { value: 'folk', label: 'Шевица' }, { value: 'theatre', label: 'Театрални маски' }, { value: 'book', label: 'Книга' },
         { value: 'needle', label: 'Игла и конец' }, { value: 'star', label: 'Звезда' }, { value: 'drop', label: 'Капка вода' }, { value: 'music', label: 'Ноти' }, { value: 'sun', label: 'Слънце' }] },
     ] },
@@ -107,7 +107,7 @@ export const HERO_FIELDS: Field[] = [
   { key: 'title', label: 'Голямо заглавие', type: 'text', hint: TITLE_HINT, big: true },
   { key: 'subtitle', label: 'Подзаглавие', type: 'text' },
   { key: 'text', label: 'Текст до заглавието', type: 'rich', small: true },
-  { key: 'image', label: 'Снимка в арката (само за началната страница)', type: 'image' },
+  { key: 'image', label: 'Снимка в кръга (само за началната страница)', type: 'image' },
   { key: 'watermark', label: 'Печат върху снимката (напр. 1896)', type: 'text' },
   buttons,
 ];

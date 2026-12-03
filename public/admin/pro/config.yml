@@ -317,7 +317,7 @@ collections:
           widget: string
           required: false
         - name: image
-          label: Снимка (за арки)
+          label: Снимка (за карти със снимка)
           widget: image
           required: false
         - name: icon
@@ -444,7 +444,7 @@ collections:
             value: numbered
           - label: Връзки със стрелка
             value: links
-          - label: Арки със снимка или икона
+          - label: Снимка или икона в рамка
             value: arches
           - label: Колективи (кръгче с буква)
             value: groups
