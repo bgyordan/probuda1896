@@ -30,8 +30,18 @@ jobs:
         run: npm ci
       - if: env.HAS_TOKEN == 'true'
         run: npm run build
+      # Ключът понякога се поставя в GitHub с нов ред или два пъти – взимаме само реда, който прилича на ключ.
+      - if: env.HAS_TOKEN == 'true'
+        name: Почистване на ключа
+        env:
+          RAW: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          T=$(printf '%s\n' "$RAW" | tr -d '\r' | sed -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//' | grep -E -m1 '^[A-Za-z0-9_-]{30,}$' || true)
+          if [ -z "$T" ]; then echo "Ключът в CLOUDFLARE_API_TOKEN не изглежда като ключ на Cloudflare."; exit 1; fi
+          echo "::add-mask::$T"
+          echo "CF_TOKEN=$T" >> "$GITHUB_ENV"
       - if: env.HAS_TOKEN == 'true'
         run: npx wrangler deploy
         env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ env.CF_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: 7a2c92395c92f0d30ba3403370f673a3
