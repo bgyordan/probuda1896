@@ -1,0 +1,43 @@
+---
+import { accent, md } from '../lib/util';
+const { hero } = Astro.props;
+const isImage = hero.style === 'image' && hero.image;
+---
+{isImage ? (
+  <section class="dawn">
+    <div class="dawn-rays" aria-hidden="true"></div>
+    <div class="dawn-sun" aria-hidden="true"></div>
+    <div class="wrap dawn-in">
+      <div class="dawn-text">
+        {hero.label && <div class="label">{hero.label}</div>}
+        <h1 set:html={accent(hero.title)} />
+        {hero.text && <div class="hero-text" set:html={md(hero.text)} />}
+        {hero.buttons && <div class="btns">{hero.buttons.map((b) => <a class={b.outline ? 'btn ghost' : 'btn'} href={b.link}>{b.text}</a>)}</div>}
+      </div>
+      <figure class="dawn-arch">
+        <img src={hero.image} alt="" fetchpriority="high" />
+        {hero.watermark && <span class="seal" aria-hidden="true"><small>от</small><b>{hero.watermark}</b></span>}
+      </figure>
+    </div>
+    {hero.stats && (
+      <dl class="dawn-stats wrap">{hero.stats.map((s) => <div><dd>{s.value}</dd><dt>{s.label}</dt></div>)}</dl>
+    )}
+  </section>
+) : (
+  <section class="hero">
+    <div class="dawn-rays" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-head">
+        {hero.label && <div class="label">{hero.label}</div>}
+        <h1 set:html={accent(hero.title)} />
+        {hero.subtitle && <p class="subtitle">{hero.subtitle}</p>}
+      </div>
+      {(hero.text || hero.buttons) && (
+        <div class="hero-body">
+          {hero.text && <div class="lead" set:html={md(hero.text)} />}
+          {hero.buttons && <div class="btns">{hero.buttons.map((b) => <a class={b.outline ? 'btn ghost' : 'btn'} href={b.link}>{b.text}</a>)}</div>}
+        </div>
+      )}
+    </div>
+  </section>
+)}

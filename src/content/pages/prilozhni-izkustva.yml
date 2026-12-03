@@ -1,0 +1,23 @@
+title: Приложни изкуства
+slug: приложни-изкуства
+description: Приложни изкуства в НЧ „Пробуда-1896“ – шевици, везба и народни носии.
+hero:
+  label: Дейности
+  title: Приложни *изкуства*
+  text: Шевици, везба и народни носии – красотата, предавана от ръка на ръка.
+sections:
+- type: gallery
+  images:
+  - src: /uploads/2026/08/shevitza03b-min.jpg
+    caption: Шевица
+  - src: /uploads/2026/08/shevitza03c-min.jpg
+    caption: Шевица
+  - src: /uploads/2026/08/veze-dress06.jpg
+    caption: Везба
+- type: cta
+  heading: Искате да се *включите*?
+  text: Обадете се или елате в читалището в работно време – ще ви кажем кога са репетициите и как да започнете.
+  buttons:
+  - text: Как да се включите
+    link: /vklyuchi-se/
+  contacts: true

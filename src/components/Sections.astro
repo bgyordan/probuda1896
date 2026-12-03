@@ -1,0 +1,291 @@
+---
+import { getCollection, render } from 'astro:content';
+import { accent, md, mdInline, settings, tel, fmtDate, catSlug } from '../lib/util';
+import PostCard from './PostCard.astro';
+import Contacts from './Contacts.astro';
+import ContactForm from './ContactForm.astro';
+import Gallery from './Gallery.astro';
+import Icon from './Icon.astro';
+const { sections } = Astro.props;
+const posts = (await getCollection('posts', (p) => !p.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
+const team = (await getCollection('team')).sort((a, b) => a.data.order - b.data.order);
+const teamRendered = await Promise.all(team.map(async (t) => ({ t, Content: (await render(t)).Content })));
+const docs = (await getCollection('documents')).sort((a, b) => a.data.order - b.data.order);
+const events = (await getCollection('events')).sort((a, b) => +a.data.start - +b.data.start);
+const pad = (i: number) => String(i + 1).padStart(2, '0');
+const cats = [...new Set(posts.flatMap((p) => p.data.categories))];
+const isYear = (s: any) => s.type === 'text' && s.aside_big && !s.aside_title && !s.aside_items && !s.aside_note && !s.aside_contacts && !s.facts;
+const hasAside = (s: any) => s.aside_title || s.aside_items || s.aside_big || s.aside_note || s.facts;
+const today = new Date().toISOString().slice(0, 10);
+const iso = (d?: Date) => (d ? d.toISOString().slice(0, 10) : '');
+const hidden = (s: any) => s.type === 'posts' && !posts.length && !s.empty;
+const noHead = (s: any) => ['cta', 'mission', 'quote', 'spotlight'].includes(s.type) || isYear(s) || (s.type === 'posts' && !posts.length && !s.empty);
+const lines = (t?: string) => (t || '').split('\n');
+---
+{sections.filter((s: any) => !hidden(s)).map((s: any, si: number) => (
+  <section class={`sec sec-${s.type} ${s.style ? 'st-' + s.style : ''} ${isYear(s) ? 'sec-year' : ''}`}>
+    <div class="wrap">
+      {!noHead(s) && (s.label || s.heading) && (
+        <header class="sec-head">
+          <div>
+            {s.label && <div class="label">{s.label}</div>}
+            {s.heading && <h2 set:html={accent(s.heading)} />}
+          </div>
+          {s.type === 'posts' && !s.filters && posts.length > 0 && <a class="sec-more" href="/novini/">Всички новини <span aria-hidden="true">→</span></a>}
+        </header>
+      )}
+
+      {isYear(s) && (
+        <div class="yearsplit">
+          <div class="year" aria-hidden="true">{s.aside_big}</div>
+          <div>
+            {s.label && <div class="label">{s.label}</div>}
+            {s.heading && <h2 set:html={accent(s.heading)} />}
+            <div class="prose" set:html={md(s.body)} />
+          </div>
+        </div>
+      )}
+
+      {s.type === 'text' && !isYear(s) && (
+        <div class={hasAside(s) ? 'split' : 'prose narrowish'}>
+          <div class="prose" set:html={md(s.body)} />
+          {hasAside(s) && (
+            <aside class="aside">
+              {s.facts && <dl class="facts">{s.facts.map((f: any) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}</dl>}
+              {s.aside_big && <div class="big">{s.aside_big}</div>}
+              {s.aside_title && (s.aside_big ? <p set:html={mdInline(s.aside_title)} /> : <h3>{s.aside_title}</h3>)}
+              {s.aside_items && <ul class="checks">{s.aside_items.map((i: string) => <li>{i}</li>)}</ul>}
+              {s.aside_contacts && <Contacts />}
+              {s.aside_note && <p class="small">{s.aside_note}</p>}
+            </aside>
+          )}
+        </div>
+      )}
+
+      {s.type === 'cards' && (
+        <>
+          {s.intro && <div class="intro" set:html={md(s.intro)} />}
+          <div class={`cards cols-${s.columns || 3}`}>
+            {(s.items || []).map((it: any, i: number) => {
+              const inner = (
+                <>
+                  {s.style === 'numbered' && <span class="num">{pad(i)}</span>}
+                  {s.style === 'groups' && <span class="gicon" aria-hidden="true">{(it.title || '?').trim().charAt(0)}</span>}
+                  {s.style === 'arches' && (it.image ? <span class="arch"><img src={it.image} alt="" loading="lazy" /></span> : <span class="arch arch-icon"><Icon name={it.icon} /></span>)}
+                  {it.meta && <span class="meta">{it.meta}</span>}
+                  {it.title && <h3>{it.title}</h3>}
+                  {it.text && <p set:html={mdInline(it.text)} />}
+                  {it.link && <i class="arrow">→</i>}
+                </>
+              );
+              return it.link ? <a class="card" href={it.link}>{inner}</a> : <div class="card">{inner}</div>;
+            })}
+          </div>
+          {s.note && <div class="note" set:html={mdInline(s.note)} />}
+        </>
+      )}
+
+      {s.type === 'spotlight' && (
+        <div class="spotlight">
+          <div class="spot-text">
+            {s.label && <div class="label">{s.label}</div>}
+            {s.heading && <h2 set:html={accent(s.heading)} />}
+            {s.body && <div class="prose" set:html={md(s.body)} />}
+            {s.buttons && <div class="btns">{s.buttons.map((b: any) => <a class="btn" href={b.link}>{b.text}</a>)}</div>}
+          </div>
+          {s.facts && (
+            <dl class="plaques">{s.facts.map((f: any) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}</dl>
+          )}
+        </div>
+      )}
+
+      {s.type === 'stats' && (
+        <div class="stats">{(s.stats || []).map((it: any) => <div><b>{it.value}</b><span>{it.label}</span></div>)}</div>
+      )}
+
+      {s.type === 'mission' && (
+        <div class="mission">
+          <div>
+            {s.heading && <h2 set:html={accent(s.heading)} />}
+            {s.text && <p>{s.text}</p>}
+          </div>
+          {s.stats && <div class="mission-stats">{s.stats.map((it: any) => <div><b>{it.value}</b><span>{it.label}</span></div>)}</div>}
+        </div>
+      )}
+
+      {s.type === 'list' && (
+        s.style === 'chips'
+          ? <ul class="chips">{(s.items || []).map((i: string) => <li>{i}</li>)}</ul>
+          : <ol class="values">{(s.items || []).map((i: string, n: number) => <li><span class="num">{pad(n)}</span>{i}</li>)}</ol>
+      )}
+
+      {s.type === 'quote' && (
+        <figure class="quote">
+          <blockquote>{lines(s.text).map((l, i) => <>{i > 0 && <br />}{l}</>)}</blockquote>
+          {s.cite && <figcaption>{s.cite}</figcaption>}
+          {s.buttons && <div class="btns center">{s.buttons.map((b: any) => <a class="btn ghost" href={b.link}>{b.text}</a>)}</div>}
+        </figure>
+      )}
+
+      {s.type === 'timeline' && (
+        <ol class="timeline">
+          {(s.items || []).map((it: any) => (
+            <li class="tl-item">
+              <div class="tl-meta">{it.meta}</div>
+              <div class="tl-body">
+                {it.title && <h3>{it.title}</h3>}
+                {it.text && <div class="prose" set:html={md(it.text)} />}
+                {it.song && (
+                  <details class="song">
+                    <summary><span aria-hidden="true">♫</span> {it.song_title || 'Обредна песен'} <em>(текст)</em></summary>
+                    <p>{lines(it.song).map((l, i) => <>{i > 0 && <br />}{l}</>)}</p>
+                  </details>
+                )}
+                {it.link && <a class="tl-more" href={it.link}>Прочети повече →</a>}
+              </div>
+            </li>
+          ))}
+        </ol>
+      )}
+
+      {s.type === 'gallery' && (
+        (s.images || []).length
+          ? <Gallery photos={(s.images || []).map((i: any) => i.src)} captions={(s.images || []).map((i: any) => i.caption || '')} wide />
+          : <p class="empty">Скоро тук ще има снимки.</p>
+      )}
+
+      {s.type === 'cta' && (
+        <div class="cta">
+          <div class="cta-text">
+            {s.heading && <h2 set:html={accent(s.heading)} />}
+            {s.text && <p>{s.text}</p>}
+          </div>
+          {(s.buttons || s.contacts) && (
+            <div class="cta-actions">
+              {s.buttons && <div class="btns">{s.buttons.map((b: any) => <a class="btn light" href={b.link}>{b.text}</a>)}</div>}
+              {s.contacts && <Contacts />}
+            </div>
+          )}
+        </div>
+      )}
+
+      {s.type === 'team' && (
+        <>
+          <div class="team-grid">
+            {team.filter((t) => !s.group || t.data.group === s.group).map((t) => (
+              <div class="member" id={t.id}>
+                {t.data.photo && <img src={t.data.photo} alt={t.data.name} loading="lazy" />}
+                <span class="meta">{t.data.role}</span>
+                <h3>{t.data.name}</h3>
+                {t.data.short && <p>{t.data.short}</p>}
+                {t.data.phone && <p><a href={`tel:${t.data.phone.replace(/\s/g, '')}`}>{t.data.phone}</a></p>}
+              </div>
+            ))}
+          </div>
+          {s.profiles && teamRendered.map(({ t, Content }) => (
+            <article class="profile" id={t.id}>
+              <div class="profile-side">
+                {t.data.photo && <img src={t.data.photo} alt={t.data.name} loading="lazy" />}
+                <span class="meta">{t.data.role}</span>
+                <h3>{t.data.name}</h3>
+              </div>
+              <div class="profile-body">
+                {t.data.tagline && <div class="label">{t.data.tagline}</div>}
+                <div class="prose"><Content /></div>
+              </div>
+            </article>
+          ))}
+        </>
+      )}
+
+      {s.type === 'documents' && (
+        <div class="docs">
+          {docs.map((d, i) => {
+            const inner = (<><span class="num">{pad(i)}</span><div><h3>{d.data.title}</h3><p>{d.data.description}</p></div><span class={d.data.file ? 'badge ok' : 'badge'}>{d.data.file ? 'Изтегли →' : 'Предстои'}</span></>);
+            return d.data.file ? <a class="doc" href={d.data.file} target="_blank" rel="noopener">{inner}</a> : <div class="doc off">{inner}</div>;
+          })}
+        </div>
+      )}
+
+      {s.type === 'events' && (
+        <div class="events-wrap" data-events data-count={s.count || 0}>
+          <div class="events">
+            {events.map((e) => (
+              <a class="event" href={`/event/${e.id}/`} data-end={iso(e.data.end || e.data.start)} hidden={iso(e.data.end || e.data.start) < today}>
+                <span class="edate"><b>{e.data.start.getUTCDate()}</b>{fmtDate(e.data.start).split(' ')[1]}</span>
+                <span class="ebody"><h3>{e.data.title}</h3><p>{[e.data.time, e.data.location].filter(Boolean).join(' · ')}</p></span>
+                <span class="earrow" aria-hidden="true">→</span>
+              </a>
+            ))}
+          </div>
+          <p class="empty" hidden={events.some((e) => iso(e.data.end || e.data.start) >= today)}>{s.empty || 'В момента няма обявени събития.'}</p>
+          {s.count ? <p class="more-line"><a class="sec-more" href="/events/">Всички събития →</a></p> : (
+            <details class="past" hidden={!events.some((e) => iso(e.data.end || e.data.start) < today)}>
+              <summary>Отминали събития</summary>
+              <div class="events past-list">
+                {[...events].reverse().filter((e) => iso(e.data.end || e.data.start) < today).map((e) => (
+                  <a class="event" href={`/event/${e.id}/`}><span class="edate"><b>{e.data.start.getUTCDate()}</b>{fmtDate(e.data.start).split(' ').slice(1).join(' ')}</span><span class="ebody"><h3>{e.data.title}</h3></span></a>
+                ))}
+              </div>
+            </details>
+          )}
+        </div>
+      )}
+
+      {s.type === 'posts' && (
+        <>
+          {s.filters && cats.length > 1 && (
+            <div class="filters">
+              <a href="/novini/" class="chip on">Всички</a>
+              {cats.map((c) => <a class="chip" href={`/category/${catSlug(c)}/`}>{c}</a>)}
+              <a class="chip" href="/events/">Събития</a>
+            </div>
+          )}
+          {posts.length
+            ? <div class="posts">{posts.slice(0, s.count || 3).map((p) => <PostCard post={p} />)}</div>
+            : <p class="empty">{s.empty}</p>}
+        </>
+      )}
+
+      {s.type === 'contact' && (
+        <>
+          <div class={s.form === false ? 'contact-grid visit' : 'contact-grid'}>
+            <div class="contact-info">
+              <h3>Адрес</h3>
+              <p class="big-text">{settings.address}</p>
+              <h3>Телефон</h3>
+              <p class="big-text"><a href={tel(settings.phone)}>{settings.phone}</a>{settings.phone2 && <><br /><a href={tel(settings.phone2)}>{settings.phone2}</a></>}</p>
+              <h3>Имейл</h3>
+              <p class="big-text"><a href={`mailto:${settings.email}`}>{settings.email}</a></p>
+              {settings.hours && <><h3>Работно време</h3><dl class="hours">{settings.hours.map((h) => <><dt>{h.day}</dt><dd>{h.time}</dd></>)}</dl></>}
+              {s.form !== false && settings.people && <><h3>Ръководство</h3><dl class="hours">{settings.people.map((h) => <><dt>{h.role}</dt><dd>{h.name}</dd></>)}</dl></>}
+              {s.form !== false && settings.eik && <p class="small">Булстат {settings.eik}</p>}
+              {s.form === false && <p><a class="btn small" href="/kontakti/">Всички контакти и форма →</a></p>}
+              {settings.facebook && <p><a href={settings.facebook} target="_blank" rel="noopener">Facebook</a></p>}
+            </div>
+            {s.form === false
+              ? (settings.map && <div class="map"><iframe src={settings.map} title="Карта – как да ни намерите" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>)
+              : <div class="contact-form"><h3>Пишете ни</h3><p class="small">Ако имате въпроси или искате да се свържете с нас, изпратете съобщение.</p><ContactForm /></div>}
+          </div>
+          {s.form !== false && s.map !== false && settings.map && (
+            <div class="map"><iframe src={settings.map} title="Карта – как да ни намерите" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+          )}
+        </>
+      )}
+    </div>
+  </section>
+))}
+
+<script>
+  // Отминалите събития се скриват и в браузъра, за да не стоят до следващото публикуване.
+  const t = new Date(); const today = new Date(t.getTime() - t.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  document.querySelectorAll<HTMLElement>('[data-events]').forEach((w) => {
+    const max = Number(w.dataset.count || 0); let shown = 0;
+    w.querySelectorAll<HTMLElement>('.events:not(.past-list) .event').forEach((e) => {
+      const up = (e.dataset.end || '') >= today && (!max || shown < max);
+      if (up) shown++;
+      e.hidden = !up;
+    });
+    const empty = w.querySelector<HTMLElement>('.empty'); if (empty) empty.hidden = shown > 0;
+  });
+</script>

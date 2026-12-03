@@ -1,0 +1,228 @@
+/* ==========================================================================
+   НЧ „Пробуда-1896“ — тема „Изгрев“.
+   Идеята идва от емблемата: жар-птица, която се издига от разтворена книга на фона на слънчеви лъчи.
+   Нощно синьо → зора (медно, огнено, златно). Заглавия Playfair Display, текст Golos Text.
+   Снимките са в кръг – като слънцето и като кръглата емблема – или в правоъгълник със златна рамка.
+   ========================================================================== */
+:root {
+  --night: #0f2a3d; --night-2: #163a52; --dusk: #4b2238;
+  --linen: #f7f1e5; --paper: #fffcf6; --cream: #f2e9d8;
+  --ink: #1a2230; --muted: #59606b; --line: #e6dac4;
+  --red: #b0451a; --red-d: #8c3512; --red-soft: #fbeadf;
+  --green: #163a52; --green-d: #0f2a3d;
+  --ochre: #e3a535; --ochre-l: #f4cf7a; --flame: #f08a24;
+  --sans: 'Golos Text', system-ui, sans-serif;
+  --head: 'Playfair Display', Georgia, serif;
+  --r: 6px;
+  --sunmark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='3.6' fill='%23e3a535'/%3E%3Cg stroke='%23e3a535' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M10 1.5v2.6M10 15.9v2.6M1.5 10h2.6M15.9 10h2.6M4 4l1.8 1.8M14.2 14.2L16 16M16 4l-1.8 1.8M5.8 14.2L4 16'/%3E%3C/g%3E%3C/svg%3E");
+}
+body { font-size: 1.1rem; }
+h1, h2, h3, h4 { font-family: var(--head); font-weight: 700; letter-spacing: 0; line-height: 1.12; font-variant-numeric: lining-nums; }
+.tl-meta, .dawn-stats dd, .seal b, .plaques dd, .stats b, .edate b, .contact-info .big-text { font-variant-numeric: lining-nums; }
+h3 { font-weight: 600; }
+h1 em, h2 em { font-style: italic; font-weight: 600; color: var(--red); }
+
+/* огнена линия вместо шевица */
+.flame-line { height: 4px; background: linear-gradient(90deg, var(--night) 0%, var(--ochre) 28%, var(--flame) 50%, var(--ochre) 72%, var(--night) 100%); }
+
+/* горна лента и хедър */
+.topbar { background: var(--night); }
+.textsize span { font-family: var(--head); }
+.textsize[aria-pressed='true'], .textsize:hover { color: var(--night); }
+.header { background: color-mix(in srgb, var(--paper) 94%, transparent); }
+.brand img { width: 3.9rem; height: 3.9rem; }
+.brand-name b { font-family: var(--head); font-weight: 700; font-size: 1.6rem; color: var(--night); }
+.brand-name small { letter-spacing: .02em; }
+.nav a:hover { color: var(--red); background: var(--red-soft); }
+.nav > ul > li > a.active { color: var(--red); box-shadow: inset 0 -2px 0 var(--ochre); }
+.join { background: var(--ochre); color: var(--night) !important; box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .12); }
+.join:hover { background: var(--ochre-l); }
+
+/* надписи и бутони */
+.label { color: var(--red); letter-spacing: .16em; font-size: .82rem; }
+.label::before { width: 18px; height: 18px; background: var(--sunmark) no-repeat center / contain; }
+.btn { background: var(--ochre); color: var(--night); border-color: var(--ochre); box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .12); }
+.btn:hover { background: var(--ochre-l); border-color: var(--ochre-l); color: var(--night); }
+.btn.ghost, .btn.ghost-dark { background: transparent; color: var(--night); border-color: color-mix(in srgb, var(--night) 35%, transparent); box-shadow: none; }
+.btn.ghost:hover, .btn.ghost-dark:hover { background: var(--night); color: #fff; border-color: var(--night); }
+.btn.light { background: var(--night); color: #fff; border-color: var(--night); box-shadow: none; }
+.btn.light:hover { background: var(--night-2); border-color: var(--night-2); color: #fff; }
+
+/* ---------- начало: „Зора“ ---------- */
+.dawn { position: relative; overflow: hidden; isolation: isolate; color: #fff8ea;
+  background: radial-gradient(130% 85% at 72% 118%, #f6a640 0%, #d9612a 14%, #8b3536 30%, var(--dusk) 44%, var(--night) 70%); padding-top: 4.5rem; }
+.dawn-rays { position: absolute; z-index: -1; left: 50%; top: 100%; width: 260vmax; height: 260vmax; margin: -130vmax 0 0 -130vmax; pointer-events: none;
+  background: repeating-conic-gradient(from 0deg, rgba(244, 207, 122, .09) 0 3deg, transparent 3deg 11deg);
+  -webkit-mask: radial-gradient(circle, #000 8%, transparent 42%); mask: radial-gradient(circle, #000 8%, transparent 42%);
+  animation: rays 240s linear infinite; }
+.dawn .dawn-rays { left: 72%; }
+@keyframes rays { to { transform: rotate(360deg); } }
+.dawn-in { display: grid; grid-template-columns: 1.12fr .88fr; gap: 4.5rem; align-items: center; padding-bottom: 3.5rem; }
+.dawn .label { color: var(--ochre-l); }
+.dawn h1 { color: #fff8ea; font-size: clamp(2.9rem, 6vw, 5.3rem); line-height: 1.02; margin-bottom: 1.4rem; }
+.dawn h1 em { display: block; color: var(--ochre-l); }
+.dawn .hero-text { font-size: 1.25rem; line-height: 1.6; color: rgba(255, 248, 234, .86); max-width: 34rem; }
+.dawn .hero-text p:last-child { margin: 0; }
+.dawn .btn.ghost { color: #fff8ea; border-color: rgba(255, 248, 234, .55); }
+.dawn .btn.ghost:hover { background: #fff8ea; color: var(--night); border-color: #fff8ea; }
+.dawn-arch { position: relative; margin: 0 auto; width: 100%; max-width: 27rem; aspect-ratio: 1 / 1; }
+.dawn-arch::before { content: ''; position: absolute; inset: -18%; border-radius: 50%; z-index: -1;
+  background: repeating-conic-gradient(from 0deg, rgba(244, 207, 122, .55) 0 2deg, transparent 2deg 10deg);
+  -webkit-mask: radial-gradient(circle, transparent 54%, #000 56%, transparent 72%); mask: radial-gradient(circle, transparent 54%, #000 56%, transparent 72%); }
+.dawn-arch img { width: 100%; height: 100%; object-fit: cover; object-position: 55% 60%; border-radius: 50%; border: 6px solid var(--ochre-l); box-shadow: 0 0 0 10px rgba(244, 207, 122, .18), 0 40px 80px -30px rgba(0, 0, 0, .7); }
+.seal { position: absolute; left: -.6rem; bottom: .8rem; width: 7rem; height: 7rem; border-radius: 50%; display: grid; place-content: center; text-align: center; background: var(--ochre); color: var(--night); transform: rotate(-9deg); box-shadow: 0 0 0 6px rgba(244, 207, 122, .3), 0 18px 30px -12px rgba(0, 0, 0, .55); line-height: 1; }
+.seal small { font-family: var(--head); font-style: italic; font-size: 1rem; }
+.seal b { font-family: var(--head); font-size: 2rem; }
+.dawn-stats { display: flex; gap: 0; margin: 0 auto; padding-top: 1.4rem; padding-bottom: 1.6rem; border-top: 1px solid rgba(255, 248, 234, .2); }
+.dawn-stats div { padding-right: 3rem; }
+.dawn-stats div + div { padding-left: 3rem; border-left: 1px solid rgba(255, 248, 234, .2); }
+.dawn-stats dd { margin: 0; font-family: var(--head); font-weight: 700; font-size: 2.5rem; line-height: 1; color: var(--ochre-l); }
+.dawn-stats dt { margin-top: .35rem; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(255, 248, 234, .7); }
+
+/* ---------- вътрешни страници: нощна лента с дъга ---------- */
+.hero { position: relative; overflow: hidden; isolation: isolate; color: #fff8ea; border: 0; padding: 4.5rem 0 7rem;
+  background: radial-gradient(90% 140% at 85% 130%, #c9592a 0%, #7a3036 22%, var(--dusk) 38%, var(--night) 68%); }
+.hero .dawn-rays { left: 85%; }
+.hero::after { content: ''; position: absolute; left: -15%; right: -15%; bottom: -5.5rem; height: 9rem; background: var(--linen); border-radius: 50%; box-shadow: 0 -3px 0 var(--ochre); z-index: 0; }
+.hero .wrap { position: relative; z-index: 1; }
+.hero .label { color: var(--ochre-l); }
+.hero h1 { color: #fff8ea; }
+.hero h1 em { color: var(--ochre-l); }
+.subtitle, .lead, .hero-body { color: rgba(255, 248, 234, .85); }
+.lead strong { color: #fff; }
+.hero .btn.ghost { color: #fff8ea; border-color: rgba(255, 248, 234, .55); }
+.hero .btn.ghost:hover { background: #fff8ea; color: var(--night); }
+.hero-grid { align-items: center; }
+
+/* ---------- секции ---------- */
+.sec-head h2 { font-size: clamp(2rem, 3.6vw, 3rem); }
+.card, .post-card, .event, .member, .doc, .aside, .empty, .stats div { border-radius: var(--r); }
+.aside { border-top: 4px solid var(--ochre); }
+.facts dt, .card .meta, .member .meta, .profile .meta { color: var(--red); }
+.checks li::before { background: var(--sunmark) no-repeat center / contain; width: 14px; height: 14px; transform: none; top: .95rem; }
+.stats b, .mission-stats b, .aside .big { font-family: var(--head); font-weight: 700; }
+.prose blockquote { border-left-color: var(--ochre); font-family: var(--head); font-style: italic; }
+
+/* арки: дейностите */
+.st-arches .cards { gap: 2.5rem 2rem; }
+.st-arches .card { background: transparent; border: 0; padding: 0; }
+.st-arches a.card:hover { transform: none; box-shadow: none; }
+.arch { display: block; aspect-ratio: 4 / 3; border-radius: 10px; overflow: hidden; margin-bottom: 1.3rem; position: relative; background: var(--night); box-shadow: 0 20px 40px -28px rgba(15, 42, 61, .6); }
+.arch img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+.arch::after { content: ''; position: absolute; inset: 9px; border: 1.5px solid rgba(244, 207, 122, .7); border-radius: 6px; pointer-events: none; }
+.arch-icon { display: grid; place-items: center; color: var(--ochre-l);
+  background: radial-gradient(60% 75% at 50% 50%, rgba(240, 138, 36, .38), transparent 70%), repeating-conic-gradient(from 0deg at 50% 50%, rgba(244, 207, 122, .1) 0 4deg, transparent 4deg 12deg), var(--night); }
+.arch-icon .icon { width: 30%; height: auto; transition: transform .5s; }
+a.card:hover .arch img { transform: scale(1.05); }
+a.card:hover .arch-icon .icon { transform: translateY(-6px); }
+.st-arches .card h3 { font-size: 1.6rem; margin-bottom: .35rem; }
+.st-arches a.card:hover h3 { color: var(--red); }
+.st-arches .card .arrow { padding-top: .6rem; }
+
+/* колективи (вътрешни страници) */
+.gicon { background: var(--night); color: var(--ochre-l); font-family: var(--head); border-radius: 50%; }
+.st-groups a.card:hover .gicon { background: var(--ochre); color: var(--night); }
+
+/* годишен календар: билети */
+.sec-cards.st-calendar { background: var(--cream); color: var(--ink); }
+.sec-cards.st-calendar::before, .sec-cards.st-calendar::after { background: none; height: 0; }
+.sec-cards.st-calendar::before { height: 4px; background: linear-gradient(90deg, transparent, var(--ochre), transparent); }
+.st-calendar .label { color: var(--red); }
+.st-calendar h2 { color: var(--ink); }
+.st-calendar h2 em { color: var(--red); }
+.st-calendar .intro { color: var(--muted); }
+.st-calendar .cards { gap: 1rem 1.25rem; }
+.st-calendar .card { display: grid; grid-template-columns: 6.8rem 1fr; align-items: center; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 0; overflow: hidden; position: relative;
+  -webkit-mask: radial-gradient(circle 9px at 6.8rem 0, transparent 98%, #000) top / 100% 51% no-repeat, radial-gradient(circle 9px at 6.8rem 100%, transparent 98%, #000) bottom / 100% 51% no-repeat;
+  mask: radial-gradient(circle 9px at 6.8rem 0, transparent 98%, #000) top / 100% 51% no-repeat, radial-gradient(circle 9px at 6.8rem 100%, transparent 98%, #000) bottom / 100% 51% no-repeat; }
+.st-calendar .card .meta { align-self: stretch; display: grid; place-items: center; text-align: center; margin: 0; padding: 1rem .6rem; background: var(--night); color: var(--ochre-l); font-family: var(--head); font-style: italic; font-weight: 600; font-size: 1.05rem; letter-spacing: 0; text-transform: none; line-height: 1.15; border-right: 2px dashed rgba(244, 207, 122, .5); }
+.st-calendar .card h3 { color: var(--ink); font-family: var(--head); font-size: 1.2rem; margin: 0; padding: 1.1rem 1.2rem; }
+.st-calendar a.card:hover h3 { color: var(--red); text-decoration: none; }
+.st-calendar .note a { color: var(--red); }
+
+/* театър: прожектор и завеса */
+.sec-spotlight { position: relative; isolation: isolate; overflow: hidden; color: #fff8ea; padding: 6.5rem 0 !important; margin: 0;
+  background: radial-gradient(42% 75% at 28% -5%, rgba(255, 226, 160, .30), transparent 70%), radial-gradient(60% 50% at 28% 110%, rgba(240, 138, 36, .18), transparent 70%), #140f1a; }
+.sec-spotlight::before, .sec-spotlight::after { content: ''; position: absolute; top: 0; bottom: 0; width: clamp(28px, 6vw, 90px); z-index: -1;
+  background: repeating-linear-gradient(90deg, #4a0d19 0 14px, #6e1626 14px 22px, #551020 22px 30px); box-shadow: inset 0 -40px 60px -20px rgba(0, 0, 0, .6); }
+.sec-spotlight::before { left: 0; border-bottom-right-radius: 80% 30%; }
+.sec-spotlight::after { right: 0; border-bottom-left-radius: 80% 30%; }
+.sec-spotlight + .sec { padding-top: var(--sec); }
+.sec-cards.st-calendar { margin-top: 0; }
+.spotlight { display: grid; grid-template-columns: 1.25fr 1fr; gap: 4rem; align-items: center; padding: 0 2rem; }
+.spotlight .label { color: var(--ochre-l); }
+.spotlight h2 { color: #fff8ea; font-size: clamp(2.2rem, 4.2vw, 3.4rem); }
+.spotlight h2 em { color: var(--ochre-l); }
+.spotlight .prose { color: rgba(255, 248, 234, .85); font-size: 1.15rem; }
+.spotlight .prose strong { color: #fff; }
+.plaques { margin: 0; display: grid; gap: .9rem; }
+.plaques div { border: 1px solid rgba(244, 207, 122, .45); border-radius: 6px; padding: 1rem 1.3rem; background: rgba(255, 248, 234, .04); }
+.plaques div:first-child { background: linear-gradient(135deg, rgba(244, 207, 122, .22), rgba(244, 207, 122, .05)); border-color: var(--ochre-l); }
+.plaques dt { font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ochre-l); }
+.plaques dd { margin: .2rem 0 0; font-family: var(--head); font-size: 1.35rem; line-height: 1.25; color: #fff8ea; }
+
+/* призив: изгряващо слънце */
+.cta { background: radial-gradient(70% 140% at 100% 120%, #fbe2a4 0%, var(--ochre-l) 25%, var(--ochre) 55%, #d98a28 100%); color: var(--night); overflow: hidden; }
+.cta::after { content: ''; position: absolute; right: -6rem; bottom: -6rem; width: 20rem; height: 20rem; pointer-events: none; border-radius: 50%;
+  background: repeating-conic-gradient(from 0deg, rgba(255, 255, 255, .22) 0 4deg, transparent 4deg 12deg); -webkit-mask: radial-gradient(circle, #000 30%, transparent 70%); mask: radial-gradient(circle, #000 30%, transparent 70%); }
+.cta h2 { color: var(--night); }
+.cta h2 em { color: var(--red-d); }
+.cta p { color: rgba(15, 42, 61, .85); }
+.cta .btn.light, .cta .btn { background: var(--night); color: #fff; border-color: var(--night); box-shadow: none; }
+.cta .btn:hover { background: var(--night-2); border-color: var(--night-2); color: #fff; }
+.cta .contacts-inline a, .cta a { color: var(--night); }
+
+/* мисия, цитат */
+.sec-mission { background: var(--night); }
+.quote::before { width: 26px; height: 26px; background: var(--sunmark) no-repeat center / contain; }
+.quote blockquote { font-family: var(--head); font-style: italic; font-weight: 600; color: var(--night); }
+
+/* история */
+.timeline::before { background: linear-gradient(to bottom, var(--ochre), var(--flame) 50%, var(--night)); width: 3px; }
+.tl-item::before { background: var(--ochre); border-radius: 50%; transform: none; box-shadow: 0 0 0 5px var(--linen), 0 0 0 7px rgba(227, 165, 53, .4); }
+.tl-meta { font-family: var(--head); font-weight: 700; color: var(--red); }
+.tl-body h3 { font-family: var(--head); font-weight: 700; color: var(--night); }
+
+/* новини, събития */
+.post-card h3 { font-family: var(--head); font-weight: 600; }
+.post-meta span { color: var(--red); }
+.edate { background: var(--night); color: var(--ochre-l); border-radius: 8px; box-shadow: inset 0 -3px 0 var(--ochre); }
+.edate b { font-family: var(--head); }
+.chip.on, .chip:hover { background: var(--night); border-color: var(--night); color: #fff; }
+.badge.ok { background: var(--ochre); border-color: var(--ochre); color: var(--night); }
+
+/* долна част */
+.footer { position: relative; overflow: hidden; isolation: isolate; background: radial-gradient(60% 120% at 50% 130%, rgba(217, 97, 42, .35), transparent 70%), var(--night); }
+.footer-mark { position: absolute; z-index: -1; right: -5rem; bottom: -6rem; width: 26rem; height: 26rem; opacity: .07; filter: grayscale(1) brightness(3); pointer-events: none; }
+.footer-brand b { font-family: var(--head); font-weight: 700; }
+.footer .btn { color: #fff; }
+.footer .btn:hover { color: var(--night); }
+
+/* чат */
+.chat-fab { background: var(--night); border-color: var(--ochre); }
+.chat-head b { font-family: var(--head); }
+.chat-form button { background: var(--ochre); color: var(--night); }
+.chat-msg.me { background: var(--night); }
+
+@media (max-width: 960px) {
+  .dawn-in { grid-template-columns: 1fr; gap: 3rem; }
+  .dawn-arch { margin: 2rem auto 0; max-width: 19rem; }
+  .seal { left: -1rem; width: 5.6rem; height: 5.6rem; }
+  .seal b { font-size: 1.6rem; }
+  .spotlight { grid-template-columns: 1fr; gap: 2.5rem; padding: 0 1rem; }
+}
+@media (max-width: 640px) {
+  .dawn { padding-top: 2.8rem; }
+  .dawn-arch { max-width: 15rem; }
+  .dawn-stats { justify-content: space-between; }
+  .dawn-stats div { padding-right: 1rem; }
+  .dawn-stats div + div { padding-left: 1rem; }
+  .dawn-stats dd { font-size: 1.9rem; }
+  .dawn-stats dt { font-size: .7rem; letter-spacing: .08em; }
+  .hero { padding: 3rem 0 5.5rem; }
+  .hero::after { bottom: -6.5rem; }
+  .st-calendar .card { grid-template-columns: 5.6rem 1fr; -webkit-mask: none; mask: none; }
+  .sec-spotlight { padding: 4.5rem 0 !important; }
+  .sec-spotlight::before, .sec-spotlight::after { width: 18px; }
+  .footer-mark { width: 16rem; height: 16rem; }
+}
