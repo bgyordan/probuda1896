@@ -24,4 +24,5 @@
   }
   // Secrets (set in the Cloudflare dashboard, never committed):
   //   GITHUB_CLIENT_SECRET  – секретът на GitHub OAuth приложението (Settings → Variables and Secrets)
+  //   TURNSTILE_SECRET      – тайният ключ на Cloudflare Turnstile за формата за контакт (Turnstile → „probuda-1896.bg форма за контакт“)
 }
