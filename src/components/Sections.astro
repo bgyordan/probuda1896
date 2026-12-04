@@ -219,13 +219,29 @@ const lines = (t?: string) => (t || '').split('\n');
             {events.map((e) => (
               <a class="event" href={`/event/${e.id}/`} data-end={iso(e.data.end || e.data.start)} hidden={iso(e.data.end || e.data.start) < today} style={unitOf(e.data.units) ? `--u:${unitOf(e.data.units)!.data.color}` : undefined}>
                 <span class="edate"><b>{e.data.start.getUTCDate()}</b>{fmtDate(e.data.start).split(' ')[1]}</span>
-                <span class="ebody"><h3>{e.data.title}</h3><p>{[unitOf(e.data.units)?.data.short, e.data.time, e.data.location].filter(Boolean).join(', ')}</p></span>
-                <span class="earrow" aria-hidden="true">→</span>
+                <span class="ebody"><h3>{e.data.title}</h3><p>{[e.data.time, e.data.location].filter(Boolean).join(', ')}</p></span>
+                <span class="etag">{unitOf(e.data.units)?.data.short || ''}</span>
               </a>
             ))}
           </div>
-          <p class="empty" hidden={events.some((e) => iso(e.data.end || e.data.start) >= today)}>{s.empty || 'В момента няма обявени събития.'}</p>
-          {s.count ? <p class="more-line"><a class="sec-more" href="/events/">Всички събития →</a></p> : (
+          <div class="empty-wrap" hidden={events.some((e) => iso(e.data.end || e.data.start) >= today)}>
+            <p class="empty">{s.empty || 'В момента няма обявени събития.'}</p>
+            {s.count && events.some((e) => iso(e.data.end || e.data.start) < today) && (
+              <div class="recent">
+                <p class="recent-t">Наскоро в читалището</p>
+                <div class="events past-list">
+                  {[...events].reverse().filter((e) => iso(e.data.end || e.data.start) < today).slice(0, 2).map((e) => (
+                    <a class="event is-past" href={`/event/${e.id}/`} style={unitOf(e.data.units) ? `--u:${unitOf(e.data.units)!.data.color}` : undefined}>
+                      <span class="edate"><b>{e.data.start.getUTCDate()}</b>{fmtDate(e.data.start).split(' ')[1]}</span>
+                      <span class="ebody"><h3>{e.data.title}</h3><p>{[unitOf(e.data.units)?.data.short, e.data.location].filter(Boolean).join(', ')}</p></span>
+                      <span class="etag">отминало</span>
+                    </a>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+          {s.count ? <p class="more-line"><a class="sec-more" href="/events/">Цялата програма</a></p> : (
             <details class="past" hidden={!events.some((e) => iso(e.data.end || e.data.start) < today)}>
               <summary>Отминали събития</summary>
               <div class="events past-list">
@@ -292,6 +308,6 @@ const lines = (t?: string) => (t || '').split('\n');
       if (up) shown++;
       e.hidden = !up;
     });
-    const empty = w.querySelector<HTMLElement>('.empty'); if (empty) empty.hidden = shown > 0;
+    const empty = w.querySelector<HTMLElement>('.empty-wrap'); if (empty) empty.hidden = shown > 0;
   });
 </script>

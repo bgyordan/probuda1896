@@ -113,7 +113,7 @@ export const HERO_FIELDS: Field[] = [
   { key: 'subtitle', label: 'Подзаглавие', type: 'text' },
   { key: 'text', label: 'Текст до заглавието', type: 'rich', small: true },
   { key: 'image', label: 'Снимка в кръга (само за началната страница)', type: 'image' },
-  { key: 'watermark', label: 'Печат върху снимката (напр. 1896)', type: 'text' },
+  { key: 'watermark', label: 'Ред под заглавието (напр. от 1896 година)', type: 'text' },
   buttons,
 ];
 

@@ -67,7 +67,7 @@ page_fields = [
   opt(t('description', 'Описание за Google (до 160 знака)')),
   {'name': 'hero', 'label': 'Горна част (заглавие)', 'widget': 'object', 'collapsed': False, 'fields': [
     opt(s('label', 'Малък надпис')), s('title', 'Голямо заглавие', hint=TITLE_HINT), opt(s('subtitle', 'Подзаглавие')),
-    opt(mdw('text', 'Текст')), opt(s('watermark', 'Печат върху снимката (напр. 1896)')),
+    opt(mdw('text', 'Текст')), opt(s('watermark', 'Ред под заглавието (напр. от 1896 година)')),
     {'name': 'style', 'label': 'Вид', 'widget': 'select', 'required': False, 'options': [{'label': 'Светъл', 'value': 'plain'}, {'label': 'Голяма снимка', 'value': 'image'}]},
     img('image', 'Снимка (за вид „Голяма снимка“)'),
     {'name': 'buttons', 'label': 'Бутони', 'widget': 'list', 'fields': link, 'required': False},

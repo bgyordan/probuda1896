@@ -1,17 +1,21 @@
 ---
-// Звената като спокойни карти: снимка, име в цвета на звеното, едно изречение.
-import Icon from './Icon.astro';
+// Звената като мозайка: първото звено със снимка е голямо, останалите – около него.
+// Звено без снимка получава своя цвят и годината си, изписана едро.
 import { getUnits, unitUrl } from '../lib/util';
-const units = await getUnits();
+const all = await getUnits();
+const first = all.find((u) => u.data.image) || all[0];
+const units = [first, ...all.filter((u) => u !== first)];
 ---
-<ul class="unit-cards" style={`--n:${Math.min(units.length, 5)}`}>
-  {units.map((u) => (
-    <li>
-      <a href={unitUrl(u)} style={`--u:${u.data.color}`}>
-        <span class="uc-media">{u.data.image ? <img src={u.data.image} alt="" loading="lazy" /> : <span class="ut-icon"><Icon name={u.data.icon} /></span>}</span>
-        <span class="uc-name">{u.data.short}</span>
-        {u.data.tagline && <span class="uc-tag">{u.data.tagline}</span>}
-      </a>
-    </li>
+<div class="mosaic" data-n={units.length}>
+  {units.map((u, i) => (
+    <a class={`tile${i === 0 ? ' big' : ''}`} href={unitUrl(u)} style={`--u:${u.data.color}`}>
+      {u.data.image
+        ? <img src={u.data.image} alt="" loading="lazy" />
+        : <span class="tile-solid" aria-hidden="true">{u.data.since || ''}</span>}
+      <span class="tile-text">
+        <h3>{u.data.short}</h3>
+        {u.data.tagline && <p>{u.data.tagline}</p>}
+      </span>
+    </a>
   ))}
-</ul>
+</div>
